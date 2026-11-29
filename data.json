@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:07:15.652Z",
+ "updated": "2026-11-29T01:18:29.335Z",
  "events": [
   {
    "iso": "2026-11-23T03:15:00-05:00",
@@ -179,7 +179,7 @@
    "d": 4,
    "p": 1.3099,
    "ch": -0.09,
-   "asof": "2026-11-27T22:29:00.000Z"
+   "asof": "2026-11-29T01:18:00.000Z"
   },
   {
    "s": "USD/JPY",
@@ -195,7 +195,7 @@
    "d": 4,
    "p": 0.6651,
    "ch": 0.26,
-   "asof": "2026-11-28T05:50:02.000Z"
+   "asof": "2026-11-28T22:30:02.000Z"
   },
   {
    "s": "USD/CAD",
@@ -203,7 +203,7 @@
    "d": 4,
    "p": 1.4248,
    "ch": 0.05,
-   "asof": "2026-11-28T05:20:22.000Z"
+   "asof": "2026-11-28T22:00:29.000Z"
   },
   {
    "s": "USD/CHF",
@@ -217,17 +217,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 59282.04,
-   "ch": -0.98,
-   "asof": "2026-11-28T20:07:13.000Z"
+   "p": 59145.84,
+   "ch": -0.3,
+   "asof": "2026-11-29T01:18:26.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1645.19,
-   "ch": -0.95,
-   "asof": "2026-11-28T20:07:11.000Z"
+   "p": 1639.43,
+   "ch": -0.4,
+   "asof": "2026-11-29T01:18:24.000Z"
   },
   {
    "s": "S&P 500",
@@ -283,7 +283,7 @@
    "d": 3,
    "p": 17.3695,
    "ch": -1.01,
-   "asof": "2026-11-28T05:20:22.000Z"
+   "asof": "2026-11-28T22:00:29.000Z"
   },
   {
    "s": "USD/NGN",
@@ -297,17 +297,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 70.42,
-   "ch": -1.62,
-   "asof": "2026-11-28T20:07:11.000Z"
+   "p": 70.32,
+   "ch": -0.2,
+   "asof": "2026-11-29T01:18:26.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.9373,
-   "ch": -1.13,
-   "asof": "2026-11-28T20:07:15.000Z"
+   "p": 0.9366,
+   "ch": -0.26,
+   "asof": "2026-11-29T01:18:26.000Z"
   },
   {
    "s": "Apple",
@@ -346,16 +346,23 @@
   [
    "Forex",
    "med",
+   "Sterling Infrastructure And 2 Fast Growing Stocks To Watch",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFlOS3pqSHdwYmNNMmpzUmtkQUJiNy1DMmQ5SUlldVhsUktiaUhzSHV0SDhRVkNETm5VU1FYTFUxdzZ5M2NITE9Ld0lSaVFXY2xSLXkzRmVLdHlNazBnVlFFclZWNDBOOFg5QTduVWhZY2d4RGlPZmJrMUd1VjFaX2xHLXp1SU1WN09FQVk4bm84OVhkZ2pCbFctZzVUc21XZ25aeXJn?oc=5"
+  ],
+  [
+   "Forex",
+   "med",
    "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
    "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXZUZm95NEpDcjUtQldLVzMzTFpRWTY4VjNDZHIzRndQRkhEbzEzS1B2OW04NXBxbHpDcFdaZ2RTMFdMLXR3YkpJUmczdnZRbGpSY2U2MmlXQzlTRWVzLS03Y3FQRnZrcFRvU0xDYzVVdXJCN1poNFJhaVZ6dzM1RGtrODY4bmZOVFliZWlsNHhZamtWaWw2QWlSNkNidVI4bVkxZVI1NjhYRWpMMmJrdlI1ejE?oc=5"
   ],
   [
-   "Forex",
+   "Crypto",
    "med",
-   "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5"
+   "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5"
   ],
   [
    "Crypto",
@@ -363,13 +370,6 @@
    "Trump-backed World Liberty crypto token falls around 50% overnight",
    "Reuters",
    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030?",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVQ2bkY5dEhxWXBfRU9EaG9HNHRHZk45ZEdDdjE2NzJveXZkdGcxRlNVN0hvNGZmNFFCMHgyaGVVdFdyN1Ezd1pWZG5iM3YydHlzdU5CYjM4VEJwR1FpMHlnMnFWVVhvUTVPcENoNkotbHJYTy1jX3FyTVB5UkQzWDIwRFgxb2tXOGM5bDJhaFB6MGp5a1VXeHl4eGUxYXFGRXc?oc=5"
   ],
   [
    "Stocks",
@@ -381,9 +381,9 @@
   [
    "Stocks",
    "med",
-   "Does the S&P 500 Really Deserve Its December Reputation?",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQclVjemYtOWZYcmJFd3BDOFk1eVU0dXFlQ1J5MklNWjc5Yl9DU1VpcVROUWtMV3lTZFJzYkFhNkNaa0RkcHVYU0dBd1JmZ24xLXNFeWZDYnF4ZzdpbnJkU1VzSGlDNVI1a2RPaHBfakpjTm9xS3NfRDBuTGtSbXJLdFpIalFwY0N2eTZsSkJVU3lyVUY2?oc=5"
+   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5"
   ],
   [
    "Commodities",
@@ -391,13 +391,6 @@
    "The Iran war could shatter rising expectations of surplus oil supply in coming months",
    "CNBC",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5"
   ]
  ]
 }
