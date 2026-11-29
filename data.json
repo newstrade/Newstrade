@@ -1,166 +1,220 @@
 {
- "updated": "2026-11-29T01:18:29.335Z",
+ "updated": "2026-11-29T10:26:48.942Z",
  "events": [
   {
-   "iso": "2026-11-23T03:15:00-05:00",
-   "tag": "EUR",
+   "iso": "2026-11-29T05:15:00-05:00",
+   "tag": "All",
    "imp": "med",
-   "name": "French Flash Manufacturing PMI",
-   "fc": "49.8",
-   "prev": "49.3",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T03:15:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "French Flash Services PMI",
-   "fc": "47.4",
-   "prev": "48.4",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T03:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "German Flash Manufacturing PMI",
-   "fc": "54.1",
-   "prev": "54.2",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T03:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "German Flash Services PMI",
-   "fc": "52.4",
-   "prev": "51.7",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T04:30:00-05:00",
-   "tag": "GBP",
-   "imp": "med",
-   "name": "Flash Manufacturing PMI",
-   "fc": "53.0",
-   "prev": "52.8",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T04:30:00-05:00",
-   "tag": "GBP",
-   "imp": "med",
-   "name": "Flash Services PMI",
-   "fc": "53.0",
-   "prev": "53.1",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T09:45:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Flash Manufacturing PMI",
-   "fc": "54.5",
-   "prev": "56.0",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-23T09:45:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Flash Services PMI",
-   "fc": "55.6",
-   "prev": "57.9",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-24T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "CB Consumer Confidence",
-   "fc": "92.4",
-   "prev": "91.7",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-24T12:25:00-05:00",
-   "tag": "CAD",
-   "imp": "med",
-   "name": "BOC Gov Macklem Speaks",
+   "name": "OPEC-JMMC Meetings",
    "fc": "",
    "prev": "",
    "act": ""
   },
   {
-   "iso": "2026-11-24T19:30:00-05:00",
+   "iso": "2026-11-29T06:15:00-05:00",
+   "tag": "All",
+   "imp": "med",
+   "name": "OPEC Meetings",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-11-29T20:05:00-05:00",
+   "tag": "JPY",
+   "imp": "high",
+   "name": "BOJ Gov Ueda Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-11-30T02:29:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "German Prelim CPI m/m",
+   "fc": "-0.3%",
+   "prev": "-0.2%",
+   "act": ""
+  },
+  {
+   "iso": "2026-11-30T08:30:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "GDP m/m",
+   "fc": "-0.1%",
+   "prev": "0.0%",
+   "act": ""
+  },
+  {
+   "iso": "2026-11-30T09:30:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "ECB President Lagarde Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-11-30T11:30:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "ECB President Lagarde Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T03:15:00-05:00",
    "tag": "AUD",
+   "imp": "high",
+   "name": "RBA Gov Bullock Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T05:00:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "Core CPI Flash Estimate y/y",
+   "fc": "2.6%",
+   "prev": "2.5%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T05:00:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "CPI Flash Estimate y/y",
+   "fc": "3.8%",
+   "prev": "4.0%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T10:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "ISM Manufacturing PMI",
+   "fc": "55.2",
+   "prev": "55.5",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T10:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "JOLTS Job Openings",
+   "fc": "7.49M",
+   "prev": "7.52M",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-01T19:30:00-05:00",
+   "tag": "AUD",
+   "imp": "high",
+   "name": "GDP q/q",
+   "fc": "0.5%",
+   "prev": "0.4%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-02T02:30:00-05:00",
+   "tag": "CHF",
    "imp": "high",
    "name": "CPI m/m",
-   "fc": "0.4%",
-   "prev": "0.8%",
+   "fc": "-0.3%",
+   "prev": "0.2%",
    "act": ""
   },
   {
-   "iso": "2026-11-24T19:30:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "CPI y/y",
-   "fc": "4.7%",
-   "prev": "4.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-24T19:30:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "Trimmed Mean CPI m/m",
-   "fc": "0.3%",
-   "prev": "0.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-25T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Core PCE Price Index m/m",
-   "fc": "0.3%",
-   "prev": "0.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-25T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Prelim GDP q/q",
-   "fc": "3.5%",
-   "prev": "3.4%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-25T08:30:00-05:00",
-   "tag": "USD",
+   "iso": "2026-12-02T03:40:00-05:00",
+   "tag": "EUR",
    "imp": "med",
-   "name": "Prelim GDP Price Index q/q",
-   "fc": "2.3%",
-   "prev": "2.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-25T09:15:00-05:00",
-   "tag": "GBP",
-   "imp": "med",
-   "name": "Monetary Policy Report Hearings",
+   "name": "ECB President Lagarde Speaks",
    "fc": "",
    "prev": "",
    "act": ""
   },
   {
-   "iso": "2026-11-26T18:30:00-05:00",
-   "tag": "JPY",
+   "iso": "2026-12-03T04:00:00-05:00",
+   "tag": "EUR",
    "imp": "med",
-   "name": "Tokyo Core CPI y/y",
-   "fc": "3.0%",
-   "prev": "2.6%",
+   "name": "ECB President Lagarde Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-03T10:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "ISM Services PMI",
+   "fc": "54.6",
+   "prev": "54.5",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "Employment Change",
+   "fc": "20.3K",
+   "prev": "-4.7K",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "Unemployment Rate",
+   "fc": "6.7%",
+   "prev": "6.7%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Average Hourly Earnings m/m",
+   "fc": "0.3%",
+   "prev": "0.4%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Non-Farm Employment Change",
+   "fc": "92K",
+   "prev": "165K",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Unemployment Rate",
+   "fc": "4.1%",
+   "prev": "4.1%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T10:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "Prelim UoM Consumer Sentiment",
+   "fc": "53.1",
+   "prev": "51.0",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-04T10:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "Prelim UoM Inflation Expectations",
+   "fc": "",
+   "prev": "4.3%",
    "act": ""
   }
  ],
@@ -179,7 +233,7 @@
    "d": 4,
    "p": 1.3099,
    "ch": -0.09,
-   "asof": "2026-11-29T01:18:00.000Z"
+   "asof": "2026-11-29T01:28:00.000Z"
   },
   {
    "s": "USD/JPY",
@@ -217,17 +271,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 59145.84,
-   "ch": -0.3,
-   "asof": "2026-11-29T01:18:26.000Z"
+   "p": 58448.18,
+   "ch": -1.47,
+   "asof": "2026-11-29T10:26:43.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1639.43,
-   "ch": -0.4,
-   "asof": "2026-11-29T01:18:24.000Z"
+   "p": 1611.3,
+   "ch": -2.11,
+   "asof": "2026-11-29T10:26:45.000Z"
   },
   {
    "s": "S&P 500",
@@ -297,17 +351,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 70.32,
-   "ch": -0.2,
-   "asof": "2026-11-29T01:18:26.000Z"
+   "p": 69.34,
+   "ch": -1.59,
+   "asof": "2026-11-29T10:26:43.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.9366,
-   "ch": -0.26,
-   "asof": "2026-11-29T01:18:26.000Z"
+   "p": 0.9167,
+   "ch": -2.38,
+   "asof": "2026-11-29T10:26:43.000Z"
   },
   {
    "s": "Apple",
@@ -374,23 +428,23 @@
   [
    "Stocks",
    "med",
-   "Nasdaq Turns Red For The Year",
+   "Americans Are More Exposed to the Stock Market Than Ever Before",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5"
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+   "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVl9HRTRpS2lJOHhWOGxrSmVndEhOMW1KRVp6X3ZwUHg4Mk5rbU9oVTNlQ0I3TzJHemJkeGJ6cHdTX283TkZnNmhEZzVCc2gtVWtDWmhxcFlaRnFSLWFLeGt5bi1XVTZ5NUY5c256NlduVnBaZVJoRTJIckE2OE5yaDRXUG9fOXdqVmNFWmJJS1JEOVl5SnZ3?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5"
+   "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5"
   ]
  ]
 }
