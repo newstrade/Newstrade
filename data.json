@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:25:58.446Z",
+ "updated": "2026-11-30T11:38:40.344Z",
  "events": [
   {
    "iso": "2026-11-29T05:15:00-05:00",
@@ -223,65 +223,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0915,
-   "ch": -0.22,
-   "asof": "2026-11-30T01:25:03.000Z"
+   "p": 1.091,
+   "ch": -0.27,
+   "asof": "2026-11-30T11:38:03.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.3075,
-   "ch": -0.18,
-   "asof": "2026-11-30T01:25:03.000Z"
+   "p": 1.3066,
+   "ch": -0.25,
+   "asof": "2026-11-30T11:38:03.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 159.465,
-   "ch": -0.03,
-   "asof": "2026-11-30T01:25:57.000Z"
+   "p": 159.671,
+   "ch": 0.1,
+   "asof": "2026-11-30T11:38:40.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6637,
-   "ch": -0.21,
-   "asof": "2026-11-30T01:24:03.000Z"
+   "p": 0.6614,
+   "ch": -0.56,
+   "asof": "2026-11-30T11:38:03.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4272,
-   "ch": 0.17,
-   "asof": "2026-11-30T01:25:57.000Z"
+   "p": 1.4278,
+   "ch": 0.21,
+   "asof": "2026-11-30T11:38:40.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8374,
-   "ch": 0.2,
-   "asof": "2026-11-30T01:25:57.000Z"
+   "p": 0.8389,
+   "ch": 0.38,
+   "asof": "2026-11-30T11:38:39.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 60038.17,
-   "ch": 0.14,
-   "asof": "2026-11-30T01:25:55.000Z"
+   "p": 59536.17,
+   "ch": -0.7,
+   "asof": "2026-11-30T11:38:35.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1657.35,
-   "ch": 0.17,
-   "asof": "2026-11-30T01:25:53.000Z"
+   "p": 1660.64,
+   "ch": 0.37,
+   "asof": "2026-11-30T11:38:34.000Z"
   },
   {
    "s": "S&P 500",
@@ -311,17 +311,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3712,
-   "ch": 1.19,
-   "asof": "2026-11-30T01:15:57.000Z"
+   "p": 3689.2,
+   "ch": 0.56,
+   "asof": "2026-11-30T11:28:37.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 82.83,
-   "ch": -0.3,
-   "asof": "2026-11-30T01:15:53.000Z"
+   "p": 83.67,
+   "ch": 0.71,
+   "asof": "2026-11-30T11:28:38.000Z"
   },
   {
    "s": "USD/KES",
@@ -329,15 +329,15 @@
    "d": 2,
    "p": 130.1,
    "ch": 0,
-   "asof": "2026-11-29T14:48:16.000Z"
+   "asof": "2026-11-30T06:08:38.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.3884,
-   "ch": 0.11,
-   "asof": "2026-11-30T01:25:57.000Z"
+   "p": 17.4386,
+   "ch": 0.4,
+   "asof": "2026-11-30T11:38:40.000Z"
   },
   {
    "s": "USD/NGN",
@@ -345,15 +345,15 @@
    "d": 2,
    "p": 1361.69,
    "ch": 0,
-   "asof": "2026-11-29T14:47:47.000Z"
+   "asof": "2026-11-30T04:52:08.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 71.42,
-   "ch": 0.11,
-   "asof": "2026-11-30T01:25:56.000Z"
+   "p": 71.23,
+   "ch": -0.16,
+   "asof": "2026-11-30T11:38:35.000Z"
   },
   {
    "s": "XRP",
@@ -361,7 +361,7 @@
    "d": 4,
    "p": 0.9388,
    "ch": -0.02,
-   "asof": "2026-11-30T01:25:56.000Z"
+   "asof": "2026-11-30T11:38:37.000Z"
   },
   {
    "s": "Apple",
@@ -391,53 +391,60 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 44.66,
-   "ch": 2.19,
-   "asof": "2026-11-30T01:15:58.000Z"
+   "p": 44.215,
+   "ch": 1.17,
+   "asof": "2026-11-30T11:27:53.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "U.S. Dollar Seen Supported Unless Jobs Data Cools",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmVUYjJ4OElia25DNmFLTlFPWDdKdGtuek1lZWZvaktBRm1malJlMmwtRkxLdVQzVGFBdmI4TGlsbUpJdDMxVDhCaEI5b2VxWVJiRUxNdlc1WW1MRm16LTBVN0NTa2tESnJxWUYybmlDZEhhQ3k0eU5EbHotb3c0bnBVZ25faG1GODJwNXZfWHhMU09LZm5URzF4SGk?oc=5"
+   "Sterling steadies as investors weigh risk appetite, rate outlook",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXk0NGdxMXd4WWpNS2pRYmQzTnljLWl1c0ZpN242NjN3V2E5V0VDZlpPbjVEWnBTTlE3aHh6amRHb2RYTTBzLXNoeGE3aUNwdDN1OVJBMzVYVXF2SktXSHZRMFFRVkhiLWw4MGk3VVJIOVpKc0dzYkVrc0JmOERWZ1ZabW5iYlpla1BqU0RQTzN1bl9lRjYtRHVKMzBHb3VmbW4tdXduRF9tQ3dSemdMbg?oc=5"
   ],
   [
    "Forex",
-   "med",
-   "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+   "high",
+   "One Interest Rate, Two Economies Test Thailand’s Central Bank",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejNJdVNZamVqLVNUbXJFcHpXTmZHQjh2SG1KQjY5WjhoVDQ5VkNxT0hldEtXQlROVG9GNDJaMWRvQjRsTzcyS3A0dlVmUzdBa0lEdWdzR2d1Qi1JZnZJNWFGc0ZhNUM3WVU2aFpIaG1LVGtod0J1UGZSVVFiYzdRaXctd2ZDS1RPenlZZTRka1BERmJFN1FMUjJOTFdsVkVlWEZHdHRoU3A4ZFRjWVRzVXR2UmpXQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWDZVblNQUWlIdm4wdG9aT3B5bVFobXIyWDg1Tk1JNHJsSWc5bl96VFR4Skl1UloxRWxNd2JKdkF6bk1aRFF4WV9oZm12d2g0TG9lTnNaMTBoV2tpaTFfNFBEVlEtQ1k1QVdKSGtzWEtQRDk5V0std2pPNGxjc2hIT25PQ0d3YmYySWtOcGdYclRtbXhWX1hHN0ZFTG5DeUZiQUpWOFhBeHpIOFdqZ2xsWm5QNFZyWHJsSENnWHNWdXk?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTU1NjM2c0RSWG44X2ZNNU0xaDVHZVZPWW9WNFUzNW03cU1nVzE1eWtDMG1xVHdwcW9ua25MeEp2SWo0bm5nSHFhMTIxTmUyaTFkelZORHFLSXNWempOTnB6azJySXo4VkY4N3R5VmpyNHBRNjYwRk5WWnF6UVptLUJzclRmWkx4NExUOFBwc3NMc0VqSkxReWh3M001ZE1JZDFhQWt2Zm03SF9CVjFTZ0xLU1hLc3c?oc=5"
+   "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMlc5OVJnN01QZVZYM3FST2R3NXF4U0Zva2pSaG9PWTZncFFIbmU4WFZINjBhRG16TVJ1V05lUzN1b2U0ZHJLX2lobURzVGV5cWtReGtDbVRNQno3eFJsRmtNM1JDYnJ3dlU0TGkxOXplVjZPNVFHVDRGVnhxQjhTYUVhUlYzTlZxSlJOZzhOZ3jSAZYBQVVfeXFMTjNVWHNHMFQ4d2x6ZVdoQkpiUmZ2S29nQ3ZueEo4M2ZLUjFSTTFRdmJUbVRYMml2Z3F6Y1R1X2txWGNCd1RXUVFITlAxX2dubjVoQ1M0R0pXOHV2NHdYdlg5eFl0bWJpOE9ybHVESmhIOGMyR2txUkYtOWd0Vkp4R3FxU3l2NkhPZWRjbXBFMUg1ZW91cE5R?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "World Liberty Financial’s Crypto Token Crashed Over The Weekend, Losing Over 50% Of Value",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDVuVEZfd2ZhTkN4MEc1bG9QRWZLdWxBeWNJWDZMeE1KanUxWDVfN05lRmFDQTV1SUNsZjdyMExIUTRpeldkTU92MWtSbEJ3MVNuaWxyUlpjS0E4OFZ6VDBQakxuRDBmT0FxM3Bad2l6RUdJRlNqNlJhQWt3cG9Cbm5mZDQ1WTBRSGYzQnFfRzdsb0RTdkVuODFoUHhXY2wxQ3lQUU8yZW1xY1pOMDh5Mm9hLWVEMkM1Ti1Sa3JTTF9xTWZ3VWZaS3ZEZzVFbTdTX29mMDNn?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+   "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5"
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaV82OXJqTlVrc2EtOEJGMWZnN200cVdJR0JSeXhrbjRBLWs3eV9jZDI2UkNMa2RFZzV3U2w4WnJ2LTNCc1UwTWZIM3JFRk5lOVoxc21vXzkweUtmOFJsSUpUb3VKSHpkY1ptWURhREdvUFkxX18zdFZRdHlEa3JuUDRqRzBMQ0xWN0UydWJRR2xkWXVVMXZQMHAzRVNUdXhjU2Rsajg5STFiMjFCNnJ0OTBFYjc?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Why Has the US Stock Market Gotten so Volatile?",
+   "Morningstar",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0JxSVl5X3RVXzZGTDhJVEN0Tmh6VHF2T0NWQnlUb0EybU9WQlhfSHEyMjNNdEhGS1FrN1hLSW1NczJWZWthUFhLN3pqRTVsTjUzWXFWZVBfS0x1Rm91UUpPM2k0eXV2NDZnQzYxcjFYTVU3SE9WT1gyOUFwRFItQ1RtbHl5ZjI0WXE1VHNiU1Q?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5"
   ],
   [
    "Commodities",
@@ -445,13 +452,6 @@
    "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
    "WSJ",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices.",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5dTZSN1BYM1NiZ0pVM010Yzh3NUxwd3p6cGtBVk9kUGpKTm5udl9WSzFvMlZJZ3AyMmlCbHcwZnlWQ2Yta3I2aGQxZmdiMXhnNl92WVFZUktCbmJNX3FpMktpYzlmQ3RsLWI3WHk1WFlGZTV5eFJRQjFxdjk?oc=5"
   ]
  ]
 }
