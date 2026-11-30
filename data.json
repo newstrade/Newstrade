@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:15:23.745Z",
+ "updated": "2026-11-30T01:25:58.446Z",
  "events": [
   {
    "iso": "2026-11-29T05:15:00-05:00",
@@ -223,65 +223,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0939,
-   "ch": -0.33,
-   "asof": "2026-11-27T22:29:00.000Z"
+   "p": 1.0915,
+   "ch": -0.22,
+   "asof": "2026-11-30T01:25:03.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.3099,
-   "ch": -0.09,
-   "asof": "2026-11-29T01:28:00.000Z"
+   "p": 1.3075,
+   "ch": -0.18,
+   "asof": "2026-11-30T01:25:03.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 159.538,
-   "ch": 0.2,
-   "asof": "2026-11-29T19:15:01.000Z"
+   "p": 159.465,
+   "ch": -0.03,
+   "asof": "2026-11-30T01:25:57.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6651,
-   "ch": 0.26,
-   "asof": "2026-11-29T18:28:01.000Z"
+   "p": 0.6637,
+   "ch": -0.21,
+   "asof": "2026-11-30T01:24:03.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4245,
-   "ch": 0.03,
-   "asof": "2026-11-29T19:00:01.000Z"
+   "p": 1.4272,
+   "ch": 0.17,
+   "asof": "2026-11-30T01:25:57.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8354,
-   "ch": 0.22,
-   "asof": "2026-11-29T19:15:13.000Z"
+   "p": 0.8374,
+   "ch": 0.2,
+   "asof": "2026-11-30T01:25:57.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 60527.52,
-   "ch": 2.03,
-   "asof": "2026-11-29T19:15:21.000Z"
+   "p": 60038.17,
+   "ch": 0.14,
+   "asof": "2026-11-30T01:25:55.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1669.84,
-   "ch": 1.45,
-   "asof": "2026-11-29T19:15:20.000Z"
+   "p": 1657.35,
+   "ch": 0.17,
+   "asof": "2026-11-30T01:25:53.000Z"
   },
   {
    "s": "S&P 500",
@@ -311,57 +311,57 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3668.5,
-   "ch": 2.91,
-   "asof": "2026-11-27T19:44:58.000Z"
+   "p": 3712,
+   "ch": 1.19,
+   "asof": "2026-11-30T01:15:57.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 83.08,
-   "ch": -0.72,
-   "asof": "2026-11-27T19:44:59.000Z"
+   "p": 82.83,
+   "ch": -0.3,
+   "asof": "2026-11-30T01:15:53.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 130.1,
-   "ch": 0.04,
+   "ch": 0,
    "asof": "2026-11-29T14:48:16.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.3325,
-   "ch": -1.23,
-   "asof": "2026-11-29T18:40:46.000Z"
+   "p": 17.3884,
+   "ch": 0.11,
+   "asof": "2026-11-30T01:25:57.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
    "p": 1361.69,
-   "ch": 0.2,
+   "ch": 0,
    "asof": "2026-11-29T14:47:47.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 72.48,
-   "ch": 2.87,
-   "asof": "2026-11-29T19:15:22.000Z"
+   "p": 71.42,
+   "ch": 0.11,
+   "asof": "2026-11-30T01:25:56.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.948,
-   "ch": 0.96,
-   "asof": "2026-11-29T19:15:16.000Z"
+   "p": 0.9388,
+   "ch": -0.02,
+   "asof": "2026-11-30T01:25:56.000Z"
   },
   {
    "s": "Apple",
@@ -391,23 +391,30 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.702,
-   "ch": 7.81,
-   "asof": "2026-11-27T19:44:56.000Z"
+   "p": 44.66,
+   "ch": 2.19,
+   "asof": "2026-11-30T01:15:58.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Emerging markets will overtake developed economies by 2034, report says",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5"
+   "U.S. Dollar Seen Supported Unless Jobs Data Cools",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMmVUYjJ4OElia25DNmFLTlFPWDdKdGtuek1lZWZvaktBRm1malJlMmwtRkxLdVQzVGFBdmI4TGlsbUpJdDMxVDhCaEI5b2VxWVJiRUxNdlc1WW1MRm16LTBVN0NTa2tESnJxWUYybmlDZEhhQ3k0eU5EbHotb3c0bnBVZ25faG1GODJwNXZfWHhMU09LZm5URzF4SGk?oc=5"
+  ],
+  [
+   "Forex",
+   "med",
+   "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejNJdVNZamVqLVNUbXJFcHpXTmZHQjh2SG1KQjY5WjhoVDQ5VkNxT0hldEtXQlROVG9GNDJaMWRvQjRsTzcyS3A0dlVmUzdBa0lEdWdzR2d1Qi1JZnZJNWFGc0ZhNUM3WVU2aFpIaG1LVGtod0J1UGZSVVFiYzdRaXctd2ZDS1RPenlZZTRka1BERmJFN1FMUjJOTFdsVkVlWEZHdHRoU3A4ZFRjWVRzVXR2UmpXQQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+   "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
    "WSJ",
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTU1NjM2c0RSWG44X2ZNNU0xaDVHZVZPWW9WNFUzNW03cU1nVzE1eWtDMG1xVHdwcW9ua25MeEp2SWo0bm5nSHFhMTIxTmUyaTFkelZORHFLSXNWempOTnB6azJySXo4VkY4N3R5VmpyNHBRNjYwRk5WWnF6UVptLUJzclRmWkx4NExUOFBwc3NMc0VqSkxReWh3M001ZE1JZDFhQWt2Zm03SF9CVjFTZ0xLU1hLc3c?oc=5"
   ],
@@ -421,16 +428,16 @@
   [
    "Stocks",
    "med",
-   "Americans Are More Exposed to the Stock Market Than Ever Before",
+   "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHk4bFk4ZjRrZEk3eFhNNmFheGhTRnlnWk5Dd3FWT3R2dHdEbTBDZ2RxWGpWdFhQa25oTUlBeXYxcFVubnVRMm1TU1dOaEE3MHc3cHJ3cE9Ld24taDk0SEt4Z1FjWnNTMnJ3WncwbzUyZXU1YTM3bk9GV1VtX0ZfYnJzOXRfR3hybmxXdzhoNktHaldxUllwUUJTMmN5dGNWdVFN?oc=5"
+   "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5"
   ],
   [
    "Commodities",
@@ -442,9 +449,9 @@
   [
    "Commodities",
    "med",
-   "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5"
+   "OPEC Meets But Delays Setting 2027 Production Goals. What It Means for Oil Prices.",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5dTZSN1BYM1NiZ0pVM010Yzh3NUxwd3p6cGtBVk9kUGpKTm5udl9WSzFvMlZJZ3AyMmlCbHcwZnlWQ2Yta3I2aGQxZmdiMXhnNl92WVFZUktCbmJNX3FpMktpYzlmQ3RsLWI3WHk1WFlGZTV5eFJRQjFxdjk?oc=5"
   ]
  ]
 }
