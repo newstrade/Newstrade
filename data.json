@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:44:46.473Z",
+ "updated": "2026-12-05T19:15:55.651Z",
  "events": [
   {
    "iso": "2026-11-29T05:15:00-05:00",
@@ -234,7 +234,7 @@
    "d": 4,
    "p": 1.083,
    "ch": 0.08,
-   "asof": "2026-12-04T22:29:31.000Z"
+   "asof": "2026-12-04T22:29:10.000Z"
   },
   {
    "s": "GBP/USD",
@@ -242,7 +242,7 @@
    "d": 4,
    "p": 1.2988,
    "ch": 0.12,
-   "asof": "2026-12-04T22:29:31.000Z"
+   "asof": "2026-12-04T22:29:10.000Z"
   },
   {
    "s": "USD/JPY",
@@ -258,7 +258,7 @@
    "d": 4,
    "p": 0.6586,
    "ch": -0.59,
-   "asof": "2026-12-05T05:49:34.000Z"
+   "asof": "2026-12-05T14:36:11.000Z"
   },
   {
    "s": "USD/CAD",
@@ -266,7 +266,7 @@
    "d": 4,
    "p": 1.4234,
    "ch": -0.2,
-   "asof": "2026-12-05T05:20:24.000Z"
+   "asof": "2026-12-05T14:06:47.000Z"
   },
   {
    "s": "USD/CHF",
@@ -280,17 +280,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 44421.58,
-   "ch": -2.2,
-   "asof": "2026-12-05T10:44:42.000Z"
+   "p": 43403.03,
+   "ch": -4.44,
+   "asof": "2026-12-05T19:15:49.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1407.32,
-   "ch": -0.41,
-   "asof": "2026-12-05T10:44:42.000Z"
+   "p": 1327.43,
+   "ch": -6.06,
+   "asof": "2026-12-05T19:15:53.000Z"
   },
   {
    "s": "S&P 500",
@@ -346,7 +346,7 @@
    "d": 3,
    "p": 17.4188,
    "ch": 0.3,
-   "asof": "2026-12-05T05:20:24.000Z"
+   "asof": "2026-12-05T14:06:47.000Z"
   },
   {
    "s": "USD/NGN",
@@ -360,17 +360,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 56.97,
-   "ch": -1.06,
-   "asof": "2026-12-05T10:44:41.000Z"
+   "p": 56.01,
+   "ch": -2.73,
+   "asof": "2026-12-05T19:15:49.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7533,
-   "ch": 2.59,
-   "asof": "2026-12-05T10:44:41.000Z"
+   "p": 0.7325,
+   "ch": -0.24,
+   "asof": "2026-12-05T19:15:51.000Z"
   },
   {
    "s": "Apple",
@@ -410,22 +410,22 @@
    "Forex",
    "med",
    "Philippines Central Bank Says May Raise Benchmark Rate Further",
-   "Bloomberg",
+   "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
   ],
   [
    "Forex",
-   "high",
-   "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRElVQ0x1VzNaQUp1TEMxOXQxX2hWQzJ0TE9zMWxRdWswSkxrREJKaFZoUXpCemU2bEFLazdSX2Uxb19VQ2VhdTZmUjV6UXpXNjNBc1FObkhNZlJkZWlaRUROUmZnZUsxaGY3R2RUdlhsVWVKRVkyZTVBU2JMUDlwSzNTMXBsSTYtcHBtZzFIMDBBQnRjWGdfMWI5ZERTbTZka05lU0pQc3MxM0hC?oc=5"
+   "med",
+   "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart",
+   "Kitco",
+   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5"
   ],
   [
    "Crypto",
-   "high",
-   "Elon Musk agrees Bitcoin can recover from crash",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5"
+   "med",
+   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5"
   ],
   [
    "Crypto",
@@ -437,16 +437,23 @@
   [
    "Stocks",
    "med",
-   "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5"
+   "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVBlcC11UzNoN3FaYjZiWjQyZUNHLU1aSll2bkJtOURDckdfUnhFeXFHM1dpT3VPSlE3NWFBa19KQXBjU2RlbVdWaFdFOXpFNFVLQ0FTZ3F4UGdRc1FTeDlLQ054MmF3cW9uQ3FjeDRUZUROS2lNc3c2Q1pKaGtHTGhLMVdZUUVYTHdUb0hwR0xOQkpWNVpTaTNReGNjeEpfSTdvclBDN1dTT2tsLTBQWUZSQ0dQY01iZjdBZWRHcGRoMGJGaGc?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "META_TITLE_QUOTE",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+   "The Toll of Caring for Both Your Parents and Children",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRl9OSDUtOERBM1hqNllfNWlReEpJVGpMTG9mQ0J4V0h5NFlxSTVnZnVybzhidEpyMTh2dkpmcDdaZnFZcHM1SFRjYjdkcWdqQWR0NmktYVdYek9oMWN5V3k0OFE1YjJJbVAzbENHVjJ5cE5uZENXZ2lEZU9fSzNxcDQtUTVrQnE3M2xBTUxoRG1rMGhRTzFaTTJGSC10bWM?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5"
   ],
   [
    "Commodities",
@@ -454,13 +461,6 @@
    "World petrol body OPEC under strain as Iraq considers withdrawing",
    "DW.com",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1QxUEpqam84M083UFVSRDhZWXVrMVBGMGJHVEF6T09wTVBDbGJTSmhmcEs4b1VnNEFsak1pNnNXb2k3X01zSHBwY3hwV05pbEdNMDdPX05rRkpIQ2FiVW1wY1JXM3IxYzVoRmxZWTlMdF96dzdCWGFJaWdqeW1kTFdtR1J0akNBRmhlYUxVUGZhbkcwYkxHVjh6dEJodnowbGfSAacBQVVfeXFMUHBGVmt4VHcyQmZmT0xkOEZxNVZXcWk3Wk02cTBGV0hfa0p4WlA1ZUVFZy0yR2NsWUZpdEFfUUhJM3EzVl8xS2lGWTY2MDg1QXdRdE95aVZmRFY0R0htVVBnV3VKZUFoRFBQNUpRNHdtZXJCVmF4TXF4RXdjZUgtVm9GYXFNQnh5OFZ5SjdfcFJDdlR4dFMzMHJ3YnpnUVpkYXlIRDJUNjg?oc=5"
   ]
  ]
 }
