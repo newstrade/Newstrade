@@ -1,229 +1,238 @@
 {
- "updated": "2026-12-06T01:01:21.941Z",
+ "updated": "2026-12-06T08:53:33.600Z",
  "events": [
   {
-   "iso": "2026-11-29T05:15:00-05:00",
-   "tag": "All",
+   "iso": "2026-12-07T04:15:00-05:00",
+   "tag": "GBP",
    "imp": "med",
-   "name": "OPEC-JMMC Meetings",
+   "name": "BOE Gov Bailey Speaks",
    "fc": "",
    "prev": "",
    "act": ""
   },
   {
-   "iso": "2026-11-29T06:15:00-05:00",
-   "tag": "All",
-   "imp": "med",
-   "name": "OPEC Meetings",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-29T06:15:00-05:00",
+   "iso": "2026-12-07T08:30:00-05:00",
    "tag": "EUR",
-   "imp": "med",
-   "name": "Spanish Parliamentary Election",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-29T20:05:00-05:00",
-   "tag": "JPY",
    "imp": "high",
-   "name": "BOJ Gov Ueda Speaks",
+   "name": "ECB President-Designate Hernandez de Cos Speaks",
    "fc": "",
    "prev": "",
    "act": ""
   },
   {
-   "iso": "2026-11-30T02:29:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "German Prelim CPI m/m",
-   "fc": "-0.3%",
-   "prev": "-0.2%",
+   "iso": "2026-12-07T22:30:00-05:00",
+   "tag": "AUD",
+   "imp": "high",
+   "name": "Cash Rate",
+   "fc": "4.85%",
+   "prev": "4.85%",
    "act": ""
   },
   {
-   "iso": "2026-11-30T08:30:00-05:00",
+   "iso": "2026-12-07T22:30:00-05:00",
+   "tag": "AUD",
+   "imp": "high",
+   "name": "RBA Rate Statement",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-07T23:30:00-05:00",
+   "tag": "AUD",
+   "imp": "high",
+   "name": "RBA Press Conference",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-08T20:00:00-05:00",
+   "tag": "NZD",
+   "imp": "high",
+   "name": "Official Cash Rate",
+   "fc": "3.00%",
+   "prev": "2.75%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-08T20:00:00-05:00",
+   "tag": "NZD",
+   "imp": "high",
+   "name": "RBNZ Monetary Policy Statement",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-08T20:00:00-05:00",
+   "tag": "NZD",
+   "imp": "high",
+   "name": "RBNZ Rate Statement",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-08T21:00:00-05:00",
+   "tag": "NZD",
+   "imp": "high",
+   "name": "RBNZ Press Conference",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T04:10:00-05:00",
+   "tag": "EUR",
+   "imp": "med",
+   "name": "ECB President Lagarde Speaks",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T09:45:00-05:00",
    "tag": "CAD",
    "imp": "high",
-   "name": "GDP m/m",
+   "name": "BOC Rate Statement",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T09:45:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "Overnight Rate",
+   "fc": "2.75%",
+   "prev": "2.50%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T10:30:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "BOC Press Conference",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T14:00:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Federal Funds Rate",
+   "fc": "4.25%",
+   "prev": "4.00%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T14:00:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "FOMC Economic Projections",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T14:00:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "FOMC Statement",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-09T14:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "FOMC Press Conference",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T03:30:00-05:00",
+   "tag": "CHF",
+   "imp": "high",
+   "name": "SNB Monetary Policy Assessment",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T03:30:00-05:00",
+   "tag": "CHF",
+   "imp": "high",
+   "name": "SNB Policy Rate",
+   "fc": "0.00%",
+   "prev": "0.00%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T04:00:00-05:00",
+   "tag": "CHF",
+   "imp": "high",
+   "name": "SNB Press Conference",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Core CPI m/m",
+   "fc": "0.2%",
+   "prev": "0.3%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "Core CPI y/y",
+   "fc": "2.9%",
+   "prev": "2.6%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-10T08:30:00-05:00",
+   "tag": "USD",
+   "imp": "high",
+   "name": "CPI m/m",
    "fc": "-0.1%",
-   "prev": "0.0%",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-30T09:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "ECB President Lagarde Speaks",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-11-30T11:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "ECB President Lagarde Speaks",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T03:15:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "RBA Gov Bullock Speaks",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T05:00:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "Core CPI Flash Estimate y/y",
-   "fc": "2.6%",
-   "prev": "2.5%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T05:00:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "CPI Flash Estimate y/y",
-   "fc": "3.8%",
-   "prev": "4.0%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "ISM Manufacturing PMI",
-   "fc": "55.0",
-   "prev": "55.5",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "JOLTS Job Openings",
-   "fc": "7.44M",
-   "prev": "7.52M",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-01T19:30:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "GDP q/q",
-   "fc": "0.5%",
    "prev": "0.4%",
    "act": ""
   },
   {
-   "iso": "2026-12-02T02:30:00-05:00",
-   "tag": "CHF",
+   "iso": "2026-12-10T08:30:00-05:00",
+   "tag": "USD",
    "imp": "high",
-   "name": "CPI m/m",
-   "fc": "-0.2%",
+   "name": "CPI y/y",
+   "fc": "3.7%",
+   "prev": "3.7%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-11T02:00:00-05:00",
+   "tag": "GBP",
+   "imp": "high",
+   "name": "GDP m/m",
+   "fc": "0.1%",
    "prev": "0.2%",
    "act": ""
   },
   {
-   "iso": "2026-12-02T03:40:00-05:00",
-   "tag": "EUR",
+   "iso": "2026-12-11T14:00:00-05:00",
+   "tag": "USD",
    "imp": "med",
-   "name": "ECB President Lagarde Speaks",
+   "name": "FOMC Member Waller Speaks",
    "fc": "",
    "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-03T04:00:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "ECB President Lagarde Speaks",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-03T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "ISM Services PMI",
-   "fc": "54.6",
-   "prev": "54.5",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "Employment Change",
-   "fc": "19.2K",
-   "prev": "-4.7K",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "Unemployment Rate",
-   "fc": "6.7%",
-   "prev": "6.7%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Average Hourly Earnings m/m",
-   "fc": "0.3%",
-   "prev": "0.4%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Non-Farm Employment Change",
-   "fc": "92K",
-   "prev": "165K",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Unemployment Rate",
-   "fc": "4.1%",
-   "prev": "4.1%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Prelim UoM Consumer Sentiment",
-   "fc": "53.4",
-   "prev": "51.0",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-04T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Prelim UoM Inflation Expectations",
-   "fc": "",
-   "prev": "4.3%",
    "act": ""
   }
  ],
@@ -242,7 +251,7 @@
    "d": 4,
    "p": 1.2988,
    "ch": 0.12,
-   "asof": "2026-12-05T23:36:09.000Z"
+   "asof": "2026-12-06T02:48:12.000Z"
   },
   {
    "s": "USD/JPY",
@@ -280,17 +289,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 43151.64,
-   "ch": 0.31,
-   "asof": "2026-12-06T01:01:17.000Z"
+   "p": 43974.77,
+   "ch": 2.22,
+   "asof": "2026-12-06T08:53:29.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1333.24,
-   "ch": 0.4,
-   "asof": "2026-12-06T01:01:20.000Z"
+   "p": 1399.72,
+   "ch": 5.41,
+   "asof": "2026-12-06T08:53:33.000Z"
   },
   {
    "s": "S&P 500",
@@ -360,17 +369,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.36,
-   "ch": 1.44,
-   "asof": "2026-12-06T01:01:19.000Z"
+   "p": 58.91,
+   "ch": 4.18,
+   "asof": "2026-12-06T08:53:32.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7366,
-   "ch": 0.03,
-   "asof": "2026-12-06T01:01:19.000Z"
+   "p": 0.7435,
+   "ch": 0.97,
+   "asof": "2026-12-06T08:53:30.000Z"
   },
   {
    "s": "Apple",
@@ -409,37 +418,51 @@
   [
    "Forex",
    "med",
-   "Philippines Central Bank Says May Raise Benchmark Rate Further",
+   "Philippine Central Bank Chief Keeps Door Open to Further Hike",
    "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
   ],
   [
-   "Crypto",
+   "Forex",
    "med",
-   "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5"
+   "Sterling Infrastructure Inc (UAO.HM) stock major holders",
+   "Yahoo Finance UK",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pNW1oSnZ1QnEtUm13d0tCRWMyV29IamxkWm1LOU1INUpTVGMzVTZSQ1owckpzS1NPeTZYX2VIZEpfVmRwQkg5THZJY2c1VFNBZFRGNmtHTTdLTVZGWEtZ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+   "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGV3Vm9OWXVNUXpvb19fajI2eTZOVm5uSlk1alVYbDFGc2h3bm5VS3N5a0VMSF91THpkWS11b1Nob2pCTkZvS09NTVVtSXZoY0pmUWpDbFd3Wi11VE84NEt4TE5QdlVFRTFabWJUYzJEb1pzM0laNnhJMlV6NnVuUXFNbktkbnJoamtnRTMtbVNHZTMxUE5odEU2TQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Crypto collapse wipes out $200 billion in a day",
+   "Axios",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December.",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaTJKWXNTeFBtQWlXV1ZqM25XcVZtV2tNWDhjUDJjZWJtWDB6UEdkdXc2Y2VmS29Scko1UDItREVOUWszaHd4ZnNMTlZ1RjQ5X2tPeXVZU01KcE93LUR3ckowd25pYlJFaU1ORUNKRzNib0o1U0h0cnpTM3NfQW9hY0NCa3Bqc2R0eHRDV2Z3YjlpSHhVX1dKVnRDVG1rUWprVlp6bVRNOVhCbDdfbllVRDRPdGZoUEJJcDd4bDVWdnN2NlNmZTJYWHR3aGRjVTBLMGljb3BVZGZSVVBkRFlnNzY5QUNYUHdzdkN2aw?oc=5"
+   "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjJZcDNtTG9LemdfZVJYZFJha1dMREtBeFQxcy0zcWZJSEVWYXVFdmZfUmd0TmJtUlRZX1RkemxFWUpOTGlXaXQ5eUhGcjQ5YXJVTjQ3VzZEdlc4Q3M2LWtIRkMxdjJjRWkyM1lBMmRqWGtRbDlQQUZJMnZBTmRYTHhFc1BLSEw5V2t0RmZCV0R1a1drWEZBRzVLYU5LdDJfNUFsN0doa3EzNWJQUnVZUFc1RmJ0NzlPakE?oc=5"
+   "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckNCZ1pKeWtNRVBTcDJVdFVDRWZvT1ZzSmJDOHcxZ1dDWW01NkZNREJDR2c4bUxIcUVxNU5YOGhqcnV2STlhQ19nMUhWU3NHbjFEWkdMaTYyWldhazVOa1ZrczZ1OHN1cGRZcnRJUmRFRVJGUHloalRHbFBpWl9aUm1jWDU5TVAtMjJaV2NNVzdNMmhYN1E?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
   ],
   [
    "Commodities",
@@ -447,13 +470,6 @@
    "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
    "Forbes",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "World petrol body OPEC under strain as Iraq considers withdrawing",
-   "DW.com",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5"
   ]
  ]
 }
