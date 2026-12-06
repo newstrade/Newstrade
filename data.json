@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:53:33.600Z",
+ "updated": "2026-12-06T17:54:15.375Z",
  "events": [
   {
    "iso": "2026-12-07T04:15:00-05:00",
@@ -267,15 +267,15 @@
    "d": 4,
    "p": 0.6586,
    "ch": -0.59,
-   "asof": "2026-12-05T22:30:08.000Z"
+   "asof": "2026-12-06T16:08:09.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4234,
-   "ch": -0.2,
-   "asof": "2026-12-05T22:00:35.000Z"
+   "p": 1.4231,
+   "ch": -0.22,
+   "asof": "2026-12-06T17:47:12.000Z"
   },
   {
    "s": "USD/CHF",
@@ -289,17 +289,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 43974.77,
-   "ch": 2.22,
-   "asof": "2026-12-06T08:53:29.000Z"
+   "p": 46385.14,
+   "ch": 7.82,
+   "asof": "2026-12-06T17:54:11.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1399.72,
-   "ch": 5.41,
-   "asof": "2026-12-06T08:53:33.000Z"
+   "p": 1438.09,
+   "ch": 8.3,
+   "asof": "2026-12-06T17:54:10.000Z"
   },
   {
    "s": "S&P 500",
@@ -347,15 +347,15 @@
    "d": 2,
    "p": 130.05,
    "ch": 0.02,
-   "asof": "2026-12-04T22:29:29.000Z"
+   "asof": "2026-12-06T17:47:12.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.4188,
-   "ch": 0.3,
-   "asof": "2026-12-05T22:00:35.000Z"
+   "p": 17.4086,
+   "ch": 0.24,
+   "asof": "2026-12-06T17:47:12.000Z"
   },
   {
    "s": "USD/NGN",
@@ -363,23 +363,23 @@
    "d": 2,
    "p": 1360.5,
    "ch": 0.33,
-   "asof": "2026-12-04T22:29:30.000Z"
+   "asof": "2026-12-06T17:47:12.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.91,
-   "ch": 4.18,
-   "asof": "2026-12-06T08:53:32.000Z"
+   "p": 61.73,
+   "ch": 9.17,
+   "asof": "2026-12-06T17:54:10.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7435,
-   "ch": 0.97,
-   "asof": "2026-12-06T08:53:30.000Z"
+   "p": 0.7724,
+   "ch": 4.89,
+   "asof": "2026-12-06T17:54:15.000Z"
   },
   {
    "s": "Apple",
@@ -417,45 +417,45 @@
  "news": [
   [
    "Forex",
-   "med",
-   "Philippine Central Bank Chief Keeps Door Open to Further Hike",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
+   "high",
+   "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "MarketWatch",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Sterling Infrastructure Inc (UAO.HM) stock major holders",
-   "Yahoo Finance UK",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pNW1oSnZ1QnEtUm13d0tCRWMyV29IamxkWm1LOU1INUpTVGMzVTZSQ1owckpzS1NPeTZYX2VIZEpfVmRwQkg5THZJY2c1VFNBZFRGNmtHTTdLTVZGWEtZ?oc=5"
+   "From Huang To The Yen, Trump’s Economy Is Slipping Away",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTE9ENmE5emtodFBjQVplekx5TXRHMU1zTWNGMC1uUE9zajJ1MzVWZ254aV9mSVFKTDJOZjFMWWVrcTBnVGpCQ29MVk1uWjVvWUVpZ21Gc3dkUi1pYVp4UC1WdmFJa0lhR1pZUzFpbjFqbVNaeXZrdy1TYUU4T3BmOWpNcVp1WWJnZ09kYW1sUmhwNVd6VkJBZF9abENqN0dWNnZKcHNreUJyOFk?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5"
+   "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Crypto collapse wipes out $200 billion in a day",
-   "Axios",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5"
+   "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5"
+   "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+   "The Guardian",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckNCZ1pKeWtNRVBTcDJVdFVDRWZvT1ZzSmJDOHcxZ1dDWW01NkZNREJDR2c4bUxIcUVxNU5YOGhqcnV2STlhQ19nMUhWU3NHbjFEWkdMaTYyWldhazVOa1ZrczZ1OHN1cGRZcnRJUmRFRVJGUHloalRHbFBpWl9aUm1jWDU5TVAtMjJaV2NNVzdNMmhYN1E?oc=5"
+   "5 big things we're watching in the stock market in the week ahead",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5"
   ],
   [
    "Commodities",
@@ -467,9 +467,9 @@
   [
    "Commodities",
    "med",
-   "Trump’s OPEC Gamble Could Backfire On American Oil Producers",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1R1UkcxcEl1QVg5MGtxOU10Y0ctaTVmOFN2bTlJdV9IU3Z1TDVNMGp2RHI0TVBIUDFYbEJuNW5PSTBxN25HR1IxTHlleU1pYUh0N05xLTVPZVB3N1FjRHhpSElkVVFDbjVLdjlIbVkwbDRFZ2dEWjlyYUI5S0duQ05hVWZnVkg2VUIyWjBxbENKZERZaEljRUZ3eDNWN1BrWmRhX25vb043MVZJ?oc=5"
+   "World petrol body OPEC under strain as Iraq considers withdrawing",
+   "DW.com",
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5"
   ]
  ]
 }
