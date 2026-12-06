@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:15:55.651Z",
+ "updated": "2026-12-06T01:01:21.941Z",
  "events": [
   {
    "iso": "2026-11-29T05:15:00-05:00",
@@ -242,7 +242,7 @@
    "d": 4,
    "p": 1.2988,
    "ch": 0.12,
-   "asof": "2026-12-04T22:29:10.000Z"
+   "asof": "2026-12-05T23:36:09.000Z"
   },
   {
    "s": "USD/JPY",
@@ -258,7 +258,7 @@
    "d": 4,
    "p": 0.6586,
    "ch": -0.59,
-   "asof": "2026-12-05T14:36:11.000Z"
+   "asof": "2026-12-05T22:30:08.000Z"
   },
   {
    "s": "USD/CAD",
@@ -266,7 +266,7 @@
    "d": 4,
    "p": 1.4234,
    "ch": -0.2,
-   "asof": "2026-12-05T14:06:47.000Z"
+   "asof": "2026-12-05T22:00:35.000Z"
   },
   {
    "s": "USD/CHF",
@@ -280,17 +280,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 43403.03,
-   "ch": -4.44,
-   "asof": "2026-12-05T19:15:49.000Z"
+   "p": 43151.64,
+   "ch": 0.31,
+   "asof": "2026-12-06T01:01:17.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1327.43,
-   "ch": -6.06,
-   "asof": "2026-12-05T19:15:53.000Z"
+   "p": 1333.24,
+   "ch": 0.4,
+   "asof": "2026-12-06T01:01:20.000Z"
   },
   {
    "s": "S&P 500",
@@ -346,7 +346,7 @@
    "d": 3,
    "p": 17.4188,
    "ch": 0.3,
-   "asof": "2026-12-05T14:06:47.000Z"
+   "asof": "2026-12-05T22:00:35.000Z"
   },
   {
    "s": "USD/NGN",
@@ -360,17 +360,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 56.01,
-   "ch": -2.73,
-   "asof": "2026-12-05T19:15:49.000Z"
+   "p": 57.36,
+   "ch": 1.44,
+   "asof": "2026-12-06T01:01:19.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7325,
-   "ch": -0.24,
-   "asof": "2026-12-05T19:15:51.000Z"
+   "p": 0.7366,
+   "ch": 0.03,
+   "asof": "2026-12-06T01:01:19.000Z"
   },
   {
    "s": "Apple",
@@ -414,13 +414,6 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHVXVEZIcTJXaVJ2UkhxUHNidFMwVktPM1ZmdGVkb2JzSmRGTzlGd0RZVVJZWUhpVVBwUG82QUswdnRkZWpac0VoLVJ1UGZDekVPakpnTGtqOGxNMmhCaTlqTUt0WWZqakFpMGowRDVYSVlxMDAtQi1vMG9SNXVwM21CcktZMWtSclg1WDdRQzZQSXA0b19fMHhXNkpmU0NNRUk3LXFFWENucTJnU2ZUY2g3UQ?oc=5"
   ],
   [
-   "Forex",
-   "med",
-   "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart",
-   "Kitco",
-   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5"
-  ],
-  [
    "Crypto",
    "med",
    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -430,23 +423,23 @@
   [
    "Crypto",
    "med",
-   "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5"
+   "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGV3Vm9OWXVNUXpvb19fajI2eTZOVm5uSlk1alVYbDFGc2h3bm5VS3N5a0VMSF91THpkWS11b1Nob2pCTkZvS09NTVVtSXZoY0pmUWpDbFd3Wi11VE84NEt4TE5QdlVFRTFabWJUYzJEb1pzM0laNnhJMlV6NnVuUXFNbktkbnJoamtnRTMtbVNHZTMxUE5odEU2TQ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+   "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December.",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVBlcC11UzNoN3FaYjZiWjQyZUNHLU1aSll2bkJtOURDckdfUnhFeXFHM1dpT3VPSlE3NWFBa19KQXBjU2RlbVdWaFdFOXpFNFVLQ0FTZ3F4UGdRc1FTeDlLQ054MmF3cW9uQ3FjeDRUZUROS2lNc3c2Q1pKaGtHTGhLMVdZUUVYTHdUb0hwR0xOQkpWNVpTaTNReGNjeEpfSTdvclBDN1dTT2tsLTBQWUZSQ0dQY01iZjdBZWRHcGRoMGJGaGc?oc=5"
+   "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaTJKWXNTeFBtQWlXV1ZqM25XcVZtV2tNWDhjUDJjZWJtWDB6UEdkdXc2Y2VmS29Scko1UDItREVOUWszaHd4ZnNMTlZ1RjQ5X2tPeXVZU01KcE93LUR3ckowd25pYlJFaU1ORUNKRzNib0o1U0h0cnpTM3NfQW9hY0NCa3Bqc2R0eHRDV2Z3YjlpSHhVX1dKVnRDVG1rUWprVlp6bVRNOVhCbDdfbllVRDRPdGZoUEJJcDd4bDVWdnN2NlNmZTJYWHR3aGRjVTBLMGljb3BVZGZSVVBkRFlnNzY5QUNYUHdzdkN2aw?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "The Toll of Caring for Both Your Parents and Children",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRl9OSDUtOERBM1hqNllfNWlReEpJVGpMTG9mQ0J4V0h5NFlxSTVnZnVybzhidEpyMTh2dkpmcDdaZnFZcHM1SFRjYjdkcWdqQWR0NmktYVdYek9oMWN5V3k0OFE1YjJJbVAzbENHVjJ5cE5uZENXZ2lEZU9fSzNxcDQtUTVrQnE3M2xBTUxoRG1rMGhRTzFaTTJGSC10bWM?oc=5"
+   "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjJZcDNtTG9LemdfZVJYZFJha1dMREtBeFQxcy0zcWZJSEVWYXVFdmZfUmd0TmJtUlRZX1RkemxFWUpOTGlXaXQ5eUhGcjQ5YXJVTjQ3VzZEdlc4Q3M2LWtIRkMxdjJjRWkyM1lBMmRqWGtRbDlQQUZJMnZBTmRYTHhFc1BLSEw5V2t0RmZCV0R1a1drWEZBRzVLYU5LdDJfNUFsN0doa3EzNWJQUnVZUFc1RmJ0NzlPakE?oc=5"
   ],
   [
    "Commodities",
