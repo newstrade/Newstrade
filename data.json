@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:16:13.024Z",
+ "updated": "2026-12-07T08:33:00.184Z",
  "events": [
   {
    "iso": "2026-12-07T04:15:00-05:00",
@@ -241,65 +241,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.083,
-   "ch": 0,
-   "asof": "2026-12-07T00:16:08.000Z"
+   "p": 1.0848,
+   "ch": 0.17,
+   "asof": "2026-12-07T08:32:08.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2988,
-   "ch": 0,
-   "asof": "2026-12-07T00:15:08.000Z"
+   "p": 1.3009,
+   "ch": 0.16,
+   "asof": "2026-12-07T08:32:08.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 160.731,
-   "ch": 0.02,
-   "asof": "2026-12-07T00:16:12.000Z"
+   "p": 160.633,
+   "ch": -0.05,
+   "asof": "2026-12-07T08:32:59.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6592,
-   "ch": 0.09,
-   "asof": "2026-12-07T00:16:08.000Z"
+   "p": 0.6601,
+   "ch": 0.23,
+   "asof": "2026-12-07T08:32:08.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.422,
-   "ch": -0.1,
-   "asof": "2026-12-07T00:16:11.000Z"
+   "p": 1.4209,
+   "ch": -0.18,
+   "asof": "2026-12-07T08:32:59.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8528,
-   "ch": 0.07,
-   "asof": "2026-12-07T00:16:12.000Z"
+   "p": 0.8515,
+   "ch": -0.08,
+   "asof": "2026-12-07T08:32:59.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46491.32,
-   "ch": 0.21,
-   "asof": "2026-12-07T00:16:10.000Z"
+   "p": 48470.63,
+   "ch": 4.47,
+   "asof": "2026-12-07T08:32:54.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1430.93,
-   "ch": -0.01,
-   "asof": "2026-12-07T00:16:07.000Z"
+   "p": 1506.51,
+   "ch": 5.27,
+   "asof": "2026-12-07T08:32:54.000Z"
   },
   {
    "s": "S&P 500",
@@ -329,17 +329,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3841.6,
-   "ch": 1.54,
-   "asof": "2026-12-07T00:06:10.000Z"
+   "p": 3814,
+   "ch": 0.81,
+   "asof": "2026-12-07T08:22:55.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 83.13,
-   "ch": -0.02,
-   "asof": "2026-12-07T00:06:10.000Z"
+   "p": 84.55,
+   "ch": 1.68,
+   "asof": "2026-12-07T08:22:58.000Z"
   },
   {
    "s": "USD/KES",
@@ -347,15 +347,15 @@
    "d": 2,
    "p": 130.05,
    "ch": 0,
-   "asof": "2026-12-06T21:26:11.000Z"
+   "asof": "2026-12-07T03:34:37.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.3915,
-   "ch": -0.16,
-   "asof": "2026-12-07T00:16:12.000Z"
+   "p": 17.3599,
+   "ch": -0.34,
+   "asof": "2026-12-07T08:32:58.000Z"
   },
   {
    "s": "USD/NGN",
@@ -363,23 +363,23 @@
    "d": 2,
    "p": 1360.5,
    "ch": 0,
-   "asof": "2026-12-06T21:26:11.000Z"
+   "asof": "2026-12-07T03:34:44.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 61.23,
-   "ch": -0.03,
-   "asof": "2026-12-07T00:16:06.000Z"
+   "p": 62.72,
+   "ch": 2.4,
+   "asof": "2026-12-07T08:32:57.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7731,
-   "ch": 0.39,
-   "asof": "2026-12-07T00:16:08.000Z"
+   "p": 0.8021,
+   "ch": 4.16,
+   "asof": "2026-12-07T08:32:55.000Z"
   },
   {
    "s": "Apple",
@@ -409,60 +409,67 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 47.28,
-   "ch": 2.51,
-   "asof": "2026-12-07T00:06:10.000Z"
+   "p": 46.21,
+   "ch": 0.19,
+   "asof": "2026-12-07T08:22:55.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "high",
-   "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-   "MarketWatch",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5"
+   "Dollar stands tall as traders turn to the Fed",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
   ],
   [
    "Forex",
-   "med",
-   "From Huang To The Yen, Trump’s Economy Is Slipping Away",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTE9ENmE5emtodFBjQVplekx5TXRHMU1zTWNGMC1uUE9zajJ1MzVWZ254aV9mSVFKTDJOZjFMWWVrcTBnVGpCQ29MVk1uWjVvWUVpZ21Gc3dkUi1pYVp4UC1WdmFJa0lhR1pZUzFpbjFqbVNaeXZrdy1TYUU4T3BmOWpNcVp1WWJnZ09kYW1sUmhwNVd6VkJBZF9abENqN0dWNnZKcHNreUJyOFk?oc=5"
-  ],
-  [
-   "Crypto",
    "high",
-   "Opinion | The Trump Crypto Crash",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5"
+   "Forex Today: US Dollar holds steady to start critical Fed week",
+   "FXStreet",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzZ2NkJPQ0plTkg5M0hFWVUtRUllUFNxN2l2bWtVR2ZWM0swdWstX2JKTzZQWVpxa0tETE53QlhHSFNfNTZCaGkteEJzekozTjlDSEhFZ2V2Q2s0RUFVR19nRXJXdllPd0tDRmpwY0xTbk9FNWVRc2JnQ3Uxc2JJYmkwdXlLY3V1dXNya3hKVjJNbVJPSlZLeHNFRzVxamsxMGtvSkVoRQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
+   "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wYjZ1d1FtZzg4UGtMb1VUT2dNVERQM0QyeE1JMUlFdW5CY3VBZjBONkg0LVpudHNXN21zTDlROTJmZ0h0TmF2akhBVXp2MHdEY0ZCanY3RzBSN1plUXJxbkFGRXFQcGoyUzFvRHFDX21RVFIwTkHSAXtBVV95cUxPSVhyeFNKZUZ5a19Fbm90RWFkTS1CT04zcDBvTjh5YzZYZmdNNF81MHRnLWlic1M5NHpHVDdyV2JGRHJWSC1BOVFVYlpPQ1FuN0thaXVmSUhnX2ZvQkp2bGhfUDZ4MWtVOFZhbXJjXzRXeGpFLVhIdlQ3OWs?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-   "The Guardian",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5"
+   "US stocks begin 23-hour trading in new era for Wall Street",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "The stock market has become impossible to value",
-   "The Economist",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5"
+   "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "BBC",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xYUVQMDZyZGJCelh0ODkzY2RvSnV0OVNiclZmU05CMlRKNnF1NXJiU2tKTVVyQkF3MlpsWTFuRHpIT3pDOVRCcU1xaTI2U3lBdHBWb29ma2pJUEk?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
+   "Gold price in India: Rates on December 7",
+   "FXStreet",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0s4akdUVTlsM3p2S1VWNXBGUEhXSkpyUk5UQXBUeVBDNE8tOF9rcFIxS3IzWHowVUxtZEIxRjFrVmxCaUl4ZjNqU29xdndFQ0doa2xXRjFrQjJpRDRjbnRUb2JXam9TU0xOT3cwY082RU9NaFRLdnFkQVZuYkR0MFM0YlFZRERWZUNPd2w0S29qZ3VId3Fzd0JhNUlROU1XWXJTNlB3?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYndRZ0hNemtPUVJUU0dTLWRYX3R0M1pLZjN3Z1E5Q054YnAwbm9hNFB4VV9zMU5QQlB0Q0lzVjhyR2Z3Z2M5YTFIYm5WOGNaVmFUdWt5TTRpcmhHQm5kNUt2NV9welE1MUdsWmwtUnZwWHJ0UUw3Rjk1S3lmai0tV2pYcWdaV1BWQUJHNklCSE1IUmk4LTNHXzRBcFFJWWFpUzFLbFBRSdIBrAFBVV95cUxPM0gyRkNwSHJsa0VUQnZxMXdWTHhlWWVOZjUydnduSmZmTlZnb0Q4eE91ajJpcFFRek1HaVM5UnBzN2hfazVWeVU3R3p4ZEJ2VlRrMEpHaEtROUJNTTJJMG9WLXcteEZmQ2o3Nkl4YmNvVE9xMmxWbkVhWjFpY3A4aTRxQ1JMczR1NUZsVXgxbjZJQnQ2TnRscVlxUEE5RDluRzBrX2tUek0xcDhF?oc=5"
   ]
  ]
 }
