@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:54:15.375Z",
+ "updated": "2026-12-07T00:16:13.024Z",
  "events": [
   {
    "iso": "2026-12-07T04:15:00-05:00",
@@ -242,64 +242,64 @@
    "m": "Forex",
    "d": 4,
    "p": 1.083,
-   "ch": 0.08,
-   "asof": "2026-12-04T22:29:10.000Z"
+   "ch": 0,
+   "asof": "2026-12-07T00:16:08.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
    "p": 1.2988,
-   "ch": 0.12,
-   "asof": "2026-12-06T02:48:12.000Z"
+   "ch": 0,
+   "asof": "2026-12-07T00:15:08.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 160.706,
-   "ch": -0.07,
-   "asof": "2026-12-04T21:59:45.000Z"
+   "p": 160.731,
+   "ch": 0.02,
+   "asof": "2026-12-07T00:16:12.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6586,
-   "ch": -0.59,
-   "asof": "2026-12-06T16:08:09.000Z"
+   "p": 0.6592,
+   "ch": 0.09,
+   "asof": "2026-12-07T00:16:08.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4231,
-   "ch": -0.22,
-   "asof": "2026-12-06T17:47:12.000Z"
+   "p": 1.422,
+   "ch": -0.1,
+   "asof": "2026-12-07T00:16:11.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8522,
-   "ch": 0.12,
-   "asof": "2026-12-04T21:59:52.000Z"
+   "p": 0.8528,
+   "ch": 0.07,
+   "asof": "2026-12-07T00:16:12.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46385.14,
-   "ch": 7.82,
-   "asof": "2026-12-06T17:54:11.000Z"
+   "p": 46491.32,
+   "ch": 0.21,
+   "asof": "2026-12-07T00:16:10.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1438.09,
-   "ch": 8.3,
-   "asof": "2026-12-06T17:54:10.000Z"
+   "p": 1430.93,
+   "ch": -0.01,
+   "asof": "2026-12-07T00:16:07.000Z"
   },
   {
    "s": "S&P 500",
@@ -329,57 +329,57 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3783.3,
-   "ch": 0.33,
-   "asof": "2026-12-04T21:59:58.000Z"
+   "p": 3841.6,
+   "ch": 1.54,
+   "asof": "2026-12-07T00:06:10.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 83.15,
-   "ch": -1.43,
-   "asof": "2026-12-04T21:59:58.000Z"
+   "p": 83.13,
+   "ch": -0.02,
+   "asof": "2026-12-07T00:06:10.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 130.05,
-   "ch": 0.02,
-   "asof": "2026-12-06T17:47:12.000Z"
+   "ch": 0,
+   "asof": "2026-12-06T21:26:11.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.4086,
-   "ch": 0.24,
-   "asof": "2026-12-06T17:47:12.000Z"
+   "p": 17.3915,
+   "ch": -0.16,
+   "asof": "2026-12-07T00:16:12.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
    "p": 1360.5,
-   "ch": 0.33,
-   "asof": "2026-12-06T17:47:12.000Z"
+   "ch": 0,
+   "asof": "2026-12-06T21:26:11.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 61.73,
-   "ch": 9.17,
-   "asof": "2026-12-06T17:54:10.000Z"
+   "p": 61.23,
+   "ch": -0.03,
+   "asof": "2026-12-07T00:16:06.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7724,
-   "ch": 4.89,
-   "asof": "2026-12-06T17:54:15.000Z"
+   "p": 0.7731,
+   "ch": 0.39,
+   "asof": "2026-12-07T00:16:08.000Z"
   },
   {
    "s": "Apple",
@@ -409,9 +409,9 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 46.123,
-   "ch": -0.56,
-   "asof": "2026-12-04T21:59:58.000Z"
+   "p": 47.28,
+   "ch": 2.51,
+   "asof": "2026-12-07T00:06:10.000Z"
   }
  ],
  "news": [
@@ -431,17 +431,17 @@
   ],
   [
    "Crypto",
-   "med",
-   "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
+   "high",
+   "Opinion | The Trump Crypto Crash",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5"
+   "Bitcoin Steadies After Reassurances Over AI Encryption Threats",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5"
   ],
   [
    "Stocks",
@@ -453,9 +453,9 @@
   [
    "Stocks",
    "med",
-   "5 big things we're watching in the stock market in the week ahead",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5"
+   "The stock market has become impossible to value",
+   "The Economist",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5"
   ],
   [
    "Commodities",
@@ -463,13 +463,6 @@
    "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
    "WSJ",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "World petrol body OPEC under strain as Iraq considers withdrawing",
-   "DW.com",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5"
   ]
  ]
 }
