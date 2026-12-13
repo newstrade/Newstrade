@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:10:05.872Z",
+ "updated": "2026-12-13T02:57:21.305Z",
  "events": [
   {
    "iso": "2026-12-07T04:15:00-05:00",
@@ -252,7 +252,7 @@
    "d": 4,
    "p": 1.0791,
    "ch": 0.2,
-   "asof": "2026-12-11T22:29:09.000Z"
+   "asof": "2026-12-11T22:29:45.000Z"
   },
   {
    "s": "GBP/USD",
@@ -260,7 +260,7 @@
    "d": 4,
    "p": 1.2918,
    "ch": 0.05,
-   "asof": "2026-12-11T22:29:09.000Z"
+   "asof": "2026-12-12T19:59:41.000Z"
   },
   {
    "s": "USD/JPY",
@@ -276,7 +276,7 @@
    "d": 4,
    "p": 0.6526,
    "ch": 0.32,
-   "asof": "2026-12-12T05:50:12.000Z"
+   "asof": "2026-12-12T22:29:43.000Z"
   },
   {
    "s": "USD/CAD",
@@ -284,7 +284,7 @@
    "d": 4,
    "p": 1.4382,
    "ch": -0.15,
-   "asof": "2026-12-12T05:20:20.000Z"
+   "asof": "2026-12-12T22:00:43.000Z"
   },
   {
    "s": "USD/CHF",
@@ -298,17 +298,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47749.02,
-   "ch": 1.74,
-   "asof": "2026-12-12T11:10:02.000Z"
+   "p": 47925.65,
+   "ch": 0.68,
+   "asof": "2026-12-13T02:57:13.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1463.98,
-   "ch": 1.05,
-   "asof": "2026-12-12T11:10:01.000Z"
+   "p": 1470.52,
+   "ch": 0.88,
+   "asof": "2026-12-13T02:57:14.000Z"
   },
   {
    "s": "S&P 500",
@@ -332,7 +332,7 @@
    "d": 2,
    "p": 48993.88,
    "ch": -0.31,
-   "asof": "2026-12-11T21:40:00.000Z"
+   "asof": "2026-12-11T21:40:01.000Z"
   },
   {
    "s": "Gold",
@@ -364,7 +364,7 @@
    "d": 3,
    "p": 17.4309,
    "ch": -1.1,
-   "asof": "2026-12-12T05:20:20.000Z"
+   "asof": "2026-12-12T22:00:43.000Z"
   },
   {
    "s": "USD/NGN",
@@ -378,17 +378,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.08,
-   "ch": 1.41,
-   "asof": "2026-12-12T11:10:02.000Z"
+   "p": 57.63,
+   "ch": 0.95,
+   "asof": "2026-12-13T02:57:13.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7815,
-   "ch": 0.87,
-   "asof": "2026-12-12T11:10:01.000Z"
+   "p": 0.7818,
+   "ch": 0.56,
+   "asof": "2026-12-13T02:57:14.000Z"
   },
   {
    "s": "Apple",
@@ -426,59 +426,52 @@
  "news": [
   [
    "Forex",
-   "med",
-   "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTJrQmlDVURxSUM5QWNJVzBDc05iY005V2FkeEF6RDZOcnM3VjgwaWQtQ19vQ2R1YVNIeUhLUk5RZE02MEdlODcwcEpGc01COTZqT2N6dFQxeEd5MnczczFTVUdYYTNLMEIxWWo3cUo4aTVURlRSSzRxZWRaenpER2YyNDZLaVRBblBvbjB3QUxuMWxqRm1IemtlbXNPeTNNSmZveWNrTC1jZTlIc0VncllJTQ?oc=5"
-  ],
-  [
-   "Forex",
-   "med",
-   "US dollar set for eighth straight weekly gain against euro",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXV1Q3Q2R3JNLUpITFdVN05OTFJNcHVkOXdpV2VFNVFQTi1tVzhRVjBMaTgza3RnT3NsT3dKelNwdDBfdGFWbjRSbkZuSV96UExVcEctWnE0YmExOUdQdjBaSDF1ZUo2MmlYQjU4QXN4OGRNWThLTEZ0cy1HNmR5Zzlvb0VoR3dzclUxZFRqeFE?oc=5"
+   "high",
+   "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Breaking Bitcoin requires computing power that doesn’t exist yet",
+   "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1dMTTN3OXVkNU5Jd2pCR1NMdjZ4QjNzbVc2WVZTbUdwWkoxVTVZWUp1cnY4N3hkNkFJbUNIVFJENWtOSlFnWS0xN1hlZktNZEVrRlMwaDdKNThDLXFlLWNVLXlVNVhhY181NnQzZHYtcVRsMEtTNU1taFdENGZvUF82d3RWWTR3aVQtam02NGNNX3diMGVyaUJHell1dlFlQVd1T3hYaVpCSUZWbGJGd1NJWWE5ZXNDQnJlRA?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Anthropic Is Joining the Nasdaq 100—and CoreWeave Is Getting the Boot",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcmR5UzhTYkZjNXRkQmRzLURnRV95S1V0M2dTZDFFcEwwX1NnVl9BVU1PdzVNOW5XOEFCY1FHeWlJWDA0eUM1dEpCRGhYcU5GUVMxWlhxQjh5alFqNVBuNVhHQkpXNEV3YUMzaEljNzIwWm9oMkg5bmZQUDgydUtWOFYtN0k?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "The Stock Market Has Repeated a Pattern Seen Only 6 Times in Nearly a Century. History Says What Tends to Come Next.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGJuanZGN3pVUWl2NnNoczRIdEEwTmVXWWtIMS1MX2t5R0JTZlVrcFpweVh0al91eEZ6VUc3SXdoNFJZQS1GNDEtV2lxSUxfaGFoTnRKRDYxS09hdGtuZlBMM1hUOTV2N3hTRG5zRVhFNUU1YWE2VlRob0VFR01sWWcwbkVVOTNWNUVQTWhrUkN1TXNzU2h4Z3AtemxTWEVRRGVoV2U0TFlmeDM1SG0yZzdiR3JhY1FmT3pEQ2ViOGZ2TXVnRTZHYlIzb202MkNkMFZ0UU11STBzYTFZd0l5OGFRVV9Cc0YwNEZUT0d3?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "China and Europe Lead a Global Push for Electrification",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXNjlidFg2Q1BWdGJGRjhTU0x1SGJXeTJJQlVIN0FiQW1NbXhfSDU2WXB0RGJtendSNGFVTG9JbWZna0dXUlFlNzJtS0M5bi1SdTRyNWJvUXhSaFJnbVBQUzAyaTNWZFV4V1o3VmVrTGtRNmUzeEtfQkZ6M1pSNktpNFBkZ0FoYzYxbDZiWHVQT3B4RkNxRklZcndyZG9XZENZcFdR0gGrAUFVX3lxTE5GQUJkNWIyWjZmdzVzTldPTVJISDZpdENRUm1rZmlaQjdITXBjUThhTy15V3RfbGFrLU5UUzluQVFpQkh6SUsxWlA0ejZSNlhJaGd6SnAwWjlyYTQ1b3JGZTZfTU0xRkdBeUpWMGdITGwwcTg5bDNvdG05eGl5SnNJTzQ2aEJUNlVzemRhb0duUk5FX01pelZNRzJSV29CbVoxUzVWcm0wWFRsWQ?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Helmerich & Payne (HP) Slides On Oil Price And Saudi Disruption As Fair Value Stays In View",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDc5S085WEx3ZkpGMDFuT2plLWNMZDFsVFVFb29GLThOdVdBc3RxQmYzQlhTUzNfa3RBdWl3SVo5THMyaXdTWVpCQmxSSnYySVlPOTJocU1JaVo1NmYwU0tfb1Vwc2xxRUhuS0JaUndNbU5MUW1TRk43NFgwZXdhVHNwbHhlTVVxX2EwckZ4YkR5bUV4dzhWSzM1WkFwWVdka0hoWXRTX3dyMkpJ?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Stock Futures Steady as Investors Catch Breath After Thursday Selloff",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2FIZUdBTm5CajdfWkxKSXRDT21nNzBVMmJ2bUQ4LUJuU0txZEVTNnB0ZjRGS3hXWDZ5b2tNY1hBRTAxM0Z2R0dtLWdXRGkxdDNaVkUyOGZxcS1uR0VaLTN3S0c0UzNHekpGX3NTeEgybXpab3Bsdm13Ym1xOEFJQmdPQ09yS2dOR3pNMXZSX1FKaC1qMnpiNFZsdDFWQ1RER3pZZVhB?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil falls on US House vote to curb Iran war, Netanyahu departure",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Crude Oil Closes Lower as Rig Count Trends Above Average",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3?oc=5"
+   "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLW8tQUVRNFJGZldUNmdnUlhzWjJ3OVNtMnd6TmFjN3NScXRWR0NXemhVTGd3aUlQX3NXU2dGdHZkYWE0SXZZcTlnR0p4UUdYOWp6M2xwc2NxTnZXYjNDMlA4MkZJbHFyQXFjUDRZaGpocHR3TTFvUDJHUGNQd0JIX3dubG9CWXpCd3o1VWE5NTBmZmRPX1NiMm93?oc=5"
   ]
  ]
 }
