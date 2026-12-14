@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:48:55.465Z",
+ "updated": "2026-12-14T07:57:31.234Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -331,65 +331,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0791,
-   "ch": 0.2,
-   "asof": "2026-12-11T22:29:45.000Z"
+   "p": 1.0774,
+   "ch": -0.16,
+   "asof": "2026-12-14T07:56:43.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2918,
-   "ch": 0.05,
-   "asof": "2026-12-12T19:59:41.000Z"
+   "p": 1.2898,
+   "ch": -0.15,
+   "asof": "2026-12-14T07:56:43.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.37,
-   "ch": -0.09,
-   "asof": "2026-12-11T21:59:47.000Z"
+   "p": 161.627,
+   "ch": 0.16,
+   "asof": "2026-12-14T07:57:30.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6526,
-   "ch": 0.32,
-   "asof": "2026-12-13T16:23:46.000Z"
+   "p": 0.6509,
+   "ch": -0.26,
+   "asof": "2026-12-14T07:55:43.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4377,
-   "ch": -0.18,
-   "asof": "2026-12-13T17:39:07.000Z"
+   "p": 1.4388,
+   "ch": 0.04,
+   "asof": "2026-12-14T07:57:31.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8625,
-   "ch": -0.23,
-   "asof": "2026-12-13T05:20:23.000Z"
+   "p": 0.8641,
+   "ch": 0.13,
+   "asof": "2026-12-14T07:57:31.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47881.03,
-   "ch": 0.59,
-   "asof": "2026-12-13T17:48:50.000Z"
+   "p": 47281.18,
+   "ch": -0.63,
+   "asof": "2026-12-14T07:57:25.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1475.03,
-   "ch": 1.19,
-   "asof": "2026-12-13T17:48:53.000Z"
+   "p": 1483.93,
+   "ch": 0.99,
+   "asof": "2026-12-14T07:57:25.000Z"
   },
   {
    "s": "S&P 500",
@@ -419,57 +419,57 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3743.7,
-   "ch": -0.06,
-   "asof": "2026-12-11T21:59:55.000Z"
+   "p": 3727.6,
+   "ch": -0.43,
+   "asof": "2026-12-14T07:47:03.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 77.2,
-   "ch": -5.75,
-   "asof": "2026-12-11T21:59:58.000Z"
+   "p": 77.71,
+   "ch": 0.66,
+   "asof": "2026-12-14T07:47:06.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 130.12,
-   "ch": 0.07,
-   "asof": "2026-12-13T17:39:35.000Z"
+   "ch": 0,
+   "asof": "2026-12-14T06:48:12.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.4307,
-   "ch": -1.1,
-   "asof": "2026-12-13T17:39:07.000Z"
+   "p": 17.5316,
+   "ch": 0.58,
+   "asof": "2026-12-14T07:57:31.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
    "p": 1368.25,
-   "ch": 0.14,
-   "asof": "2026-12-13T17:39:06.000Z"
+   "ch": 0,
+   "asof": "2026-12-14T03:01:42.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.63,
-   "ch": 0.95,
-   "asof": "2026-12-13T17:48:51.000Z"
+   "p": 57.7,
+   "ch": 0.4,
+   "asof": "2026-12-14T07:57:26.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7858,
-   "ch": 1.07,
-   "asof": "2026-12-13T17:48:51.000Z"
+   "p": 0.7822,
+   "ch": -0.47,
+   "asof": "2026-12-14T07:57:12.000Z"
   },
   {
    "s": "Apple",
@@ -499,53 +499,60 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.682,
-   "ch": -1.45,
-   "asof": "2026-12-11T21:59:59.000Z"
+   "p": 43.28,
+   "ch": -0.92,
+   "asof": "2026-12-14T07:47:20.000Z"
   }
  ],
  "news": [
   [
-   "Crypto",
+   "Forex",
    "med",
-   "2027 Will Be Unlike Anything We’ve ‘Ever Seen’—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price ‘Game-Changer’",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVXExZS1fdjdhRWVwSWRNbXRhMjZFbEktTkJvYnlETHBXT2xkMncwOUVHazVPblhIZUtLbF9YTEhpeUVlbGF4c2xsbHFGYU1rYmh1cFIwbEdKVXNSd0x2OUhMU0d2dHNjVDhZZGRzZTZUaWhxaTlZQk1UeklmYmJ1QlhVZzd6OHdoYVZMaVZFbWhhdGVOT19LUzRQNWdrU3RET25YaWxDUTlQbVVSYmxHQ1VYbGdtV3k1TmlLNU05cEloOENSQ0FjSFR2WWwtbGZFaVpqaUVXQjB4ZjFPZExMd1pNSl9YbU5NeEN6UEY4YXlxMHNreS1rYVFBdUJxMVZkZG44cHprMTE?oc=5"
+   "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5"
   ],
   [
-   "Crypto",
+   "Forex",
    "med",
-   "If bitcoin's (BTC) cryptography is at risk, so is your bank's",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDhlcnFrTmhqcE90RXJpVkpkUXVITmdVRkRTRElwYlBRc2xzRXVHU1BzZkVkQU1GV2RuODhGMVFpeS0wWVp2WHI2ZjZydUFubHJ1RDZLM01iRjNHNEZsbXRzY1pjZnczaVA2bzZWamZ1YmJORjNtT3VEWm56UFZ0X2NWbjdUYWI5UVpCYjFsMWxMdERUYXNMNDB0ckpMRXhrX2lXbmdjTmxDM240MnliMGtMZVRtU0YwaG11dDZpVFhRbTBo?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Wall Street’s Feared Investor Fights to Save His Crumbling Empire",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV1ZtLVpzZlVUQW9KTHYyLWgxUmxEQ0hHcURhYlFSVXRKbE5KbXNIeENXaFVjUGZ5ZHBMMFVzbmg0ZlNRTnJCLTZ5Q1BxWlpBeFBuaTBKS3Vtb1I3UEJtcFpDZWdMS0lOdzMzTXF6eGJxZDJPa2M3NmprSFVzN0M3aVZKNnV4ZzBjODNTX09WczVyTUxMV1NDUlU3eHh3WVlXcTZN?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Weekly column: Crude oil plunges as global markets brace for winter volatility",
+   "Forex Today: Calm start to week ahead of key events and data releases",
    "FXStreet",
-   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnVRQndkbFkwNTZVNnZUc09NVndtLXhMQ3VOTTNTMjZTRnRZYmo3RVIweDVsY1E4blFVUDJsVm90YlFkVkVwMWJzS2U5M0haeVFxaUZFYlJ6SlBuNWt1N2w2SHZ3UzYtRm5ZeGRhVWRpYXk2Y3J6Z2JEWlhBUkZCRnllNzRwNHZSMktTS203NzhqMjFsUWhOZ3V4OVlVT2l5VVlZcVJjSHdtNGMxejhyRV9HMGVPYU5NV3BSbW5TcVNCUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElIeHZMQ2x3TFZsNU5TVnR4bWtDbWRVTzY2a0htTWVmSHRKMmk4Y055SGxnTUxPcDg5SndSbDVCWkIzUWxlTEFOQ2NXUVpuQzJVb29yYkpUYlJ5UlFkZmZoRkZfLTlGamJFV0E3aXBXeUplRy1Gd2FLQ0RLV1d0LTZCZDl6R1dQV1VJZEt2Z19uMnZhUXlTN1ZVZHp3VGxVbkQxMTRXcXYzVDUwSTQ1Nw?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHdpWk9EUDQwcmJwS2VpRjlIRjYyRXpvR1JQWGljODc3MF9VWURzNFF1QWdFX2R6dWlnOUlaMmFob0NLUTEyQXpja3phUEl4cVRPbkNjTkxjRlVtMmEyZzdpclJLSklWekdfTVZSbHdqbmhfZW5haEJUMVphdlBIeTRpUVl6LTRaX3B3VFhLbU1OWTlUSDc0RXNPZUtEcFRrc2VSRC0xUlpzQ3pWRmE3VTB6Rm1EYlZ0X0RFTFJTZkNYbmZlWkR5ZEln?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5"
+  ],
+  [
+   "Stocks",
+   "high",
+   "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Asian Equities Rise as Tech Stocks Rebound",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUNrYXUzNkV2STBnS3BOMTdPb1BXbUNSeXJ1RjUtZktlSU5wU011dU9QTDNPTF9TMkdFT2tVZW8wa1dwSDEtZmwtbHZlN2tQOTBBdDI0dXVxb3BPbF9Ka0FYRGlacDNybUJKM1U5VUJnWERLWTk5ajZLSVFqRHowRDM4TEJvVGxTUDlneXFCRQ?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Gold prices fell sharply in 2026. Will they recover in 2027?",
-   "Euronews",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR?oc=5"
+   "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5"
   ]
  ]
 }
