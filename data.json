@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:57:31.234Z",
+ "updated": "2026-12-15T05:12:34.898Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -26,15 +26,6 @@
    "name": "Trimmed CPI y/y",
    "fc": "1.9%",
    "prev": "1.8%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-14T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "med",
-   "name": "Common CPI y/y",
-   "fc": "2.6%",
-   "prev": "2.5%",
    "act": ""
   },
   {
@@ -69,7 +60,7 @@
    "tag": "USD",
    "imp": "high",
    "name": "PPI m/m",
-   "fc": "-0.2%",
+   "fc": "-0.1%",
    "prev": "0.3%",
    "act": ""
   },
@@ -96,7 +87,7 @@
    "tag": "EUR",
    "imp": "med",
    "name": "French Flash Manufacturing PMI",
-   "fc": "48.0",
+   "fc": "47.9",
    "prev": "47.9",
    "act": ""
   },
@@ -123,7 +114,7 @@
    "tag": "EUR",
    "imp": "med",
    "name": "German Flash Services PMI",
-   "fc": "54.7",
+   "fc": "54.6",
    "prev": "54.0",
    "act": ""
   },
@@ -177,7 +168,7 @@
    "tag": "AUD",
    "imp": "high",
    "name": "Employment Change",
-   "fc": "20.5K",
+   "fc": "23.0K",
    "prev": "-43.5K",
    "act": ""
   },
@@ -213,7 +204,7 @@
    "tag": "GBP",
    "imp": "high",
    "name": "MPC Official Bank Rate Votes",
-   "fc": "6-0-3",
+   "fc": "5-0-4",
    "prev": "9-0-0",
    "act": ""
   },
@@ -249,7 +240,7 @@
    "tag": "USD",
    "imp": "med",
    "name": "Philly Fed Manufacturing Index",
-   "fc": "11.8",
+   "fc": "12.3",
    "prev": "6.3",
    "act": ""
   },
@@ -294,7 +285,7 @@
    "tag": "GBP",
    "imp": "med",
    "name": "Retail Sales m/m",
-   "fc": "-0.2%",
+   "fc": "-0.3%",
    "prev": "0.7%",
    "act": ""
   },
@@ -331,228 +322,235 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0774,
-   "ch": -0.16,
-   "asof": "2026-12-14T07:56:43.000Z"
+   "p": 1.0738,
+   "ch": -0.08,
+   "asof": "2026-12-15T05:11:44.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2898,
-   "ch": -0.15,
-   "asof": "2026-12-14T07:56:43.000Z"
+   "p": 1.2843,
+   "ch": -0.06,
+   "asof": "2026-12-15T05:11:44.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.627,
-   "ch": 0.16,
-   "asof": "2026-12-14T07:57:30.000Z"
+   "p": 161.835,
+   "ch": 0.07,
+   "asof": "2026-12-15T05:12:34.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6509,
-   "ch": -0.26,
-   "asof": "2026-12-14T07:55:43.000Z"
+   "p": 0.6452,
+   "ch": -0.08,
+   "asof": "2026-12-15T05:11:44.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4388,
-   "ch": 0.04,
-   "asof": "2026-12-14T07:57:31.000Z"
+   "p": 1.4432,
+   "ch": 0.03,
+   "asof": "2026-12-15T05:12:34.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8641,
-   "ch": 0.13,
-   "asof": "2026-12-14T07:57:31.000Z"
+   "p": 0.8682,
+   "ch": 0.18,
+   "asof": "2026-12-15T05:12:34.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47281.18,
-   "ch": -0.63,
-   "asof": "2026-12-14T07:57:25.000Z"
+   "p": 44712.43,
+   "ch": -2.16,
+   "asof": "2026-12-15T05:12:31.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1483.93,
-   "ch": 0.99,
-   "asof": "2026-12-14T07:57:25.000Z"
+   "p": 1380.68,
+   "ch": -0.19,
+   "asof": "2026-12-15T05:12:30.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
-   "p": 7066.17,
-   "ch": 0.28,
-   "asof": "2026-12-11T21:39:52.000Z"
+   "p": 6984.58,
+   "ch": -1.15,
+   "asof": "2026-12-14T21:53:31.000Z"
   },
   {
    "s": "Nasdaq",
    "m": "Stocks",
    "d": 2,
-   "p": 23587.96,
-   "ch": 1.09,
-   "asof": "2026-12-11T22:15:59.000Z"
+   "p": 23308.75,
+   "ch": -1.18,
+   "asof": "2026-12-14T22:15:59.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 48993.88,
-   "ch": -0.31,
-   "asof": "2026-12-11T21:40:01.000Z"
+   "p": 48499.55,
+   "ch": -1.01,
+   "asof": "2026-12-14T21:53:36.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3727.6,
-   "ch": -0.43,
-   "asof": "2026-12-14T07:47:03.000Z"
+   "p": 3727.3,
+   "ch": 1.02,
+   "asof": "2026-12-15T05:02:31.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 77.71,
-   "ch": 0.66,
-   "asof": "2026-12-14T07:47:06.000Z"
+   "p": 77.87,
+   "ch": 0.45,
+   "asof": "2026-12-15T05:02:03.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
-   "p": 130.12,
+   "p": 130.13,
    "ch": 0,
-   "asof": "2026-12-14T06:48:12.000Z"
+   "asof": "2026-12-15T03:48:16.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.5316,
-   "ch": 0.58,
-   "asof": "2026-12-14T07:57:31.000Z"
+   "p": 17.6124,
+   "ch": -0.02,
+   "asof": "2026-12-15T05:12:34.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1368.25,
-   "ch": 0,
-   "asof": "2026-12-14T03:01:42.000Z"
+   "p": 1369,
+   "ch": -0.01,
+   "asof": "2026-12-15T03:48:16.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.7,
-   "ch": 0.4,
-   "asof": "2026-12-14T07:57:26.000Z"
+   "p": 55.35,
+   "ch": -0.8,
+   "asof": "2026-12-15T05:12:33.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7822,
-   "ch": -0.47,
-   "asof": "2026-12-14T07:57:12.000Z"
+   "p": 0.7412,
+   "ch": -0.51,
+   "asof": "2026-12-15T05:12:31.000Z"
   },
   {
    "s": "Apple",
    "m": "Stocks",
    "d": 2,
-   "p": 338.65,
-   "ch": -0.81,
-   "asof": "2026-12-11T21:00:01.000Z"
+   "p": 332.67,
+   "ch": -1.77,
+   "asof": "2026-12-14T21:00:01.000Z"
   },
   {
    "s": "Tesla",
    "m": "Stocks",
    "d": 2,
-   "p": 349.17,
-   "ch": 0.37,
-   "asof": "2026-12-11T21:00:01.000Z"
+   "p": 362.57,
+   "ch": 3.84,
+   "asof": "2026-12-14T21:00:00.000Z"
   },
   {
    "s": "Nvidia",
    "m": "Stocks",
    "d": 2,
-   "p": 127.53,
-   "ch": 1.56,
-   "asof": "2026-12-11T21:00:00.000Z"
+   "p": 123.62,
+   "ch": -3.07,
+   "asof": "2026-12-14T21:00:00.000Z"
   },
   {
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.28,
-   "ch": -0.92,
-   "asof": "2026-12-14T07:47:20.000Z"
+   "p": 42.7,
+   "ch": 1.38,
+   "asof": "2026-12-15T05:02:28.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+   "Dollar at one-year high; pressure ahead from central bank rate moves",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5"
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Forex Today: Calm start to week ahead of key events and data releases",
-   "FXStreet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeElIeHZMQ2x3TFZsNU5TVnR4bWtDbWRVTzY2a0htTWVmSHRKMmk4Y055SGxnTUxPcDg5SndSbDVCWkIzUWxlTEFOQ2NXUVpuQzJVb29yYkpUYlJ5UlFkZmZoRkZfLTlGamJFV0E3aXBXeUplRy1Gd2FLQ0RLV1d0LTZCZDl6R1dQV1VJZEt2Z19uMnZhUXlTN1ZVZHp3VGxVbkQxMTRXcXYzVDUwSTQ1Nw?oc=5"
+   "Won’s Gains Over Peers Taiwan Dollar, Yen Seen Holding Into 2027: KRW/USD",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHlJYmZmeUhJMFRhS1AwQ01yNUpBelhZazg4dG9LZDh3N19uVzdic0hjdmxUOGNqTlBPV2V3MkJpZ21Xa2JvMG5QbE1TRzc2VnVMZG4wRDF1Qi1aQnZ0ekgzMUZGZTZnMUlvMWw1ODNfa0k5cV9LZ2tVN2N6aWdoSWxSNHNyaHFUV08xdnhvRHBJUkpucTUwbUI2V2paeEJjb0d0V24xOGZZdGQzX3g3MHhMeEY?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin could 'shoot itself in the foot' over SHRINCS, Belshe Warns",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHdpWk9EUDQwcmJwS2VpRjlIRjYyRXpvR1JQWGljODc3MF9VWURzNFF1QWdFX2R6dWlnOUlaMmFob0NLUTEyQXpja3phUEl4cVRPbkNjTkxjRlVtMmEyZzdpclJLSklWekdfTVZSbHdqbmhfZW5haEJUMVphdlBIeTRpUVl6LTRaX3B3VFhLbU1OWTlUSDc0RXNPZUtEcFRrc2VSRC0xUlpzQ3pWRmE3VTB6Rm1EYlZ0X0RFTFJTZkNYbmZlWkR5ZEln?oc=5"
+   "Bitcoin Fails to Gain Traction as Weak US Demand Persists",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEEwWVVUZ1dOeUcyZEZQeVJ0dTc5ZnhMS0hadHkzM2hsR05RZUtZbDRidFJLbVNrR3prWjU2cTQ2MzBzV2o4NlpwR0dpajA4dVRUWHY4MEt0c0d0a0JUQ0k2M2tjYWJGZmExcGRQdFBtVk5MN1FNVktqS1YxR2tueExTYjJ5VEVBZHVNRWNnVno3WURRUThJS3BqcVJUX3pqZHptSkw0TENBQmU4?oc=5"
   ],
   [
    "Crypto",
-   "med",
-   "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5"
-  ],
-  [
-   "Stocks",
    "high",
-   "UK Stock Market Today: FTSE 100 Futures Slip As Traders Brace For BOE Call",
+   "Bitcoin falls below $47,000 as traders price in more Fed rate hikes",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW5tYjNyRURDM1pTSzl1S09pSGlvc1hkRlNBbGRFV1RMZFdWbGFtUnphM3hXN2t5S012RHhZemRtNHhLZ2RkbWlzT1J0NHlHUVBGOFhoREN6NHQxbUtwWHViT200WFBZcE5yZEJrVEJTZHA5MUpxaHIzbUQ4eGJQNXJnalJNUFREQl9UQmM0LUFsZFdPbDluTkZoOXE1VjA?oc=5"
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHUwSWl6UVZZNUt4MEw3el9JbFY4VGZoWkxFTEFHaC1lZncyd01meENKZjkyTGZVTERYVEtPMFdqMV9jZGVVYWg3VFlkOWhmRXYyLW0zOHMxV1g4dzc4b1M4Vi1DVTZxQmtNZTc0SU5hOXZtNHB2YUxKQlNnWm9Ob29kd3ZEc2F6SmgyaVBJMGwtNTJ4aGhNNTBsdl9MaUlDN3dsWktYZWc2MmF4QlI1SWFibEIwUWZBaU0zVnQ0QU5KeEtnUFNmcHNJLTZVdHNfcEFr?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Asian Equities Rise as Tech Stocks Rebound",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUNrYXUzNkV2STBnS3BOMTdPb1BXbUNSeXJ1RjUtZktlSU5wU011dU9QTDNPTF9TMkdFT2tVZW8wa1dwSDEtZmwtbHZlN2tQOTBBdDI0dXVxb3BPbF9Ka0FYRGlacDNybUJKM1U5VUJnWERLWTk5ajZLSVFqRHowRDM4TEJvVGxTUDlneXFCRQ?oc=5"
+   "META_TITLE_QUOTE",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Wall Street indexes fall 1% as AI concerns persist",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN0h0TjRvb3RqYXFFS2lxSlpUUTJ1NEl2T3JwRE41YnRDdmluampHQTVwRkVqMmpKa293bGZFR3RCMTVZcGZseldVMXc3SS1xN3dKUHhLc084cFBHZWNULUVUODdKNzVFNFpJSlFqd01WSGdLcjYwSXp2VWxhVE9YZk1wbkJwdmJBYmJocnBEZGd3a3c2R29SZ1dTcDVfaGJWaURyRHFlSzg4SkVlczhnQWhPcUtyNng4b3JPRUtHUdIBxAFBVV95cUxNSF9icHc1dGwtRVNlWGFRX09qTDdBQm91WWk4enM3MVBuTFlFR1ZuSG1xeU8zd25YQXJhVFZsbUM4RDAzdXl3VnVMeVpOTFYtU2tkVExKUzV0OGdad1BZN0hUaDVVMnB0RU9jMlZJd0tUcFh4MExHeEFMVWxxVC16VlE1SmFFT2NuRzFIWFhldmx2VDNvNlR0NUo3MUZtNngtZHUzT2tESUo1d0dEOEFrVWRYNHJmM3NMU1o5N08wT3RTb2JV?oc=5"
+   "COMMENTARY: China's crude oil storage surged in November, but may ease",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGpGVHBhbXh1TnZqQ2xyV2owckxfNUZyQk1XZm9WOUJfNktjd2l3QmpJd3d5LU1MZWJ0SFU4ZXo5enN4Vlh6cHpzQXJkRnhIblVmVUpDaUpvWl9IVGpnTmdwbmswRF9pSTFKSy16YWVXRE5mdS1GcnppZ1dOeFB6am9vWjRvd3FpcGxOaWVlVkY0X3hqNVFVNlZvYXJXSl9OeHVJWjR1TGFsNHJ2ZGt1aFVMdmQtZFZJZ3c?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "Al Jazeera",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5"
   ]
  ]
 }
