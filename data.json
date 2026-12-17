@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:45:59.870Z",
+ "updated": "2026-12-17T02:28:17.358Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -322,72 +322,72 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0672,
-   "ch": -0.88,
-   "asof": "2026-12-16T21:45:45.000Z"
+   "p": 1.0684,
+   "ch": 0.08,
+   "asof": "2026-12-17T02:27:46.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2758,
-   "ch": -0.71,
-   "asof": "2026-12-16T21:45:45.000Z"
+   "p": 1.2771,
+   "ch": 0.1,
+   "asof": "2026-12-17T02:27:46.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 162.207,
-   "ch": 0.27,
-   "asof": "2026-12-16T21:45:58.000Z"
+   "p": 162.118,
+   "ch": -0.02,
+   "asof": "2026-12-17T02:28:16.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6389,
-   "ch": -0.76,
-   "asof": "2026-12-16T21:45:45.000Z"
+   "p": 0.6414,
+   "ch": 0.36,
+   "asof": "2026-12-17T02:27:46.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4481,
-   "ch": 0.45,
-   "asof": "2026-12-16T21:45:59.000Z"
+   "p": 1.4462,
+   "ch": -0.12,
+   "asof": "2026-12-17T02:28:16.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.873,
-   "ch": 0.77,
-   "asof": "2026-12-16T21:45:59.000Z"
+   "p": 0.8723,
+   "ch": 0.07,
+   "asof": "2026-12-17T02:28:15.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 43993.65,
-   "ch": -0.55,
-   "asof": "2026-12-16T21:45:58.000Z"
+   "p": 44807.94,
+   "ch": 1.88,
+   "asof": "2026-12-17T02:28:09.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1349.84,
-   "ch": -2.16,
-   "asof": "2026-12-16T21:45:55.000Z"
+   "p": 1389.06,
+   "ch": 2.24,
+   "asof": "2026-12-17T02:28:15.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
    "p": 6974.08,
-   "ch": 1.17,
+   "ch": -0.15,
    "asof": "2026-12-16T21:36:38.000Z"
   },
   {
@@ -396,71 +396,71 @@
    "d": 2,
    "p": 23448.498,
    "ch": 1.48,
-   "asof": "2026-12-16T21:45:59.000Z"
+   "asof": "2026-12-16T22:15:59.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
    "p": 47916.42,
-   "ch": 0.43,
+   "ch": -1.2,
    "asof": "2026-12-16T21:36:46.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3679.6,
-   "ch": -1.56,
-   "asof": "2026-12-16T21:35:34.000Z"
+   "p": 3699,
+   "ch": 1.65,
+   "asof": "2026-12-17T02:18:07.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 78.79,
-   "ch": 3.56,
-   "asof": "2026-12-16T21:35:49.000Z"
+   "p": 79.3,
+   "ch": 1.23,
+   "asof": "2026-12-17T02:18:03.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
-   "p": 130.3,
-   "ch": 0.07,
-   "asof": "2026-12-16T19:50:32.000Z"
+   "p": 130.24,
+   "ch": 0,
+   "asof": "2026-12-16T23:15:12.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7289,
-   "ch": 0.68,
-   "asof": "2026-12-16T21:45:59.000Z"
+   "p": 17.6785,
+   "ch": -0.29,
+   "asof": "2026-12-17T02:28:17.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1374.25,
-   "ch": 0.38,
-   "asof": "2026-12-16T21:32:14.000Z"
+   "p": 1377,
+   "ch": -0.01,
+   "asof": "2026-12-17T00:12:15.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 54.06,
-   "ch": -1.48,
-   "asof": "2026-12-16T21:45:53.000Z"
+   "p": 55.18,
+   "ch": 1.89,
+   "asof": "2026-12-17T02:28:16.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7282,
-   "ch": -1.76,
-   "asof": "2026-12-16T21:45:55.000Z"
+   "p": 0.74,
+   "ch": 0.94,
+   "asof": "2026-12-17T02:28:12.000Z"
   },
   {
    "s": "Apple",
@@ -490,9 +490,9 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.605,
-   "ch": -1.68,
-   "asof": "2026-12-16T21:35:14.000Z"
+   "p": 42.96,
+   "ch": 2.85,
+   "asof": "2026-12-17T02:17:54.000Z"
   }
  ],
  "news": [
@@ -505,10 +505,38 @@
   ],
   [
    "Forex",
-   "high",
-   "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+   "med",
+   "Europe names its next central bank chief",
+   "Axios",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tQmR6aUdGUWlwNUh4cXdVM2J0eGMyY1BQZF9NUG1nd01idlRiMHRXb2Z4anZuNGo2OHFxWjZaQzdSU0FLTDNsVnRjUWxBWGlTNllTWTJ6Z1ZGd1Ixd2hqdGNxRThHN1J2VzFjdy1PMHNCTkljOXJaeGxDNA?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Bitcoin’s 50% Rout Stands Out Even in a Year of Global Turmoil",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0VmY29YYUZmYWdRTHQ5UkZlcFEzRXktZUFlYnQzWTFGS2tsdkpENG80dGdVcUlNdUVnTGw1Nm5CcnBQZ0Fxck9hU2tJcXU1ZmRLOUw4anZjOGUtUVRMTUdvaWRPeWxtTXEzMTJoTkUyNHNYemQtSGtPU3U5bkpjaWFoSWVaM1FWaGxvNHFXNWJ4NE1PX3g2RUN4U3hCZGNlenZZdV9rM2paVS1VYWU2TGFDYTM?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "For the first time in three years, bitcoin is falling harder than other coins",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmtEWFR2Rk5YREx4MXU1U1R6WUFHeEQwc1k1ZEdPQXZETnI5eUlrcERxMXFqMndCUzRQWmE4R25IRXFuMjR2amVkeF8tdEdIaG04RjQwV1pUQjc1eVdKaW43TG9NMWV0V0tyREQyUU5iVXB1RTVqSDE2RlRMU20xZ2U5VUExcmJhcWxXWjRJQXRzYjVEV1BNWEFYTmRZYzMwQTRJTzQ5Z1BlOEh5aEk0Q3ZIWmdGd2k3V1lYZw?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "US stocks rally, powered by tech shares",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5"
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjRySmZmQ3lKUTl3VEpEQ3hDRkpGUXNhNzZBUEQ2MGlpd3ZLbnhQRU5DT0x6NlQyOTZySHlhYlhNQm4zZlNiZnBLNnp0bjlMVHJteGhVQVR4UzUwUE1SMFRMQXlmaEhPQ0VCaG9sSk12eEp0ZUdQWTlMS0ZRNURYZFVGVm1jZkRfTkJRd1FYMWJpYnJtRVdtSF9nc04xcERnU3hGek1UVUFIZGtPdmFiWEJBUHlNTUhqeHNnaXZ6WFN3V1dxZTY1d05Jdmh6ckhUSzh4bVlwSFFLNlZfQlFKV3pmTkxJSlRhSlpOaHpsWDhIelNSaG5Qak5jTGs?oc=5"
   ],
   [
    "Commodities",
@@ -520,9 +548,9 @@
   [
    "Commodities",
    "med",
-   "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5"
+   "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
   ]
  ]
 }
