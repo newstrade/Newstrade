@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:28:17.358Z",
+ "updated": "2026-12-17T09:54:22.289Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -322,65 +322,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0684,
-   "ch": 0.08,
-   "asof": "2026-12-17T02:27:46.000Z"
+   "p": 1.0705,
+   "ch": 0.28,
+   "asof": "2026-12-17T09:53:44.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2771,
-   "ch": 0.1,
-   "asof": "2026-12-17T02:27:46.000Z"
+   "p": 1.2785,
+   "ch": 0.21,
+   "asof": "2026-12-17T09:53:44.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 162.118,
-   "ch": -0.02,
-   "asof": "2026-12-17T02:28:16.000Z"
+   "p": 161.962,
+   "ch": -0.11,
+   "asof": "2026-12-17T09:54:21.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6414,
-   "ch": 0.36,
-   "asof": "2026-12-17T02:27:46.000Z"
+   "p": 0.6422,
+   "ch": 0.49,
+   "asof": "2026-12-17T09:53:44.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4462,
-   "ch": -0.12,
-   "asof": "2026-12-17T02:28:16.000Z"
+   "p": 1.4449,
+   "ch": -0.21,
+   "asof": "2026-12-17T09:54:21.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8723,
-   "ch": 0.07,
-   "asof": "2026-12-17T02:28:15.000Z"
+   "p": 0.8696,
+   "ch": -0.24,
+   "asof": "2026-12-17T09:54:21.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 44807.94,
-   "ch": 1.88,
-   "asof": "2026-12-17T02:28:09.000Z"
+   "p": 44949.26,
+   "ch": 2.2,
+   "asof": "2026-12-17T09:54:19.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1389.06,
-   "ch": 2.24,
-   "asof": "2026-12-17T02:28:15.000Z"
+   "p": 1407.13,
+   "ch": 3.57,
+   "asof": "2026-12-17T09:54:19.000Z"
   },
   {
    "s": "S&P 500",
@@ -410,17 +410,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3699,
-   "ch": 1.65,
-   "asof": "2026-12-17T02:18:07.000Z"
+   "p": 3701.7,
+   "ch": 1.73,
+   "asof": "2026-12-17T09:44:15.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 79.3,
-   "ch": 1.23,
-   "asof": "2026-12-17T02:18:03.000Z"
+   "p": 79.37,
+   "ch": 1.83,
+   "asof": "2026-12-17T09:44:14.000Z"
   },
   {
    "s": "USD/KES",
@@ -428,39 +428,39 @@
    "d": 2,
    "p": 130.24,
    "ch": 0,
-   "asof": "2026-12-16T23:15:12.000Z"
+   "asof": "2026-12-17T07:04:44.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.6785,
-   "ch": -0.29,
-   "asof": "2026-12-17T02:28:17.000Z"
+   "p": 17.6564,
+   "ch": -0.42,
+   "asof": "2026-12-17T09:54:22.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1377,
-   "ch": -0.01,
-   "asof": "2026-12-17T00:12:15.000Z"
+   "p": 1379.25,
+   "ch": 0.15,
+   "asof": "2026-12-17T09:44:24.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 55.18,
-   "ch": 1.89,
-   "asof": "2026-12-17T02:28:16.000Z"
+   "p": 56.37,
+   "ch": 4.09,
+   "asof": "2026-12-17T09:54:18.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.74,
-   "ch": 0.94,
-   "asof": "2026-12-17T02:28:12.000Z"
+   "p": 0.7561,
+   "ch": 3.14,
+   "asof": "2026-12-17T09:54:08.000Z"
   },
   {
    "s": "Apple",
@@ -490,39 +490,39 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.96,
-   "ch": 2.85,
-   "asof": "2026-12-17T02:17:54.000Z"
+   "p": 43.54,
+   "ch": 4.24,
+   "asof": "2026-12-17T09:44:09.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Japan’s yen continues slide, nearing low that triggered intervention",
-   "Al Jazeera",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUW4zZTRDNmF0UkpHSXFDSVVMU3YyU0hTRUw1NkN6N3lpN2ticllkZHdaWkVzaGU4a0t1eEVQUC0tNVc1S0tOOGlSWVhJUnpMSVJUckhJSy1sVTVwWEFoV0hHY1ljV1dCQTRHa3pseXhoQUl0UEl4Wkx6U3JKckpuSUZ5SGRDOWxrRjNkS0JHNkx1RzV1X3E3b3J2dG9lMDB3RU5NOG0tdjRqY3JqNGtsbdIBtgFBVV95cUxQbVA4U29wR3l2THlFcU9zY0RiLWRtdWpTVWZUMDk2NXZ6NDhtOFpkQUpqVW51dXdjQjFCbGY5MmJ5VjVWQUljTmtRRENzaFRWSDhqYVdUZnRWSXRieUtWNDg1NGl6bkRCOUlfZGhEcHV5R0RtMWk2M25CR2Q5bGJvejl1b21CUGNkRFJkNlo3enI4MWZzS2hiMlB5c1U2MjdtRXE4cUQyN2tHbE5NUWJNMlpZSkU0UQ?oc=5"
+   "Japan's yen intervention dilemma: When to act, and will it work?",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc19tOGVVZTlkOEtpOW1CSjBramliNUdqV3k5UTRpTTkwbVUtQnBJNFc2XzJGa3VvMnJmOHRPVzlFSDhGSzNMbUdrQzg1MXVibmZiUXUwbHMtb2RuSEZwdEthcFExeHB1R0s5SFllOFN1NDlOUUwyOHh2YzR2SWszLTU0SGVjZEtqNkZzWmtmbGVic1lQeF9UOVBTdFJrS1E?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Europe names its next central bank chief",
-   "Axios",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tQmR6aUdGUWlwNUh4cXdVM2J0eGMyY1BQZF9NUG1nd01idlRiMHRXb2Z4anZuNGo2OHFxWjZaQzdSU0FLTDNsVnRjUWxBWGlTNllTWTJ6Z1ZGd1Ixd2hqdGNxRThHN1J2VzFjdy1PMHNCTkljOXJaeGxDNA?oc=5"
+   "Philippine Central Bank Raises Rates for Fifth Time This Year",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin’s 50% Rout Stands Out Even in a Year of Global Turmoil",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0VmY29YYUZmYWdRTHQ5UkZlcFEzRXktZUFlYnQzWTFGS2tsdkpENG80dGdVcUlNdUVnTGw1Nm5CcnBQZ0Fxck9hU2tJcXU1ZmRLOUw4anZjOGUtUVRMTUdvaWRPeWxtTXEzMTJoTkUyNHNYemQtSGtPU3U5bkpjaWFoSWVaM1FWaGxvNHFXNWJ4NE1PX3g2RUN4U3hCZGNlenZZdV9rM2paVS1VYWU2TGFDYTM?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "For the first time in three years, bitcoin is falling harder than other coins",
+   "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
    "CoinDesk",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTmtEWFR2Rk5YREx4MXU1U1R6WUFHeEQwc1k1ZEdPQXZETnI5eUlrcERxMXFqMndCUzRQWmE4R25IRXFuMjR2amVkeF8tdEdIaG04RjQwV1pUQjc1eVdKaW43TG9NMWV0V0tyREQyUU5iVXB1RTVqSDE2RlRMU20xZ2U5VUExcmJhcWxXWjRJQXRzYjVEV1BNWEFYTmRZYzMwQTRJTzQ5Z1BlOEh5aEk0Q3ZIWmdGd2k3V1lYZw?oc=5"
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU29ucG0yZ1ZxREgwZFR3VGQweC1BLWgzQWtEZXZ5SXMyc3R5ckc0Z0g4a3BqSW1FdjZZVG9uU3h2eHkxVG9HMmk1cnBoZFhZdUhKR2hwZ3JJSVhzMnlwZHBxUXZPYVdYM212VzJuODVRLUtndXdWTUVBMGhTQUhzTnVhVlI1RDRuM25NcXVLX1R6UGZONU91RmdFOWtJd2NySjVOX3M1RGZBRmNEQUljOFZ5YUVwME9rMnpvLWF4bkdDRXZBRnJj?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5"
   ],
   [
    "Stocks",
@@ -534,9 +534,16 @@
   [
    "Stocks",
    "med",
-   "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+   "Nervous About the Stock Market? History Has Reassuring News for Investors.",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjRySmZmQ3lKUTl3VEpEQ3hDRkpGUXNhNzZBUEQ2MGlpd3ZLbnhQRU5DT0x6NlQyOTZySHlhYlhNQm4zZlNiZnBLNnp0bjlMVHJteGhVQVR4UzUwUE1SMFRMQXlmaEhPQ0VCaG9sSk12eEp0ZUdQWTlMS0ZRNURYZFVGVm1jZkRfTkJRd1FYMWJpYnJtRVdtSF9nc04xcERnU3hGek1UVUFIZGtPdmFiWEJBUHlNTUhqeHNnaXZ6WFN3V1dxZTY1d05Jdmh6ckhUSzh4bVlwSFFLNlZfQlFKV3pmTkxJSlRhSlpOaHpsWDhIelNSaG5Qak5jTGs?oc=5"
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQREdUUVhVT3pka1Y1RE5vM000OTJJWWwzS1ZlMU1lNmlJWWZoZmlzal9HZk0wZUdnemZUV1E2dUFnX3ZoYjdZV19IMElzQmZtYzNTUVJoWXZjMkJ6UHlpZUEyY0RBM1NFZUIwTG94MV9DVG9xdndlVzdyN0ZjTlV4V1FPdUJYMWFjT29TSjRKRnN4ZjBNdkFlRGpjc0t3OW9NYzdSRVJRTTlZVE1GR1hDQURGcFdUQQ?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
   ],
   [
    "Commodities",
@@ -544,13 +551,6 @@
    "U.S. Crude Oil Stockpiles Post Weekly Decline",
    "WSJ",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejhHRDYybE03N3VXU1lHamV5YThlbFFueFRiNE45NVRHb3ItM1JBWEdVT1BOclBuMHZhcEllRDhXcjlHMl9IYUR0b29HUVRZb0YxWDZpb01PR1RNVWk0Y2JQd19JeDVLS1EtUVE0ZW1BaTgxSGJNUkdYX1FQQkQxdVMxVHlhQnNjM1ItbTdWYk5fd2dkaDAyTw?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
   ]
  ]
 }
