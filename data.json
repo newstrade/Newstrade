@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:15:19.996Z",
+ "updated": "2026-12-18T00:44:56.742Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -323,64 +323,64 @@
    "m": "Forex",
    "d": 4,
    "p": 1.073,
-   "ch": 0.52,
-   "asof": "2026-12-17T21:14:44.000Z"
+   "ch": -0.01,
+   "asof": "2026-12-18T00:44:43.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2795,
-   "ch": 0.29,
-   "asof": "2026-12-17T21:14:44.000Z"
+   "p": 1.2792,
+   "ch": 0.01,
+   "asof": "2026-12-18T00:44:43.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.524,
-   "ch": -0.38,
-   "asof": "2026-12-17T21:15:19.000Z"
+   "p": 161.521,
+   "ch": 0.04,
+   "asof": "2026-12-18T00:44:56.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6453,
-   "ch": 0.97,
-   "asof": "2026-12-17T21:13:44.000Z"
+   "p": 0.6452,
+   "ch": 0.06,
+   "asof": "2026-12-18T00:43:43.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4437,
-   "ch": -0.29,
-   "asof": "2026-12-17T21:15:19.000Z"
+   "p": 1.4435,
+   "ch": -0.01,
+   "asof": "2026-12-18T00:44:55.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8669,
-   "ch": -0.55,
-   "asof": "2026-12-17T21:15:16.000Z"
+   "p": 0.8672,
+   "ch": 0.07,
+   "asof": "2026-12-18T00:44:56.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 45975.37,
-   "ch": 4.53,
-   "asof": "2026-12-17T21:15:14.000Z"
+   "p": 45135.75,
+   "ch": 0.82,
+   "asof": "2026-12-18T00:44:55.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1489.58,
-   "ch": 9.63,
-   "asof": "2026-12-17T21:15:15.000Z"
+   "p": 1446.85,
+   "ch": 0.82,
+   "asof": "2026-12-18T00:44:49.000Z"
   },
   {
    "s": "S&P 500",
@@ -388,7 +388,7 @@
    "d": 2,
    "p": 7196.6,
    "ch": 3.19,
-   "asof": "2026-12-17T21:15:19.000Z"
+   "asof": "2026-12-17T22:04:54.000Z"
   },
   {
    "s": "Nasdaq",
@@ -396,7 +396,7 @@
    "d": 2,
    "p": 24420.176,
    "ch": 4.14,
-   "asof": "2026-12-17T21:15:06.000Z"
+   "asof": "2026-12-17T22:15:59.000Z"
   },
   {
    "s": "Dow Jones",
@@ -404,63 +404,63 @@
    "d": 2,
    "p": 48973.79,
    "ch": 2.21,
-   "asof": "2026-12-17T21:15:19.000Z"
+   "asof": "2026-12-17T22:04:58.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3721.8,
-   "ch": 2.28,
-   "asof": "2026-12-17T21:05:04.000Z"
+   "p": 3710.1,
+   "ch": -0.66,
+   "asof": "2026-12-18T00:34:42.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 80.65,
-   "ch": 3.48,
-   "asof": "2026-12-17T21:05:01.000Z"
+   "p": 80.57,
+   "ch": -0.42,
+   "asof": "2026-12-18T00:34:33.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 130.31,
-   "ch": 0.05,
-   "asof": "2026-12-17T20:25:14.000Z"
+   "ch": 0,
+   "asof": "2026-12-18T00:43:32.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.6599,
-   "ch": -0.4,
-   "asof": "2026-12-17T21:15:19.000Z"
+   "p": 17.6632,
+   "ch": -0.2,
+   "asof": "2026-12-18T00:44:57.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1376.25,
-   "ch": -0.06,
-   "asof": "2026-12-17T21:00:58.000Z"
+   "p": 1376.1,
+   "ch": -0.01,
+   "asof": "2026-12-18T00:43:36.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.91,
-   "ch": 6.94,
-   "asof": "2026-12-17T21:15:16.000Z"
+   "p": 56.32,
+   "ch": 0.59,
+   "asof": "2026-12-18T00:44:55.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7844,
-   "ch": 7,
-   "asof": "2026-12-17T21:15:15.000Z"
+   "p": 0.7708,
+   "ch": 1.28,
+   "asof": "2026-12-18T00:44:52.000Z"
   },
   {
    "s": "Apple",
@@ -490,9 +490,9 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.71,
-   "ch": 4.65,
-   "asof": "2026-12-17T21:05:00.000Z"
+   "p": 43.45,
+   "ch": -0.62,
+   "asof": "2026-12-18T00:34:44.000Z"
   }
  ],
  "news": [
@@ -520,23 +520,23 @@
   [
    "Crypto",
    "med",
-   "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5"
+   "Prediction: Where Could Bitcoin End 2026?",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemhyTUVTMWJVMndSSVFjbmpNRXJaVVJPZ0I5bjZUcENCaGVTZU16WllOUlFVMmtBLVg1OWtUdUNlTWw1QmFaX3NmdFhZNG40bnVjRmNFcTVDcU95ZGZwRl92UTVCWFRpVVZBa2hqOWxNc2Q0MnZuZHJzWjV4dTJFc0dSaHJfSFg0TVd2TkFLUXJfSWtqNHBHYldPSDNDSGJQ?oc=5"
   ],
   [
    "Stocks",
    "high",
-   "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up",
+   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
    "Reuters",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
   ],
   [
    "Stocks",
-   "med",
-   "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+   "high",
+   "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5"
   ],
   [
    "Commodities",
@@ -548,9 +548,9 @@
   [
    "Commodities",
    "med",
-   "Brent Nowicki’s Plan To Transform Swimming At LA28—and Beyond",
-   "Forbes",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXRtanVreEhlQVk5a2ZLZ1J5UUd6eWNRc1poUUZUWk1GT2w4VUpHSHFpU082bEhYQlhoNjdTSFZJTzhGVFBlaHM3UDl0UExpYTdLRzNoOU84TllDczhkWFJ0RHFuQ0tJbzRzdzBpeGtvNDFzNFNzLTZYWWZ5NXlxNEtJbXotNkZHSk5rNnlsdDlnamtoSURYUVFZNm95TmllNFd4dHNDUHVsdmxoRUdCaQ?oc=5"
+   "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQXNyR1A4SDRibjdkTXMxMVlyWnBNdllfdGRyS004ZllBR3RjNHBtT28wb1pMWTYwYldVOF9NLXp1YUdtc0taRC1MWGktTk9qUFB5YVdERjdLUVpQdDFCUTB2dXh1UDc1ZkxrMHZWU1JURHlFV0pRbzl0V0RWVW51WUV1Y2JLX3pHUUZLX1BSWVJ1UWVpa21hT1pHV3lNbno2QnE4eDBXRXhvOHhYbWpobW5iYlZVSnljeGl0bGxxVFo0SGd2anAxX9IBzgFBVV95cUxNRHQtcDNUaGJiOEdRMktSTFZnUHdtMWpwcnkwdmZRSVMycm9ENmlPYl9iV0pxcGllaDR3RGZtQVBwLUxseE11RmNRdTNyT28wOTU1YkFnUVQwRXpZN2RlVHVWZXMwNWV6N1N0amM2MEZNTG0yMUtzNVdqNF9hRm9kZkRzX1NZRTVZdGt0alhQeXNlWTRzLXlGa3pqLV9zYTdSOHotem90ek84b0VueXoxVFVnUTZMZFo1V2Vjem1aWnBUSXBvdS1HdTVfTkpndw?oc=5"
   ]
  ]
 }
