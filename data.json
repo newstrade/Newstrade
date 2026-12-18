@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:37:56.937Z",
+ "updated": "2026-12-18T13:55:11.368Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -322,65 +322,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0746,
-   "ch": 0.14,
-   "asof": "2026-12-18T06:37:45.000Z"
+   "p": 1.0695,
+   "ch": -0.34,
+   "asof": "2026-12-18T13:54:44.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2817,
-   "ch": 0.2,
-   "asof": "2026-12-18T06:37:45.000Z"
+   "p": 1.2803,
+   "ch": 0.09,
+   "asof": "2026-12-18T13:54:44.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 160.828,
-   "ch": -0.39,
-   "asof": "2026-12-18T06:37:56.000Z"
+   "p": 161.636,
+   "ch": 0.11,
+   "asof": "2026-12-18T13:55:01.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.648,
-   "ch": 0.5,
-   "asof": "2026-12-18T06:37:45.000Z"
+   "p": 0.6465,
+   "ch": 0.26,
+   "asof": "2026-12-18T13:53:44.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4409,
-   "ch": -0.19,
-   "asof": "2026-12-18T06:37:56.000Z"
+   "p": 1.4441,
+   "ch": 0.03,
+   "asof": "2026-12-18T13:55:11.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.865,
-   "ch": -0.18,
-   "asof": "2026-12-18T06:37:57.000Z"
+   "p": 0.8687,
+   "ch": 0.24,
+   "asof": "2026-12-18T13:55:10.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 44751.02,
-   "ch": -0.04,
-   "asof": "2026-12-18T06:37:54.000Z"
+   "p": 43917.88,
+   "ch": -1.9,
+   "asof": "2026-12-18T13:55:10.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1428.05,
-   "ch": -0.49,
-   "asof": "2026-12-18T06:37:55.000Z"
+   "p": 1423.38,
+   "ch": -0.82,
+   "asof": "2026-12-18T13:55:09.000Z"
   },
   {
    "s": "S&P 500",
@@ -410,9 +410,9 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3693,
-   "ch": -1.11,
-   "asof": "2026-12-18T06:27:52.000Z"
+   "p": 3662,
+   "ch": -1.94,
+   "asof": "2026-12-18T13:45:10.000Z"
   },
   {
    "s": "WTI Oil",
@@ -420,7 +420,7 @@
    "d": 2,
    "p": 80.62,
    "ch": -0.36,
-   "asof": "2026-12-18T06:27:57.000Z"
+   "asof": "2026-12-18T13:45:05.000Z"
   },
   {
    "s": "USD/KES",
@@ -428,39 +428,39 @@
    "d": 2,
    "p": 130.31,
    "ch": 0,
-   "asof": "2026-12-18T06:08:35.000Z"
+   "asof": "2026-12-18T09:40:58.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.6798,
-   "ch": -0.11,
-   "asof": "2026-12-18T06:37:57.000Z"
+   "p": 17.732,
+   "ch": 0.18,
+   "asof": "2026-12-18T13:55:11.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1376.1,
-   "ch": -0.01,
-   "asof": "2026-12-18T03:37:38.000Z"
+   "p": 1377.13,
+   "ch": 0.06,
+   "asof": "2026-12-18T13:44:33.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 55.62,
-   "ch": -0.66,
-   "asof": "2026-12-18T06:37:52.000Z"
+   "p": 54.68,
+   "ch": -2.34,
+   "asof": "2026-12-18T13:55:10.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7609,
-   "ch": -0.02,
-   "asof": "2026-12-18T06:37:53.000Z"
+   "p": 0.7498,
+   "ch": -1.48,
+   "asof": "2026-12-18T13:55:10.000Z"
   },
   {
    "s": "Apple",
@@ -490,39 +490,39 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.95,
-   "ch": -1.77,
-   "asof": "2026-12-18T06:27:55.000Z"
+   "p": 42.62,
+   "ch": -2.52,
+   "asof": "2026-12-18T13:45:11.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "high",
-   "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+   "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
    "Reuters",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Gold Wavers as Markets Weigh Central Bank Decisions",
+   "Russia’s Central Bank Warns of Rate Rises in 2027",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhhLUdwMXNEQmIzSkRmTmM4NmpnWjRqOW9ZV1N4Z0FPaTVSajZOendSblEyS1BCMjQwSzlySkxhbmw0Wjl2QnlCcDh2U1drb1VOZUJ4bkUtQmU3MlJrUi1CQjVqQW9lelpiTGxldGZKSVd6bEYxSkhXUVpfVUlkQUlqcXJCOVZScnU5VjZVbUtCTG9IZ201SzFqLVNwOEMxYkxfQmNQbU84WVVB?oc=5"
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Crypto thefts soar past $9bn to new high, researchers say",
-   "BBC",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5"
+   "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjRLZFl0dWpYZW9oS2l5RkR0YU9rUWR5aHpoSWViZkN0VktrSFZfd1hQdlh1T1E2enduZEdkZHhfbFktRXp1REcxRE8xYnBQTThKQjJzLTZtVlpwTkdFaGtsUFh2cnJYX05fSlAtRVd6MGVZdFg2VmptYzZ6UWtmbzJHVGQwVTR0S1ZLWjdMUmF2dXJlNC10TVZUbF9US19KX2d1T0t6UDdldXQ0Q3c?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5%",
+   "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5"
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5"
   ],
   [
    "Stocks",
@@ -533,24 +533,24 @@
   ],
   [
    "Stocks",
-   "high",
-   "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUUo2TFgtVGNyNUNjZzRqVkRIQU5PSWJYcjRHT1FtT28ySUptWGhDMnlVSWJkX3lLc0tmX1U5OHlPZzVBcG9MbENoMV9SRGw0YmZlTUIxWmVkaXUtdXRVVm9tRjF6SzUwakYwRHBIRHoydmVFZ3NuWGFiNzVDd3ZPZS04cVhZaHk2dGhBbkE2c3pramRLZVB4S2VRNmRac253cmhmeXpOd3ZNOXN1aThscHhRZXNUSHFEWXFsSDZHak9vSjFsclhRUldsVjRwQVdPUWdTMlROUGMyUQ?oc=5"
+   "med",
+   "Micron Spoils the Stock Market Fun—For Now",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+   "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
+   "Kitco",
+   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Crude oil caps biggest two-day gain in three months as Iran ramps up attacks on shipping",
-   "Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQckdUbXpkSGNFNlNDWUdlWEI2bnIzLWcxd2dHdElUOTBtamwzRS1KZkd3X1NoRVhURlZMakZaMEJMOGRpbmVJMkJnTUt4UWV6LUpiNUZESUQwcXltaURzcGMtYTdwMXRrRDZmUERmbVd5aVRTNFF3OUJZQjVfVkowdlRLWXdxZnZjRmNPNGF5aWhQcVhFMGNGT2o3T01FYkQ3bWZxQUhobkVMa2E4WmtJVWFlR0pQY2luOFM4WlREaUVaS0hF?oc=5"
+   "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5"
   ]
  ]
 }
