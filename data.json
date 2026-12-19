@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:28:57.278Z",
+ "updated": "2026-12-19T22:11:57.191Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -348,7 +348,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T14:32:12.000Z"
+   "asof": "2026-12-19T22:10:09.000Z"
   },
   {
    "s": "USD/CAD",
@@ -356,7 +356,7 @@
    "d": 4,
    "p": 1.4423,
    "ch": -0.09,
-   "asof": "2026-12-19T14:03:58.000Z"
+   "asof": "2026-12-19T22:00:41.000Z"
   },
   {
    "s": "USD/CHF",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46706.12,
-   "ch": 2.2,
-   "asof": "2026-12-19T18:28:51.000Z"
+   "p": 47064.93,
+   "ch": 2.98,
+   "asof": "2026-12-19T22:11:52.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1538.02,
-   "ch": 1.53,
-   "asof": "2026-12-19T18:28:52.000Z"
+   "p": 1557.08,
+   "ch": 2.79,
+   "asof": "2026-12-19T22:11:54.000Z"
   },
   {
    "s": "S&P 500",
@@ -436,7 +436,7 @@
    "d": 3,
    "p": 17.7238,
    "ch": 0.14,
-   "asof": "2026-12-19T14:03:58.000Z"
+   "asof": "2026-12-19T22:00:41.000Z"
   },
   {
    "s": "USD/NGN",
@@ -450,17 +450,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.17,
-   "ch": 4.29,
-   "asof": "2026-12-19T18:28:30.000Z"
+   "p": 60.14,
+   "ch": 4.24,
+   "asof": "2026-12-19T22:11:51.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.796,
-   "ch": 3.38,
-   "asof": "2026-12-19T18:28:53.000Z"
+   "p": 0.793,
+   "ch": 2.99,
+   "asof": "2026-12-19T22:11:52.000Z"
   },
   {
    "s": "Apple",
@@ -498,17 +498,10 @@
  "news": [
   [
    "Forex",
-   "high",
-   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5"
-  ],
-  [
-   "Forex",
    "med",
-   "Sterling Infrastructure: Priced For A Slowdown The Backlog Does Not Show (NASDAQ:STRL)",
-   "Seeking Alpha",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2V2UnYyXzJhdGpmRVhqWkJwSEhPVjRMY1VqUjdJNXFLMk5rVU9VUTZVN1JvcHpqOW1iRGlGTGVuV3JsMkgtX2FZQ1NzOWFqODk1VEtxRlRWX0xYNVFYc28tTU1PdEJDY2czMV81a2hqaldBQ2hLSm1yNi1SUG5Ma281TkszY2VZUUpoMmp0bENnNVZ4bGowOGprckJLMFdOSGtrTnptM3M2SjY4MnZmck5n?oc=5"
+   "Philippine Central Bank Raises Rates for Fifth Time This Year",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
   ],
   [
    "Crypto",
@@ -520,23 +513,23 @@
   [
    "Crypto",
    "med",
-   "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-   "The Guardian",
-   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "META_TITLE_QUOTE",
+   "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different?",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdS1YNUhZOGhzVmlnYWlqT1BKZ1ptaXZDb1ZNdnFJdXZCTk5NaVkwNUdQLVlfWFJ6Tzc5eWhyMExLS1pVbVZsVkxKcE1HSnR3NDNoOFVvRDNVSEZ6cHAteTJXMXVabjRQbEZNQVVOY2dCYjJ0MlNZOEhGQWJKRi04emR3UEw5ZDFuajZIbVhpcWd2cmUxbFE?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
+   "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0pwSmh2eG5SOEFtbDE1R2w2YXVfVmZwaTA0R25CSVNtWlRFeXdCbjFIZzhiY0NTUkpHMEY4amxHTThqN3Ftc1QzMUlmYmtUd3RpOGlOZDRuQlVDUTZmdkljUnN1cWxTOGlvMFVicE1kRjAxWktkNVR1V3JrU1lXRXhjTXJJTUkxSWhhcU43Q3RSVEpQZlVTSU1mSm5FTEhxUTRIcl9oSTlPMjFGNUoxM0MwdGtMQkRs?oc=5"
+   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5"
   ],
   [
    "Commodities",
@@ -544,6 +537,13 @@
    "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
    "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Australia's Largest Untapped Gas Resource Faces a Funding Crunch",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWdlY01qTGtHc0dUNlZYdFFaSHU0T04za3A5U3dkUzk2VXRKOFY1RWRvWnZoTVI4aVN6TmdVZHIySkQ5Y0luUzJKeUNuRHJORG94RFdhSm9fVFBZcEtfVEVyUk5nUjhwcXBBejJvbDBFRExvTmwySnZkVnRKazJXSGRyaFlJMkozWVAwcU96N0tEOV9Ienk3SnFnVklUT21fal9zRVVKdXFWY056cEQ3ZNIBtgFBVV95cUxQM0staTg1OERUS1J4a2trV2hrZzc1NzBCbkRjM0N2RlptbjIxdWZpUFFJUG9pcGRPb2J5anphaFd3bkNWU012OGtPNExQNTFmVUlzMjRfWHlTNjFjT3g2bDZsVklycFRYd0RCbVk3MEd3NFRRREFHUHZaTFFqbzYyb19kNGIydzI4ZjM1ZVZaaWNsVGZhVWdWZjhSTWxOaUg1eFIySm5JYWY0ZWFIR2RSNGlVMXh0dw?oc=5"
   ]
  ]
 }
