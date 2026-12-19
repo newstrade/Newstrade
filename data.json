@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:59:39.779Z",
+ "updated": "2026-12-19T14:13:33.982Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -348,7 +348,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T05:49:43.000Z"
+   "asof": "2026-12-19T14:11:41.000Z"
   },
   {
    "s": "USD/CAD",
@@ -356,7 +356,7 @@
    "d": 4,
    "p": 1.4423,
    "ch": -0.09,
-   "asof": "2026-12-19T05:20:18.000Z"
+   "asof": "2026-12-19T14:03:58.000Z"
   },
   {
    "s": "USD/CHF",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47207.83,
-   "ch": 3.29,
-   "asof": "2026-12-19T07:59:36.000Z"
+   "p": 47272.76,
+   "ch": 3.44,
+   "asof": "2026-12-19T14:13:32.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1574.62,
-   "ch": 3.95,
-   "asof": "2026-12-19T07:59:34.000Z"
+   "p": 1562.99,
+   "ch": 3.18,
+   "asof": "2026-12-19T14:13:31.000Z"
   },
   {
    "s": "S&P 500",
@@ -436,7 +436,7 @@
    "d": 3,
    "p": 17.7238,
    "ch": 0.14,
-   "asof": "2026-12-19T05:20:18.000Z"
+   "asof": "2026-12-19T14:03:58.000Z"
   },
   {
    "s": "USD/NGN",
@@ -450,17 +450,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.13,
-   "ch": 4.22,
-   "asof": "2026-12-19T07:59:34.000Z"
+   "p": 60.28,
+   "ch": 4.48,
+   "asof": "2026-12-19T14:13:28.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7981,
-   "ch": 3.65,
-   "asof": "2026-12-19T07:59:32.000Z"
+   "p": 0.7957,
+   "ch": 3.34,
+   "asof": "2026-12-19T14:13:26.000Z"
   },
   {
    "s": "Apple",
@@ -506,9 +506,16 @@
   [
    "Forex",
    "med",
-   "Turkey Central Bank to Continue Current Policy Framework in 2027",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXBGWTdlLVlnM2JRM2ZfTTRRbVFmdWxSREwtb0lKYnRhQ3ZnYVFJSVY5SklKSXZSVlIxQlg3aFo0VUUwWlVaemhzRlVsdDl4YmREWVBtRG1ER0dhMV9BTFdLNEpHR2haZWhRMTFMQzZjMGR6T1BISmhqa2Nib29jcEs0b0I1VFdjSTRjaW92ZlpWQWhpMEN2Z25CRmt5RXpIVmJqYnJ5Mlg1TmprNHllY0U0SWQ3UQ?oc=5"
+   "Sterling Infrastructure: Priced For A Slowdown The Backlog Does Not Show (NASDAQ:STRL)",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2V2UnYyXzJhdGpmRVhqWkJwSEhPVjRMY1VqUjdJNXFLMk5rVU9VUTZVN1JvcHpqOW1iRGlGTGVuV3JsMkgtX2FZQ1NzOWFqODk1VEtxRlRWX0xYNVFYc28tTU1PdEJDY2czMV81a2hqaldBQ2hLSm1yNi1SUG5Ma281TkszY2VZUUpoMmp0bENnNVZ4bGowOGprckJLMFdOSGtrTnptM3M2SjY4MnZmck5n?oc=5"
+  ],
+  [
+   "Crypto",
+   "high",
+   "Will Bitcoin Crash in 2027? What the Data Says.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTN5ckF5MGVsVE5hcWtubVRub3B1VFlzVFZqVkdNZ0VudUZ0LWxoTmF0aHU4ajgyU3RhcC1Hb1ZlaDZnbFd6dnRqaHpTZ1BCOTdYTW1aeUNvdEhFUk9VUkdqcnJlZC1JQ1IzNFdsZWRvRzNVdmF4M0ZQUktLYk9yRXB0ZVpOal9qT25ZX0RCaTJuZw?oc=5"
   ],
   [
    "Crypto",
@@ -518,32 +525,18 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5"
   ],
   [
-   "Crypto",
-   "med",
-   "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5"
-  ],
-  [
    "Stocks",
    "med",
-   "Stocks close higher for third day but Micron weighs on chip rally",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+   "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYmc3TGR3NG11YUIzVEJvdldnSnJqZnN3UGExb0R3UUVUUW82eDd4VkVMN3ZGcWJWcEFCcmlQZGk5WS1SZHQxZnVncHBTNUVpUkVkblRIWVZDbmU1bFZmZkFndXNHSWRzcVlhNklzUkJFTW1rMnlqd2JYSHpkYllXR1ZYdFRkQ1J2TFJhTnJlVi1sU1pKcGo0OGVrdldBd0F5VERVOWRpbHFPRmRsQjMxNXRnRHYxSm40cWZhZXR4N2xobW1LTlJXdll5RlJyVGV1VmF1WDMwa1l1Y3pBVVhVbXVJSkEyYjRpMjJjZzNHM0l4cVVTSDB6U2lhMWVadldaMkYyeGY5aGtxNjJfR05lVVZtb0xEY20zVTVsVUktNElZVUpa?oc=5"
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFMdWtrUTJRUjRKSm5Rb0FCWDR3MFJtMG5kUUxRSWk1N3NVZTNSb29jWG9mb2ZxTjhybU40RTlVNHhURVFIWDZTOS0xcExIeE5ZNmlyYWpUQUR5SkF1QkUySTBXT2FEWGMxcGFfdGZ0dVpGRzJwVmd3dXlvZ01KYVhCWXByZXBkVFlXMnlGcXpEeHE3ZVZTX0p1ek5tY29vSUR4Z2FyVWRCUFNxV0E?oc=5"
   ],
   [
-   "Commodities",
+   "Stocks",
    "med",
-   "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5"
+   "Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go",
+   "MarketWatch",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5"
   ],
   [
    "Commodities",
@@ -551,6 +544,13 @@
    "U.S. Oil Drilling Continues to Increase",
    "Crude Oil Prices Today | OilPrice.com",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkd6aE9WX3FpOEREZV96WWx6V1FMYVoyVGdXLXkzOXVrZllWMHIybUdnSTVlQU5yM2kzWmxvd0dfNzdlcXVSVjZEQ0l3bkRlNk5VZzJOZjVvaHotUFl0d1FaYlVGVzh1WkpvRkxrd3k5V1BMaVFsR2hUTEpRQWFwSjk0V1p4MnPSAYwBQVVfeXFMUFd5bW12NGhSbi04Z1FSd2dYLTJYSGRkV3hsZVE3LWpGV29EOFgySjI4RzlEQ0Q4a3ZaZHBFV0FaZGZmaVpjclRTS2dUb3hQNENtdG1HSkpkUFNoOFFyLTFrSzB3blNrbklFM2F6TUZoOXNLWmtmTU4wWjNfZ2cxc0FvakNrUG5mcGRRZUg?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Brent Crude Oil Last Day Financial Nov 2027 Overview (BZCX27)",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWpGSnBlZGNXR25oMXoyS2RVdTZGZlZGLXN2UmFJYVBCZTMtNXBPcVNRbVhzRFNFZmhoMmZXMk5QZTJiRjc2MHlBRUt0Y1Y4NWtVWHNUZENLY0k5QXdORmtGaTN6MDRrUVRPTzB6cmcxUVQ2eEtjc2I2MnZiZmdCMTdSNFhYYTQ?oc=5"
   ]
  ]
 }
