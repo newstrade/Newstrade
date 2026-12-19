@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:14:23.908Z",
+ "updated": "2026-12-19T07:59:39.779Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -322,17 +322,17 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0671,
-   "ch": -0.56,
-   "asof": "2026-12-18T22:29:45.000Z"
+   "p": 1.0669,
+   "ch": -0.58,
+   "asof": "2026-12-19T05:34:42.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.277,
-   "ch": -0.16,
-   "asof": "2026-12-18T22:29:45.000Z"
+   "p": 1.2772,
+   "ch": -0.15,
+   "asof": "2026-12-19T05:34:42.000Z"
   },
   {
    "s": "USD/JPY",
@@ -348,15 +348,15 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T00:29:42.000Z"
+   "asof": "2026-12-19T05:49:43.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4422,
-   "ch": -0.1,
-   "asof": "2026-12-19T01:13:47.000Z"
+   "p": 1.4423,
+   "ch": -0.09,
+   "asof": "2026-12-19T05:20:18.000Z"
   },
   {
    "s": "USD/CHF",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47129.54,
-   "ch": 3.12,
-   "asof": "2026-12-19T02:14:21.000Z"
+   "p": 47207.83,
+   "ch": 3.29,
+   "asof": "2026-12-19T07:59:36.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1565.14,
-   "ch": 3.32,
-   "asof": "2026-12-19T02:14:22.000Z"
+   "p": 1574.62,
+   "ch": 3.95,
+   "asof": "2026-12-19T07:59:34.000Z"
   },
   {
    "s": "S&P 500",
@@ -410,16 +410,16 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3675.1,
-   "ch": -1.59,
+   "p": 3677.9,
+   "ch": -1.52,
    "asof": "2026-12-18T21:59:56.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 81.05,
-   "ch": 0.17,
+   "p": 80.69,
+   "ch": -0.27,
    "asof": "2026-12-18T21:59:53.000Z"
   },
   {
@@ -434,9 +434,9 @@
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7548,
-   "ch": 0.31,
-   "asof": "2026-12-19T01:13:47.000Z"
+   "p": 17.7238,
+   "ch": 0.14,
+   "asof": "2026-12-19T05:20:18.000Z"
   },
   {
    "s": "USD/NGN",
@@ -450,17 +450,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.75,
-   "ch": 3.56,
-   "asof": "2026-12-19T02:14:19.000Z"
+   "p": 60.13,
+   "ch": 4.22,
+   "asof": "2026-12-19T07:59:34.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7932,
-   "ch": 3.01,
-   "asof": "2026-12-19T02:14:21.000Z"
+   "p": 0.7981,
+   "ch": 3.65,
+   "asof": "2026-12-19T07:59:32.000Z"
   },
   {
    "s": "Apple",
@@ -490,8 +490,8 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.105,
-   "ch": -1.41,
+   "p": 43.139,
+   "ch": -1.33,
    "asof": "2026-12-18T21:59:56.000Z"
   }
  ],
@@ -499,16 +499,16 @@
   [
    "Forex",
    "high",
-   "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
    "Reuters",
    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5"
   ],
   [
    "Forex",
-   "high",
-   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDJQMFVlUTFtWG00TjRkMUpFV3dlY3h4TnBJLXVEbXBEaTh1d0JfOEhucXRVeXEyYk93bjV4ZHlpTlFWWHFHR1hFakRVNVlhNjViZWl2VVVTdC0xMUczVWVQNXZPUG5aZEsya0lFa3MwT0RWRlNHOFpCOE5zaFJ3M0lRMjU2b3MyVVFwM1JKM0owLVY3VE42MHFqdUNieUU?oc=5"
+   "med",
+   "Turkey Central Bank to Continue Current Policy Framework in 2027",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXBGWTdlLVlnM2JRM2ZfTTRRbVFmdWxSREwtb0lKYnRhQ3ZnYVFJSVY5SklKSXZSVlIxQlg3aFo0VUUwWlVaemhzRlVsdDl4YmREWVBtRG1ER0dhMV9BTFdLNEpHR2haZWhRMTFMQzZjMGR6T1BISmhqa2Nib29jcEs0b0I1VFdjSTRjaW92ZlpWQWhpMEN2Z25CRmt5RXpIVmJqYnJ5Mlg1TmprNHllY0U0SWQ3UQ?oc=5"
   ],
   [
    "Crypto",
@@ -534,9 +534,9 @@
   [
    "Stocks",
    "med",
-   "Wall Street Regulator Scraps Equities Trade-Through Rule",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5"
+   "The Stock Market Has Done Something Twice in a Month. It Had Managed That in Only 9 Earlier Stretches of the Past 99 Years. History Says What Usually Follows.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYmc3TGR3NG11YUIzVEJvdldnSnJqZnN3UGExb0R3UUVUUW82eDd4VkVMN3ZGcWJWcEFCcmlQZGk5WS1SZHQxZnVncHBTNUVpUkVkblRIWVZDbmU1bFZmZkFndXNHSWRzcVlhNklzUkJFTW1rMnlqd2JYSHpkYllXR1ZYdFRkQ1J2TFJhTnJlVi1sU1pKcGo0OGVrdldBd0F5VERVOWRpbHFPRmRsQjMxNXRnRHYxSm40cWZhZXR4N2xobW1LTlJXdll5RlJyVGV1VmF1WDMwa1l1Y3pBVVhVbXVJSkEyYjRpMjJjZzNHM0l4cVVTSDB6U2lhMWVadldaMkYyeGY5aGtxNjJfR05lVVZtb0xEY20zVTVsVUktNElZVUpa?oc=5"
   ],
   [
    "Commodities",
@@ -548,9 +548,9 @@
   [
    "Commodities",
    "med",
-   "Oil set for weekly gain on Middle East tanker attacks",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
+   "U.S. Oil Drilling Continues to Increase",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkd6aE9WX3FpOEREZV96WWx6V1FMYVoyVGdXLXkzOXVrZllWMHIybUdnSTVlQU5yM2kzWmxvd0dfNzdlcXVSVjZEQ0l3bkRlNk5VZzJOZjVvaHotUFl0d1FaYlVGVzh1WkpvRkxrd3k5V1BMaVFsR2hUTEpRQWFwSjk0V1p4MnPSAYwBQVVfeXFMUFd5bW12NGhSbi04Z1FSd2dYLTJYSGRkV3hsZVE3LWpGV29EOFgySjI4RzlEQ0Q4a3ZaZHBFV0FaZGZmaVpjclRTS2dUb3hQNENtdG1HSkpkUFNoOFFyLTFrSzB3blNrbklFM2F6TUZoOXNLWmtmTU4wWjNfZ2cxc0FvakNrUG5mcGRRZUg?oc=5"
   ]
  ]
 }
