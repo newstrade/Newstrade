@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:49:33.362Z",
+ "updated": "2026-12-19T02:14:23.908Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -348,15 +348,15 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-18T22:29:45.000Z"
+   "asof": "2026-12-19T00:29:42.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4423,
-   "ch": -0.09,
-   "asof": "2026-12-18T22:01:15.000Z"
+   "p": 1.4422,
+   "ch": -0.1,
+   "asof": "2026-12-19T01:13:47.000Z"
   },
   {
    "s": "USD/CHF",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 45867.51,
-   "ch": 2.45,
-   "asof": "2026-12-18T22:49:27.000Z"
+   "p": 47129.54,
+   "ch": 3.12,
+   "asof": "2026-12-19T02:14:21.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1526.25,
-   "ch": 6.35,
-   "asof": "2026-12-18T22:49:31.000Z"
+   "p": 1565.14,
+   "ch": 3.32,
+   "asof": "2026-12-19T02:14:22.000Z"
   },
   {
    "s": "S&P 500",
@@ -428,15 +428,15 @@
    "d": 2,
    "p": 130.39,
    "ch": 0.06,
-   "asof": "2026-12-18T21:26:44.000Z"
+   "asof": "2026-12-19T01:13:47.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7238,
-   "ch": 0.14,
-   "asof": "2026-12-18T22:01:15.000Z"
+   "p": 17.7548,
+   "ch": 0.31,
+   "asof": "2026-12-19T01:13:47.000Z"
   },
   {
    "s": "USD/NGN",
@@ -444,23 +444,23 @@
    "d": 2,
    "p": 1377.13,
    "ch": 0.06,
-   "asof": "2026-12-18T21:26:44.000Z"
+   "asof": "2026-12-19T01:13:47.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.95,
-   "ch": 3.5,
-   "asof": "2026-12-18T22:49:31.000Z"
+   "p": 59.75,
+   "ch": 3.56,
+   "asof": "2026-12-19T02:14:19.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7726,
-   "ch": 1.52,
-   "asof": "2026-12-18T22:49:31.000Z"
+   "p": 0.7932,
+   "ch": 3.01,
+   "asof": "2026-12-19T02:14:21.000Z"
   },
   {
    "s": "Apple",
@@ -499,16 +499,16 @@
   [
    "Forex",
    "high",
-   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDJQMFVlUTFtWG00TjRkMUpFV3dlY3h4TnBJLXVEbXBEaTh1d0JfOEhucXRVeXEyYk93bjV4ZHlpTlFWWHFHR1hFakRVNVlhNjViZWl2VVVTdC0xMUczVWVQNXZPUG5aZEsya0lFa3MwT0RWRlNHOFpCOE5zaFJ3M0lRMjU2b3MyVVFwM1JKM0owLVY3VE42MHFqdUNieUU?oc=5"
+   "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5"
   ],
   [
    "Forex",
-   "med",
-   "Turkey Central Bank to Continue Current Policy Framework in 2027",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXBGWTdlLVlnM2JRM2ZfTTRRbVFmdWxSREwtb0lKYnRhQ3ZnYVFJSVY5SklKSXZSVlIxQlg3aFo0VUUwWlVaemhzRlVsdDl4YmREWVBtRG1ER0dhMV9BTFdLNEpHR2haZWhRMTFMQzZjMGR6T1BISmhqa2Nib29jcEs0b0I1VFdjSTRjaW92ZlpWQWhpMEN2Z25CRmt5RXpIVmJqYnJ5Mlg1TmprNHllY0U0SWQ3UQ?oc=5"
+   "high",
+   "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDJQMFVlUTFtWG00TjRkMUpFV3dlY3h4TnBJLXVEbXBEaTh1d0JfOEhucXRVeXEyYk93bjV4ZHlpTlFWWHFHR1hFakRVNVlhNjViZWl2VVVTdC0xMUczVWVQNXZPUG5aZEsya0lFa3MwT0RWRlNHOFpCOE5zaFJ3M0lRMjU2b3MyVVFwM1JKM0owLVY3VE42MHFqdUNieUU?oc=5"
   ],
   [
    "Crypto",
@@ -521,22 +521,22 @@
    "Crypto",
    "med",
    "Bitcoin Struggles Near $45,000 as Traders Brace for Another Drop",
-   "Bloomberg.com",
+   "Bloomberg",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5"
   ],
   [
    "Stocks",
-   "high",
-   "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
+   "med",
+   "Stocks close higher for third day but Micron weighs on chip rally",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5"
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5"
+   "Wall Street Regulator Scraps Equities Trade-Through Rule",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5"
   ],
   [
    "Commodities",
