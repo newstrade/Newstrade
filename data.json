@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:13:33.982Z",
+ "updated": "2026-12-19T18:28:57.278Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -324,7 +324,7 @@
    "d": 4,
    "p": 1.0669,
    "ch": -0.58,
-   "asof": "2026-12-19T05:34:42.000Z"
+   "asof": "2026-12-19T05:35:08.000Z"
   },
   {
    "s": "GBP/USD",
@@ -332,7 +332,7 @@
    "d": 4,
    "p": 1.2772,
    "ch": -0.15,
-   "asof": "2026-12-19T05:34:42.000Z"
+   "asof": "2026-12-19T05:35:09.000Z"
   },
   {
    "s": "USD/JPY",
@@ -348,7 +348,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T14:11:41.000Z"
+   "asof": "2026-12-19T14:32:12.000Z"
   },
   {
    "s": "USD/CAD",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47272.76,
-   "ch": 3.44,
-   "asof": "2026-12-19T14:13:32.000Z"
+   "p": 46706.12,
+   "ch": 2.2,
+   "asof": "2026-12-19T18:28:51.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1562.99,
-   "ch": 3.18,
-   "asof": "2026-12-19T14:13:31.000Z"
+   "p": 1538.02,
+   "ch": 1.53,
+   "asof": "2026-12-19T18:28:52.000Z"
   },
   {
    "s": "S&P 500",
@@ -450,17 +450,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.28,
-   "ch": 4.48,
-   "asof": "2026-12-19T14:13:28.000Z"
+   "p": 60.17,
+   "ch": 4.29,
+   "asof": "2026-12-19T18:28:30.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7957,
-   "ch": 3.34,
-   "asof": "2026-12-19T14:13:26.000Z"
+   "p": 0.796,
+   "ch": 3.38,
+   "asof": "2026-12-19T18:28:53.000Z"
   },
   {
    "s": "Apple",
@@ -520,37 +520,30 @@
   [
    "Crypto",
    "med",
-   "Bitcoin likely to remain subdued next year after a painful 2026",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5"
+   "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+   "The Guardian",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV1lKT09ObUdVenVrd1dkSkE3OG1Pc1JRLWxjanlqT1p1blMyZFVadmtXMTdqS040WlNORm5idW92ZzRMT0M1a3YtQUphMDRsdE5EWjlVcnFHWGJtck9kTTVURWtPcXh0QlF5cnp2eFFFRVVTTmZhSUw5bU1WSGYydldNU2tObXRVN2lhYklXR05ERURZQjUwbXAzeVF2M3dQRFBiUXBzaEpzbXROeGtER2Nvc1hMN2thZ3FQdC11LU1NSXFaLXdHUjZIZ0lEdUIt?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Prediction: The S&P 500 Will Rise by 19.2% in 2027, According to 9 Wall Street Banks",
+   "META_TITLE_QUOTE",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Investing in an S&P 500 ETF? This Alternative Could Be a Safer Bet Right Now.",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVFMdWtrUTJRUjRKSm5Rb0FCWDR3MFJtMG5kUUxRSWk1N3NVZTNSb29jWG9mb2ZxTjhybU40RTlVNHhURVFIWDZTOS0xcExIeE5ZNmlyYWpUQUR5SkF1QkUySTBXT2FEWGMxcGFfdGZ0dVpGRzJwVmd3dXlvZ01KYVhCWXByZXBkVFlXMnlGcXpEeHE3ZVZTX0p1ek5tY29vSUR4Z2FyVWRCUFNxV0E?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go",
-   "MarketWatch",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5"
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb0pwSmh2eG5SOEFtbDE1R2w2YXVfVmZwaTA0R25CSVNtWlRFeXdCbjFIZzhiY0NTUkpHMEY4amxHTThqN3Ftc1QzMUlmYmtUd3RpOGlOZDRuQlVDUTZmdkljUnN1cWxTOGlvMFVicE1kRjAxWktkNVR1V3JrU1lXRXhjTXJJTUkxSWhhcU43Q3RSVEpQZlVTSU1mSm5FTEhxUTRIcl9oSTlPMjFGNUoxM0MwdGtMQkRs?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "U.S. Oil Drilling Continues to Increase",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkd6aE9WX3FpOEREZV96WWx6V1FMYVoyVGdXLXkzOXVrZllWMHIybUdnSTVlQU5yM2kzWmxvd0dfNzdlcXVSVjZEQ0l3bkRlNk5VZzJOZjVvaHotUFl0d1FaYlVGVzh1WkpvRkxrd3k5V1BMaVFsR2hUTEpRQWFwSjk0V1p4MnPSAYwBQVVfeXFMUFd5bW12NGhSbi04Z1FSd2dYLTJYSGRkV3hsZVE3LWpGV29EOFgySjI4RzlEQ0Q4a3ZaZHBFV0FaZGZmaVpjclRTS2dUb3hQNENtdG1HSkpkUFNoOFFyLTFrSzB3blNrbklFM2F6TUZoOXNLWmtmTU4wWjNfZ2cxc0FvakNrUG5mcGRRZUg?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Brent Crude Oil Last Day Financial Nov 2027 Overview (BZCX27)",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWpGSnBlZGNXR25oMXoyS2RVdTZGZlZGLXN2UmFJYVBCZTMtNXBPcVNRbVhzRFNFZmhoMmZXMk5QZTJiRjc2MHlBRUt0Y1Y4NWtVWHNUZENLY0k5QXdORmtGaTN6MDRrUVRPTzB6cmcxUVQ2eEtjc2I2MnZiZmdCMTdSNFhYYTQ?oc=5"
+   "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
   ]
  ]
 }
