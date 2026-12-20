@@ -1,319 +1,67 @@
 {
- "updated": "2026-12-20T00:59:36.261Z",
+ "updated": "2026-12-20T06:22:51.432Z",
  "events": [
   {
-   "iso": "2026-12-14T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "CPI m/m",
-   "fc": "-0.4%",
-   "prev": "0.2%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-14T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "Median CPI y/y",
-   "fc": "2.1%",
-   "prev": "2.0%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-14T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "Trimmed CPI y/y",
-   "fc": "1.9%",
-   "prev": "1.8%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-15T02:00:00-05:00",
-   "tag": "GBP",
-   "imp": "high",
-   "name": "Unemployment Rate",
-   "fc": "4.6%",
-   "prev": "4.6%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-15T02:00:00-05:00",
-   "tag": "GBP",
+   "iso": "2026-12-22T10:00:00-05:00",
+   "tag": "USD",
    "imp": "med",
-   "name": "Average Earnings Index 3m/y",
-   "fc": "3.4%",
-   "prev": "3.6%",
+   "name": "CB Consumer Confidence",
+   "fc": "101.6",
+   "prev": "103.3",
    "act": ""
   },
   {
-   "iso": "2026-12-15T08:30:00-05:00",
+   "iso": "2026-12-23T08:30:00-05:00",
+   "tag": "CAD",
+   "imp": "high",
+   "name": "GDP m/m",
+   "fc": "0.2%",
+   "prev": "-0.3%",
+   "act": ""
+  },
+  {
+   "iso": "2026-12-23T08:30:00-05:00",
    "tag": "USD",
    "imp": "high",
-   "name": "Core PPI m/m",
+   "name": "Core PCE Price Index m/m",
    "fc": "0.2%",
    "prev": "0.3%",
    "act": ""
   },
   {
-   "iso": "2026-12-15T08:30:00-05:00",
+   "iso": "2026-12-23T08:30:00-05:00",
    "tag": "USD",
    "imp": "high",
-   "name": "PPI m/m",
-   "fc": "-0.1%",
-   "prev": "0.3%",
+   "name": "Final GDP q/q",
+   "fc": "4.3%",
+   "prev": "4.3%",
    "act": ""
   },
   {
-   "iso": "2026-12-15T14:20:00-05:00",
-   "tag": "CAD",
-   "imp": "med",
-   "name": "BOC Gov Macklem Speaks",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T02:00:00-05:00",
-   "tag": "GBP",
-   "imp": "high",
-   "name": "CPI y/y",
-   "fc": "3.7%",
-   "prev": "3.6%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T03:15:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "French Flash Manufacturing PMI",
-   "fc": "47.9",
-   "prev": "47.9",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T03:15:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "French Flash Services PMI",
-   "fc": "48.1",
-   "prev": "46.6",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T03:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "German Flash Manufacturing PMI",
-   "fc": "54.8",
-   "prev": "55.0",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T03:30:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "German Flash Services PMI",
-   "fc": "54.6",
-   "prev": "54.0",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T04:30:00-05:00",
-   "tag": "GBP",
-   "imp": "med",
-   "name": "Flash Manufacturing PMI",
-   "fc": "52.9",
-   "prev": "52.7",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T04:30:00-05:00",
-   "tag": "GBP",
-   "imp": "med",
-   "name": "Flash Services PMI",
-   "fc": "53.0",
-   "prev": "52.0",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Core Retail Sales m/m",
-   "fc": "-0.1%",
-   "prev": "0.6%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Retail Sales m/m",
-   "fc": "0.0%",
-   "prev": "0.2%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T16:45:00-05:00",
-   "tag": "NZD",
-   "imp": "high",
-   "name": "GDP q/q",
-   "fc": "0.5%",
-   "prev": "0.2%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T19:30:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "Employment Change",
-   "fc": "21.5K",
-   "prev": "-43.5K",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-16T19:30:00-05:00",
-   "tag": "AUD",
-   "imp": "high",
-   "name": "Unemployment Rate",
-   "fc": "4.9%",
-   "prev": "4.9%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T06:15:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "EU Economic Summit",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T07:00:00-05:00",
-   "tag": "GBP",
-   "imp": "high",
-   "name": "Monetary Policy Summary",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T07:00:00-05:00",
-   "tag": "GBP",
-   "imp": "high",
-   "name": "MPC Official Bank Rate Votes",
-   "fc": "5-0-4",
-   "prev": "9-0-0",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T07:00:00-05:00",
-   "tag": "GBP",
-   "imp": "high",
-   "name": "Official Bank Rate",
-   "fc": "4.25%",
-   "prev": "4.00%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T08:15:00-05:00",
-   "tag": "EUR",
-   "imp": "high",
-   "name": "Main Refinancing Rate",
-   "fc": "2.90%",
-   "prev": "2.65%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T08:15:00-05:00",
-   "tag": "EUR",
-   "imp": "high",
-   "name": "Monetary Policy Statement",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T08:30:00-05:00",
+   "iso": "2026-12-23T08:30:00-05:00",
    "tag": "USD",
    "imp": "med",
-   "name": "Philly Fed Manufacturing Index",
-   "fc": "12.3",
-   "prev": "6.3",
+   "name": "Final GDP Price Index q/q",
+   "fc": "1.9%",
+   "prev": "1.9%",
    "act": ""
   },
   {
-   "iso": "2026-12-17T08:45:00-05:00",
-   "tag": "EUR",
-   "imp": "high",
-   "name": "ECB Press Conference",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-17T21:53:00-05:00",
+   "iso": "2026-12-23T20:05:00-05:00",
    "tag": "JPY",
    "imp": "high",
-   "name": "BOJ Policy Rate",
-   "fc": "<1.50%",
-   "prev": "<1.25%",
+   "name": "BOJ Gov Ueda Speaks",
+   "fc": "",
+   "prev": "",
    "act": ""
   },
   {
-   "iso": "2026-12-17T21:53:00-05:00",
+   "iso": "2026-12-24T18:30:00-05:00",
    "tag": "JPY",
-   "imp": "high",
-   "name": "Monetary Policy Statement",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-18T01:30:00-05:00",
-   "tag": "JPY",
-   "imp": "high",
-   "name": "BOJ Press Conference",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-18T02:00:00-05:00",
-   "tag": "GBP",
    "imp": "med",
-   "name": "Retail Sales m/m",
-   "fc": "-0.3%",
-   "prev": "0.7%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-18T06:15:00-05:00",
-   "tag": "EUR",
-   "imp": "med",
-   "name": "EU Economic Summit",
-   "fc": "",
-   "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-18T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Revised UoM Consumer Sentiment",
-   "fc": "55.8",
-   "prev": "55.7",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-18T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Revised UoM Inflation Expectations",
-   "fc": "",
-   "prev": "3.5%",
+   "name": "Tokyo Core CPI y/y",
+   "fc": "3.2%",
+   "prev": "2.9%",
    "act": ""
   }
  ],
@@ -348,7 +96,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T22:30:09.000Z"
+   "asof": "2026-12-20T05:50:12.000Z"
   },
   {
    "s": "USD/CAD",
@@ -356,7 +104,7 @@
    "d": 4,
    "p": 1.4423,
    "ch": -0.09,
-   "asof": "2026-12-19T22:00:41.000Z"
+   "asof": "2026-12-20T05:20:19.000Z"
   },
   {
    "s": "USD/CHF",
@@ -370,17 +118,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46949.74,
-   "ch": -0.19,
-   "asof": "2026-12-20T00:59:33.000Z"
+   "p": 46636.99,
+   "ch": -0.85,
+   "asof": "2026-12-20T06:22:49.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1562.75,
-   "ch": -0.04,
-   "asof": "2026-12-20T00:59:29.000Z"
+   "p": 1551.82,
+   "ch": -0.74,
+   "asof": "2026-12-20T06:22:51.000Z"
   },
   {
    "s": "S&P 500",
@@ -436,7 +184,7 @@
    "d": 3,
    "p": 17.7238,
    "ch": 0.14,
-   "asof": "2026-12-19T22:00:41.000Z"
+   "asof": "2026-12-20T05:20:19.000Z"
   },
   {
    "s": "USD/NGN",
@@ -450,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.17,
-   "ch": -0.19,
-   "asof": "2026-12-20T00:59:30.000Z"
+   "p": 59.48,
+   "ch": -1.33,
+   "asof": "2026-12-20T06:22:48.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.791,
-   "ch": -0.33,
-   "asof": "2026-12-20T00:59:35.000Z"
+   "p": 0.7834,
+   "ch": -1.29,
+   "asof": "2026-12-20T06:22:46.000Z"
   },
   {
    "s": "Apple",
@@ -504,25 +252,18 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
   ],
   [
-   "Forex",
-   "med",
-   "US Dollar Index (DX-Y.NYB) charts, data and news",
-   "Yahoo Finance Singapore",
-   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByX2pIcXdtY0N6R1FmMVRlY09ESHdCckdJSFlVX1p5azZGUDBVQ3NTV2ozdzBBRWVSN2FSd0E4czF2Z21fNXc2ZnhhREoxUEVVQ1ZPTUJ5TQ?oc=5"
-  ],
-  [
    "Crypto",
    "med",
-   "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
+   "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEY0VjBSY1V4NnJpQjI1TEpoa1JpQlJoSEdCTnVVcEktdXU5Z3pieFdhRmZPaGxfaUw0ckdQX1RxWnkycTk2TExzdVZZZjVsOU9RcjdRNXJ5dU5lTm1nd01waFRkOXRVa29aMkI5T2c5d21kS0RibVBGdEFDb0RzSi0zTExPV0tLbFQxUHJVLVEyLUZmdnpxUFRoUG0wdnBXQnBnMU5rM1czZ0tINWNGYVpR?oc=5"
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different?",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdS1YNUhZOGhzVmlnYWlqT1BKZ1ptaXZDb1ZNdnFJdXZCTk5NaVkwNUdQLVlfWFJ6Tzc5eWhyMExLS1pVbVZsVkxKcE1HSnR3NDNoOFVvRDNVSEZ6cHAteTJXMXVabjRQbEZNQVVOY2dCYjJ0MlNZOEhGQWJKRi04emR3UEw5ZDFuajZIbVhpcWd2cmUxbFE?oc=5"
+   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5"
   ],
   [
    "Stocks",
@@ -535,22 +276,22 @@
    "Stocks",
    "med",
    "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-   "Bloomberg",
+   "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5"
   ],
   [
    "Commodities",
    "med",
    "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-   "Bloomberg",
+   "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Sunlight Recycling Trick Could Dent China's Metals Grip",
+   "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
    "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcF9NbU1oNHd3Y2dXVTRXdzVhaGw2b2lSSzhBbGJLejhIc1ZRdlFYT2FKS3d5cDJCQmRvMm9YajdLNm9qNzA0UjR6ZHAxN3l6eE5pVDM2c3JJZmNrMElfbnZjVFpOMFA3UnIwSGlRSndpbmdPMTFVc0hkd3d2QmpkT3cxaUNPbnJBNWRJYU81Wm5Sbk1odGpoMVlEeEVBRWtSR1BGWNIBqgFBVV95cUxPOXFWaGlYWDJsMm90aUZLWEEwTHNOU1BzUXdpaXFFb0tTeTZTVGVXTnNSekpSbkduNjhaTzkxWVVaNDY2MFdsNTN6YkNIN3ZrVkRHbEg1cGRVQ3ZMekd0X21obm1fblNGQWhvZmpDU3Vkd1o5OUNBS3l5ZTFpNjQzcG5MYzBjbGdGWG9SelAyakJtSjR5NXBrWUtJa0xsOUw1QkJzUjJ0R0EtUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVctOGota09DTGQxS0lCWXhpRWw0R3NQeWtQSW9EN1ZpMzhsNjc5RVFTU2QyQ2NoY1ZGdjdBX2tpZ2R1OTNEbE1rNGpabHpUVHRXWGVLeG9yekJyUkJ0dEVpODNKQnZWNGtPNGFtZG5WRWRiQ0dlNm4xSUoxMjMzdU90aU93RlBqTVlkUFFSWjk5QnQ0bVFVUXJlYjIwZUJZVVZEemV2bWZOMkpUMDV4ejNQbTNpWXpBVnFjeHBXWjdHNVhV0gHKAUFVX3lxTFB5N1VsdG1CWjRrYUozdHRuZHItNnc2WERrcl9uZ0dPV2M1MHpMdUlnX0hoRDI4X3FfY3VxWUhWak54Q284ajB1Y0hSclFMYjBvNDctV09vajdFR3BVclJSTGwzLVR4UTlYUlBtZWlvUGFwZExJZkhHR1BmN2QzWEhKNlBleVpFdURfbkF6MkYyV2xVQmZRdVhXMnBpdllLM1Z6UllUbDYwUFAxaUhtR1BGQnFkajlXeTZOOGc0Mk5NWEJSUk5MMW8tYkE?oc=5"
   ]
  ]
 }
