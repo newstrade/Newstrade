@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:22:04.178Z",
+ "updated": "2026-12-20T18:25:13.974Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -96,39 +96,39 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-20T12:18:08.000Z"
+   "asof": "2026-12-20T18:24:09.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4423,
-   "ch": -0.09,
-   "asof": "2026-12-20T11:49:54.000Z"
+   "p": 1.4419,
+   "ch": -0.12,
+   "asof": "2026-12-20T18:22:13.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8693,
-   "ch": 0.31,
-   "asof": "2026-12-18T21:59:45.000Z"
+   "p": 0.8684,
+   "ch": 0.21,
+   "asof": "2026-12-20T18:08:15.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47028.72,
-   "ch": -0.02,
-   "asof": "2026-12-20T13:22:01.000Z"
+   "p": 46729.63,
+   "ch": -0.66,
+   "asof": "2026-12-20T18:25:11.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1563.55,
-   "ch": 0.01,
-   "asof": "2026-12-20T13:22:01.000Z"
+   "p": 1543.33,
+   "ch": -1.28,
+   "asof": "2026-12-20T18:25:09.000Z"
   },
   {
    "s": "S&P 500",
@@ -176,15 +176,15 @@
    "d": 2,
    "p": 130.39,
    "ch": 0.06,
-   "asof": "2026-12-19T01:13:47.000Z"
+   "asof": "2026-12-20T16:22:23.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7238,
+   "p": 17.7236,
    "ch": 0.14,
-   "asof": "2026-12-20T11:24:46.000Z"
+   "asof": "2026-12-20T18:00:01.000Z"
   },
   {
    "s": "USD/NGN",
@@ -192,23 +192,23 @@
    "d": 2,
    "p": 1377.13,
    "ch": 0.06,
-   "asof": "2026-12-19T01:13:47.000Z"
+   "asof": "2026-12-20T16:22:03.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.9,
-   "ch": 1.03,
-   "asof": "2026-12-20T13:21:58.000Z"
+   "p": 59.99,
+   "ch": -0.48,
+   "asof": "2026-12-20T18:25:09.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7947,
-   "ch": 0.14,
-   "asof": "2026-12-20T13:21:55.000Z"
+   "p": 0.7853,
+   "ch": -1.05,
+   "asof": "2026-12-20T18:25:11.000Z"
   },
   {
    "s": "Apple",
@@ -247,51 +247,51 @@
   [
    "Forex",
    "med",
-   "Philippine Central Bank Raises Rates for Fifth Time This Year",
+   "Japanese Yen Jul 2027 Overview (JYN27)",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakM0ZnJFZi0tcWZ6Y3NpSlRLY2kzNjd4dHY5OER0MFBDdmJOaEVuQ0VzbGJCSk5uT1FISlBqNUl3YmItTi1qMDVZdVZPM0M2TVZ5Mi1BM1VwM3BkUHNpZnBVSWZvZHpObGNwM2VaNEhEa0NOWmtIOXo0UHZoNzBFWkxQNTdZQQ?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXpFRkE2MXd1R01UT2FwSVVYSERGTl9fUFc2UFl3elZ2UEpuUFR1aVpJYzVrbkc1MzNKTG90MmpjS3lDeTVFeGNrWXZBYV93X3ozV3Z4ZHdiaWpiT1NPcFJ6blNBYmduUE1UeXRSTzdMbVlISUtCZnpKaUdSQmpQdUw4ckc3NF95cV84M0pzYkE3b3hjaXhZWllQYlFVc1BIV29OWlVHVFBGVHdyb19z?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
+   "What Could $10,000 in Ethereum Be Worth by 2030?",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLU9mSVhoRW1CR29tejMtNVJPUGl3UTVPaUlZX1d4SUZxdFBFSmRRcnFHc1pxdXBpYlpZYk1vLXp5ajhnbzVYZVhrRVRxMUxRN3JyXzVHYzhFZUg1bnlDbm1WM2ZoU2szY00wNjdkQVQ4WWl2ZnJsak9La3FjTG1iMjBtUDA1RDFSYUplZVJab3gwN3J4QUs1Q2czVVZRTVZDeDVsSXpLYi1IZw?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEw0enV0S2ZRZGRXX0ZEQ0QtVEJYRXJsbHNKbWV5T1RnM2lfZXg5bG5GOVpWZmVkSnVhOWhmcl9TMkt5Z2daZDFEUjFaY0JDX0IwYW9Xd2dONXRBVUk3blh3MUp5cnM2ODhxRVZKMlAzb1BVdEhBS1hYVUdwRnJ3clN3OHBzWkVqdHkwdFBNWEt1T1VrQ2xj?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Here’s my stock market playbook for 2027",
-   "Yahoo Finance UK",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5"
+   "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Should You Really Invest in the S&P 500 Right Now? History Offers a Clear Answer.",
+   "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkVxYjBiQ0RZTjFuNDhqQlZmblM4SXdFUXg2M2pJOGVuV2lONXUySGhtelhYb2xCblJUUzg0c0taTkhXdGp0Wkk2blpqczd3eFdsWUI2WjhoZFBfNXBWVUNBQkJkbEZCWmtoVTAwQVJEeXdTZUtGUVd0T3lYZG5uV1RySWxRX1FqOEtRTmNWaFFjT1VmNFE3cTFVUEdJQWdmdXh0Z3QyUkFpVjNaaUQwQmNhNHJTUTJQTVliUElR?oc=5"
+   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEo5YUN0cGFXRHBvLVFvQ2JsQXVERDcwMEhxV1ZRWndRd1FvYnNkdFE3enN1R195Qks0WDJIc0xSc2IwRWNKOEFBbzJRSkh2b09OMl9oWnF4M1hHbl9wdXJ1Sk1vamNKZWstbVczTlVXd3VzODhIZi16bHlZSGtlcnUtajNVS0RtcEFXYkFTekFuU3EzNXVTdUcyZXBRNGEyNTM5Z0xIbGpHZW50MDlqSzJZOEJhdEQweV9MYWpBVXAwM3M?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Germany May Need 50 New Power Plants to Keep the Lights On",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFuVWhUbjc5ZG91RldwSHJEUVRVVFB3S3ZBZFVBRllEOUNESF80NjZQdlhjLWV3eG1kWEV6bmlsdWs2bjEwdXZ2UkpwSUQ2bDc5dnNocjFVQWF6U2ZOUV9hZFBiaERBeWhZaDNyMmRiNUxoNFZVOHpWRXZCdWxvcDlfRGhnWk5XZnM4VFU0Smt2Uk03U1hqM05nNE5IVzIxQlUwcjRRZ283QdIBrwFBVV95cUxNTlZsLUtsTWFPOC1WTnN2VG9IQ1ZTeWdFQ1FZYy1jUW8tdmVWbGpkcndaVkpvaEVMU09MVUJxMXNKMjExM05rOTUxQVNGLWMxb1NKTzVZMTZfcE44UUF0bG5hcVhrOUp0cTJ5Y1d4NXU1SlkxOFpZVHg0RE5JQnpRcmdhMjFHZFdVUlcxRFNNYjJIUHJTX1pqNk1vejJxM2NZWlZ2WnpMb1J3WC14bG9j?oc=5"
+   "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXN6dmhBMXhiTVNIdmpaMVZORUhGd2plTmt4M0NrSFh5T3M5OW53S0NZcXdpQWxjSHdSQnBfYk5FV1NEVDdGMjNEdmJVUjBjSV9uYl9JQklzdWMwNldqT3NPTkJnX0wzRXlMcnlmWGVEU2Fnc1RjOUFjYzItcWIxNUlXTHJKRmt0Xzh3aHl5TE9jbkV3b1B3NUQySkRQSzB5WHRpb2ln?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVctOGota09DTGQxS0lCWXhpRWw0R3NQeWtQSW9EN1ZpMzhsNjc5RVFTU2QyQ2NoY1ZGdjdBX2tpZ2R1OTNEbE1rNGpabHpUVHRXWGVLeG9yekJyUkJ0dEVpODNKQnZWNGtPNGFtZG5WRWRiQ0dlNm4xSUoxMjMzdU90aU93RlBqTVlkUFFSWjk5QnQ0bVFVUXJlYjIwZUJZVVZEemV2bWZOMkpUMDV4ejNQbTNpWXpBVnFjeHBXWjdHNVhV0gHKAUFVX3lxTFB5N1VsdG1CWjRrYUozdHRuZHItNnc2WERrcl9uZ0dPV2M1MHpMdUlnX0hoRDI4X3FfY3VxWUhWak54Q284ajB1Y0hSclFMYjBvNDctV09vajdFR3BVclJSTGwzLVR4UTlYUlBtZWlvUGFwZExJZkhHR1BmN2QzWEhKNlBleVpFdURfbkF6MkYyV2xVQmZRdVhXMnBpdllLM1Z6UllUbDYwUFAxaUhtR1BGQnFkajlXeTZOOGc0Mk5NWEJSUk5MMW8tYkE?oc=5"
+   "Cocoa Dec 2028 Overview (CLIZ28)",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZnFPNzFRVDBEanJ5MXBYay1aV3RmaVlmVDlfekZUVVNPVDAzUWJraExGZjNCUkJnQ1Z0QkxlOERnZkFjOWNfOUZBNThHdUgtTi1fU0F6QUhiNHQwWnJrTTRPOUt4bkRGUlkwREZUbVR1Q2hCVFJIYllGYklYNkVoMU5RdVRnT1U?oc=5"
   ]
  ]
 }
