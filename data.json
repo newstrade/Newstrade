@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:11:57.191Z",
+ "updated": "2026-12-20T00:59:36.261Z",
  "events": [
   {
    "iso": "2026-12-14T08:30:00-05:00",
@@ -348,7 +348,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-19T22:10:09.000Z"
+   "asof": "2026-12-19T22:30:09.000Z"
   },
   {
    "s": "USD/CAD",
@@ -370,17 +370,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47064.93,
-   "ch": 2.98,
-   "asof": "2026-12-19T22:11:52.000Z"
+   "p": 46949.74,
+   "ch": -0.19,
+   "asof": "2026-12-20T00:59:33.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1557.08,
-   "ch": 2.79,
-   "asof": "2026-12-19T22:11:54.000Z"
+   "p": 1562.75,
+   "ch": -0.04,
+   "asof": "2026-12-20T00:59:29.000Z"
   },
   {
    "s": "S&P 500",
@@ -450,17 +450,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.14,
-   "ch": 4.24,
-   "asof": "2026-12-19T22:11:51.000Z"
+   "p": 60.17,
+   "ch": -0.19,
+   "asof": "2026-12-20T00:59:30.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.793,
-   "ch": 2.99,
-   "asof": "2026-12-19T22:11:52.000Z"
+   "p": 0.791,
+   "ch": -0.33,
+   "asof": "2026-12-20T00:59:35.000Z"
   },
   {
    "s": "Apple",
@@ -504,11 +504,18 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmZzc3RxLV8tVVk1OFZQcFNPcWhnbXNmcFVQZ1JKaVVxbEZMSFEyWTlfWTBSTHhsQmJ3ZXZQanFtbWxOaUZoZFp1REM3OWh6Znhka0hYYVlIdzNHeWROYm1rWHRnaHVpd29CRjNPS2tzQk10V3ZSbVk0d045TjlqMElWTTRVU1ZaNXlMV09UUDF4RWxSX25oQlZkOWhKSjdsWnRDdkNZSmFROFo2S3IyVlctZXBENUU?oc=5"
   ],
   [
+   "Forex",
+   "med",
+   "US Dollar Index (DX-Y.NYB) charts, data and news",
+   "Yahoo Finance Singapore",
+   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByX2pIcXdtY0N6R1FmMVRlY09ESHdCckdJSFlVX1p5azZGUDBVQ3NTV2ozdzBBRWVSN2FSd0E4czF2Z21fNXc2ZnhhREoxUEVVQ1ZPTUJ5TQ?oc=5"
+  ],
+  [
    "Crypto",
-   "high",
-   "Will Bitcoin Crash in 2027? What the Data Says.",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTN5ckF5MGVsVE5hcWtubVRub3B1VFlzVFZqVkdNZ0VudUZ0LWxoTmF0aHU4ajgyU3RhcC1Hb1ZlaDZnbFd6dnRqaHpTZ1BCOTdYTW1aeUNvdEhFUk9VUkdqcnJlZC1JQ1IzNFdsZWRvRzNVdmF4M0ZQUktLYk9yRXB0ZVpOal9qT25ZX0RCaTJuZw?oc=5"
+   "med",
+   "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEY0VjBSY1V4NnJpQjI1TEpoa1JpQlJoSEdCTnVVcEktdXU5Z3pieFdhRmZPaGxfaUw0ckdQX1RxWnkycTk2TExzdVZZZjVsOU9RcjdRNXJ5dU5lTm1nd01waFRkOXRVa29aMkI5T2c5d21kS0RibVBGdEFDb0RzSi0zTExPV0tLbFQxUHJVLVEyLUZmdnpxUFRoUG0wdnBXQnBnMU5rM1czZ0tINWNGYVpR?oc=5"
   ],
   [
    "Crypto",
@@ -527,23 +534,23 @@
   [
    "Stocks",
    "med",
-   "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVWhIU1lrai1aRl9VUW5VaUZvZFFibENyejU5R3A2OFB5VVpKRnl2MVlHOTNVb2oyS2lacmhVVWZkWUotcFJrZ2NlZy1oandZYTJCUkNFV0Iyc3hxZ3RpUVdCMngzMkFHY1dEdkNpZDd1cXNOM3hyc09ZdWJsSjJZd1FGVldOeUFoNzl3QnVwUWFMXzZBZ0lWMnV6d2tMTE1mTGpuUkJtLTFOOWxaZEMtc3cwb2RoSmlyaElMYXBwZ05keG5ZTGhZcHNRZHVUdno0MDlHajRpazd4ZGJYSHdINTVpZmh4eXFHZm02NE1ibXpzLThFX2c?oc=5"
+   "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+   "Bloomberg",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5"
   ],
   [
    "Commodities",
    "med",
    "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-   "Bloomberg.com",
+   "Bloomberg",
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Australia's Largest Untapped Gas Resource Faces a Funding Crunch",
+   "Sunlight Recycling Trick Could Dent China's Metals Grip",
    "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWdlY01qTGtHc0dUNlZYdFFaSHU0T04za3A5U3dkUzk2VXRKOFY1RWRvWnZoTVI4aVN6TmdVZHIySkQ5Y0luUzJKeUNuRHJORG94RFdhSm9fVFBZcEtfVEVyUk5nUjhwcXBBejJvbDBFRExvTmwySnZkVnRKazJXSGRyaFlJMkozWVAwcU96N0tEOV9Ienk3SnFnVklUT21fal9zRVVKdXFWY056cEQ3ZNIBtgFBVV95cUxQM0staTg1OERUS1J4a2trV2hrZzc1NzBCbkRjM0N2RlptbjIxdWZpUFFJUG9pcGRPb2J5anphaFd3bkNWU012OGtPNExQNTFmVUlzMjRfWHlTNjFjT3g2bDZsVklycFRYd0RCbVk3MEd3NFRRREFHUHZaTFFqbzYyb19kNGIydzI4ZjM1ZVZaaWNsVGZhVWdWZjhSTWxOaUg1eFIySm5JYWY0ZWFIR2RSNGlVMXh0dw?oc=5"
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcF9NbU1oNHd3Y2dXVTRXdzVhaGw2b2lSSzhBbGJLejhIc1ZRdlFYT2FKS3d5cDJCQmRvMm9YajdLNm9qNzA0UjR6ZHAxN3l6eE5pVDM2c3JJZmNrMElfbnZjVFpOMFA3UnIwSGlRSndpbmdPMTFVc0hkd3d2QmpkT3cxaUNPbnJBNWRJYU81Wm5Sbk1odGpoMVlEeEVBRWtSR1BGWNIBqgFBVV95cUxPOXFWaGlYWDJsMm90aUZLWEEwTHNOU1BzUXdpaXFFb0tTeTZTVGVXTnNSekpSbkduNjhaTzkxWVVaNDY2MFdsNTN6YkNIN3ZrVkRHbEg1cGRVQ3ZMekd0X21obm1fblNGQWhvZmpDU3Vkd1o5OUNBS3l5ZTFpNjQzcG5MYzBjbGdGWG9SelAyakJtSjR5NXBrWUtJa0xsOUw1QkJzUjJ0R0EtUQ?oc=5"
   ]
  ]
 }
