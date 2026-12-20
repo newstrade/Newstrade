@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:22:51.432Z",
+ "updated": "2026-12-20T13:22:04.178Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -96,7 +96,7 @@
    "d": 4,
    "p": 0.6462,
    "ch": 0.22,
-   "asof": "2026-12-20T05:50:12.000Z"
+   "asof": "2026-12-20T12:18:08.000Z"
   },
   {
    "s": "USD/CAD",
@@ -104,7 +104,7 @@
    "d": 4,
    "p": 1.4423,
    "ch": -0.09,
-   "asof": "2026-12-20T05:20:19.000Z"
+   "asof": "2026-12-20T11:49:54.000Z"
   },
   {
    "s": "USD/CHF",
@@ -118,17 +118,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46636.99,
-   "ch": -0.85,
-   "asof": "2026-12-20T06:22:49.000Z"
+   "p": 47028.72,
+   "ch": -0.02,
+   "asof": "2026-12-20T13:22:01.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1551.82,
-   "ch": -0.74,
-   "asof": "2026-12-20T06:22:51.000Z"
+   "p": 1563.55,
+   "ch": 0.01,
+   "asof": "2026-12-20T13:22:01.000Z"
   },
   {
    "s": "S&P 500",
@@ -184,7 +184,7 @@
    "d": 3,
    "p": 17.7238,
    "ch": 0.14,
-   "asof": "2026-12-20T05:20:19.000Z"
+   "asof": "2026-12-20T11:24:46.000Z"
   },
   {
    "s": "USD/NGN",
@@ -198,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.48,
-   "ch": -1.33,
-   "asof": "2026-12-20T06:22:48.000Z"
+   "p": 60.9,
+   "ch": 1.03,
+   "asof": "2026-12-20T13:21:58.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7834,
-   "ch": -1.29,
-   "asof": "2026-12-20T06:22:46.000Z"
+   "p": 0.7947,
+   "ch": 0.14,
+   "asof": "2026-12-20T13:21:55.000Z"
   },
   {
    "s": "Apple",
@@ -254,37 +254,37 @@
   [
    "Crypto",
    "med",
-   "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5"
+   "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXpFRkE2MXd1R01UT2FwSVVYSERGTl9fUFc2UFl3elZ2UEpuUFR1aVpJYzVrbkc1MzNKTG90MmpjS3lDeTVFeGNrWXZBYV93X3ozV3Z4ZHdiaWpiT1NPcFJ6blNBYmduUE1UeXRSTzdMbVlISUtCZnpKaUdSQmpQdUw4ckc3NF95cV84M0pzYkE3b3hjaXhZWllQYlFVc1BIV29OWlVHVFBGVHdyb19z?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5"
+   "Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLU9mSVhoRW1CR29tejMtNVJPUGl3UTVPaUlZX1d4SUZxdFBFSmRRcnFHc1pxdXBpYlpZYk1vLXp5ajhnbzVYZVhrRVRxMUxRN3JyXzVHYzhFZUg1bnlDbm1WM2ZoU2szY00wNjdkQVQ4WWl2ZnJsak9La3FjTG1iMjBtUDA1RDFSYUplZVJab3gwN3J4QUs1Q2czVVZRTVZDeDVsSXpLYi1IZw?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5"
+   "Here’s my stock market playbook for 2027",
+   "Yahoo Finance UK",
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5"
+   "Should You Really Invest in the S&P 500 Right Now? History Offers a Clear Answer.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSkVxYjBiQ0RZTjFuNDhqQlZmblM4SXdFUXg2M2pJOGVuV2lONXUySGhtelhYb2xCblJUUzg0c0taTkhXdGp0Wkk2blpqczd3eFdsWUI2WjhoZFBfNXBWVUNBQkJkbEZCWmtoVTAwQVJEeXdTZUtGUVd0T3lYZG5uV1RySWxRX1FqOEtRTmNWaFFjT1VmNFE3cTFVUEdJQWdmdXh0Z3QyUkFpVjNaaUQwQmNhNHJTUTJQTVliUElR?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
+   "Germany May Need 50 New Power Plants to Keep the Lights On",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkFuVWhUbjc5ZG91RldwSHJEUVRVVFB3S3ZBZFVBRllEOUNESF80NjZQdlhjLWV3eG1kWEV6bmlsdWs2bjEwdXZ2UkpwSUQ2bDc5dnNocjFVQWF6U2ZOUV9hZFBiaERBeWhZaDNyMmRiNUxoNFZVOHpWRXZCdWxvcDlfRGhnWk5XZnM4VFU0Smt2Uk03U1hqM05nNE5IVzIxQlUwcjRRZ283QdIBrwFBVV95cUxNTlZsLUtsTWFPOC1WTnN2VG9IQ1ZTeWdFQ1FZYy1jUW8tdmVWbGpkcndaVkpvaEVMU09MVUJxMXNKMjExM05rOTUxQVNGLWMxb1NKTzVZMTZfcE44UUF0bG5hcVhrOUp0cTJ5Y1d4NXU1SlkxOFpZVHg0RE5JQnpRcmdhMjFHZFdVUlcxRFNNYjJIUHJTX1pqNk1vejJxM2NZWlZ2WnpMb1J3WC14bG9j?oc=5"
   ],
   [
    "Commodities",
