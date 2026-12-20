@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:25:13.974Z",
+ "updated": "2026-12-20T22:25:48.230Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,65 +70,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0669,
-   "ch": -0.58,
-   "asof": "2026-12-19T05:35:08.000Z"
+   "p": 1.0677,
+   "ch": -0.5,
+   "asof": "2026-12-20T22:25:08.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2772,
-   "ch": -0.15,
-   "asof": "2026-12-19T05:35:09.000Z"
+   "p": 1.2771,
+   "ch": -0.16,
+   "asof": "2026-12-20T22:25:08.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.779,
-   "ch": 0.2,
-   "asof": "2026-12-18T21:59:45.000Z"
+   "p": 161.682,
+   "ch": 0.14,
+   "asof": "2026-12-20T22:25:44.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6462,
-   "ch": 0.22,
-   "asof": "2026-12-20T18:24:09.000Z"
+   "p": 0.646,
+   "ch": 0.19,
+   "asof": "2026-12-20T22:24:08.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4419,
-   "ch": -0.12,
-   "asof": "2026-12-20T18:22:13.000Z"
+   "p": 1.442,
+   "ch": -0.11,
+   "asof": "2026-12-20T22:25:20.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8684,
-   "ch": 0.21,
-   "asof": "2026-12-20T18:08:15.000Z"
+   "p": 0.8673,
+   "ch": 0.08,
+   "asof": "2026-12-20T22:25:31.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 46729.63,
-   "ch": -0.66,
-   "asof": "2026-12-20T18:25:11.000Z"
+   "p": 46384.75,
+   "ch": -1.39,
+   "asof": "2026-12-20T22:25:44.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1543.33,
-   "ch": -1.28,
-   "asof": "2026-12-20T18:25:09.000Z"
+   "p": 1536.81,
+   "ch": -1.7,
+   "asof": "2026-12-20T22:25:45.000Z"
   },
   {
    "s": "S&P 500",
@@ -159,7 +159,7 @@
    "m": "Commodities",
    "d": 2,
    "p": 3677.9,
-   "ch": -1.52,
+   "ch": 0,
    "asof": "2026-12-18T21:59:56.000Z"
   },
   {
@@ -167,7 +167,7 @@
    "m": "Commodities",
    "d": 2,
    "p": 80.69,
-   "ch": -0.27,
+   "ch": 0,
    "asof": "2026-12-18T21:59:53.000Z"
   },
   {
@@ -198,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.99,
-   "ch": -0.48,
-   "asof": "2026-12-20T18:25:09.000Z"
+   "p": 59.54,
+   "ch": -1.23,
+   "asof": "2026-12-20T22:25:46.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7853,
-   "ch": -1.05,
-   "asof": "2026-12-20T18:25:11.000Z"
+   "p": 0.7793,
+   "ch": -1.8,
+   "asof": "2026-12-20T22:25:45.000Z"
   },
   {
    "s": "Apple",
@@ -239,7 +239,7 @@
    "m": "Commodities",
    "d": 3,
    "p": 43.139,
-   "ch": -1.33,
+   "ch": 0,
    "asof": "2026-12-18T21:59:56.000Z"
   }
  ],
@@ -247,9 +247,16 @@
   [
    "Forex",
    "med",
-   "Japanese Yen Jul 2027 Overview (JYN27)",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakM0ZnJFZi0tcWZ6Y3NpSlRLY2kzNjd4dHY5OER0MFBDdmJOaEVuQ0VzbGJCSk5uT1FISlBqNUl3YmItTi1qMDVZdVZPM0M2TVZ5Mi1BM1VwM3BkUHNpZnBVSWZvZHpObGNwM2VaNEhEa0NOWmtIOXo0UHZoNzBFWkxQNTdZQQ?oc=5"
+   "Russia’s Central Bank Warns of Rate Rises in 2027",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5"
+  ],
+  [
+   "Forex",
+   "med",
+   "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
+   "Nikkei Asia",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlk5YklzTFFSODRxU3FGZ1lia3pNMlF6emFscjAyUkhTR1p4eW8yVDFvSE83aUZLRlJ2WWxRUk5yUTd0cnp6ZXNFZS1wU21GWExLS29WY2F1cmVPQUpkckZLbHNGemtpNktHVEdvamdsbjFKYkIzcngzZWRUSURYVXdSMHpROFpXODhWRDJTUHh5RnZKUXFRSWV1aHQycmE1S05HZ0F0eTM3Wi1oNU5aOVllcmhsOWRv?oc=5"
   ],
   [
    "Crypto",
@@ -261,9 +268,16 @@
   [
    "Crypto",
    "med",
-   "What Could $10,000 in Ethereum Be Worth by 2030?",
+   "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEw0enV0S2ZRZGRXX0ZEQ0QtVEJYRXJsbHNKbWV5T1RnM2lfZXg5bG5GOVpWZmVkSnVhOWhmcl9TMkt5Z2daZDFEUjFaY0JDX0IwYW9Xd2dONXRBVUk3blh3MUp5cnM2ODhxRVZKMlAzb1BVdEhBS1hYVUdwRnJ3clN3OHBzWkVqdHkwdFBNWEt1T1VrQ2xj?oc=5"
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5"
+  ],
+  [
+   "Stocks",
+   "high",
+   "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5"
   ],
   [
    "Stocks",
@@ -273,25 +287,11 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5"
   ],
   [
-   "Stocks",
-   "med",
-   "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEo5YUN0cGFXRHBvLVFvQ2JsQXVERDcwMEhxV1ZRWndRd1FvYnNkdFE3enN1R195Qks0WDJIc0xSc2IwRWNKOEFBbzJRSkh2b09OMl9oWnF4M1hHbl9wdXJ1Sk1vamNKZWstbVczTlVXd3VzODhIZi16bHlZSGtlcnUtajNVS0RtcEFXYkFTekFuU3EzNXVTdUcyZXBRNGEyNTM5Z0xIbGpHZW50MDlqSzJZOEJhdEQweV9MYWpBVXAwM3M?oc=5"
-  ],
-  [
    "Commodities",
    "med",
    "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
    "Yahoo Finance",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXN6dmhBMXhiTVNIdmpaMVZORUhGd2plTmt4M0NrSFh5T3M5OW53S0NZcXdpQWxjSHdSQnBfYk5FV1NEVDdGMjNEdmJVUjBjSV9uYl9JQklzdWMwNldqT3NPTkJnX0wzRXlMcnlmWGVEU2Fnc1RjOUFjYzItcWIxNUlXTHJKRmt0Xzh3aHl5TE9jbkV3b1B3NUQySkRQSzB5WHRpb2ln?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Cocoa Dec 2028 Overview (CLIZ28)",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZnFPNzFRVDBEanJ5MXBYay1aV3RmaVlmVDlfekZUVVNPVDAzUWJraExGZjNCUkJnQ1Z0QkxlOERnZkFjOWNfOUZBNThHdUgtTi1fU0F6QUhiNHQwWnJrTTRPOUt4bkRGUlkwREZUbVR1Q2hCVFJIYllGYklYNkVoMU5RdVRnT1U?oc=5"
   ]
  ]
 }
