@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:57:30.088Z",
+ "updated": "2026-12-21T18:59:48.327Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,221 +70,221 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0691,
-   "ch": 0.19,
-   "asof": "2026-12-21T08:57:11.000Z"
+   "p": 1.0702,
+   "ch": 0.29,
+   "asof": "2026-12-21T18:59:09.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2773,
-   "ch": 0.02,
-   "asof": "2026-12-21T08:57:11.000Z"
+   "p": 1.2777,
+   "ch": 0.05,
+   "asof": "2026-12-21T18:59:09.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.519,
-   "ch": -0.16,
-   "asof": "2026-12-21T08:57:29.000Z"
+   "p": 161.645,
+   "ch": -0.08,
+   "asof": "2026-12-21T18:59:47.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6483,
-   "ch": 0.32,
-   "asof": "2026-12-21T08:56:11.000Z"
+   "p": 0.6491,
+   "ch": 0.45,
+   "asof": "2026-12-21T18:58:09.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4413,
-   "ch": -0.06,
-   "asof": "2026-12-21T08:57:29.000Z"
+   "p": 1.4381,
+   "ch": -0.28,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8681,
-   "ch": -0.14,
-   "asof": "2026-12-21T08:57:29.000Z"
+   "p": 0.8662,
+   "ch": -0.36,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 45417.74,
-   "ch": -2.13,
-   "asof": "2026-12-21T08:57:27.000Z"
+   "p": 44786.11,
+   "ch": -3.49,
+   "asof": "2026-12-21T18:59:42.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1496.35,
-   "ch": -2.85,
-   "asof": "2026-12-21T08:57:29.000Z"
+   "p": 1473.18,
+   "ch": -4.35,
+   "asof": "2026-12-21T18:59:45.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
-   "p": 7301.33,
-   "ch": 1.46,
-   "asof": "2026-12-18T21:40:32.000Z"
+   "p": 7338.29,
+   "ch": 0.51,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "Nasdaq",
    "m": "Stocks",
    "d": 2,
-   "p": 24888.18,
-   "ch": 1.92,
-   "asof": "2026-12-18T22:15:59.000Z"
+   "p": 24959.76,
+   "ch": 0.29,
+   "asof": "2026-12-21T18:59:46.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 49574.63,
-   "ch": 1.23,
-   "asof": "2026-12-18T21:40:41.000Z"
+   "p": 49748.39,
+   "ch": 0.35,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3659,
-   "ch": -0.51,
-   "asof": "2026-12-21T08:47:22.000Z"
+   "p": 3639.7,
+   "ch": -1.04,
+   "asof": "2026-12-21T18:49:40.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 80.37,
-   "ch": -0.4,
-   "asof": "2026-12-21T08:47:28.000Z"
+   "p": 81.44,
+   "ch": 0.93,
+   "asof": "2026-12-21T18:49:46.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
-   "p": 130.39,
-   "ch": 0,
-   "asof": "2026-12-21T06:34:07.000Z"
+   "p": 130.25,
+   "ch": -0.11,
+   "asof": "2026-12-21T17:50:02.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7308,
-   "ch": -0.14,
-   "asof": "2026-12-21T08:57:29.000Z"
+   "p": 17.7174,
+   "ch": -0.21,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1377.13,
-   "ch": 0,
-   "asof": "2026-12-21T04:16:02.000Z"
+   "p": 1394.6,
+   "ch": 1.27,
+   "asof": "2026-12-21T18:31:36.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.06,
-   "ch": -2.33,
-   "asof": "2026-12-21T08:57:25.000Z"
+   "p": 57.2,
+   "ch": -3.78,
+   "asof": "2026-12-21T18:59:44.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7615,
-   "ch": -2.07,
-   "asof": "2026-12-21T08:57:28.000Z"
+   "p": 0.7504,
+   "ch": -3.5,
+   "asof": "2026-12-21T18:59:47.000Z"
   },
   {
    "s": "Apple",
    "m": "Stocks",
    "d": 2,
-   "p": 337.76,
-   "ch": 2.75,
-   "asof": "2026-12-18T21:00:00.000Z"
+   "p": 341.09,
+   "ch": 0.99,
+   "asof": "2026-12-21T18:59:49.000Z"
   },
   {
    "s": "Tesla",
    "m": "Stocks",
    "d": 2,
-   "p": 393.33,
-   "ch": 4.6,
-   "asof": "2026-12-18T21:00:00.000Z"
+   "p": 393.48,
+   "ch": 0.04,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "Nvidia",
    "m": "Stocks",
    "d": 2,
-   "p": 141.22,
-   "ch": 2.5,
-   "asof": "2026-12-18T21:00:01.000Z"
+   "p": 141.475,
+   "ch": 0.18,
+   "asof": "2026-12-21T18:59:48.000Z"
   },
   {
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.755,
-   "ch": -0.89,
-   "asof": "2026-12-21T08:46:39.000Z"
+   "p": 42.36,
+   "ch": -1.81,
+   "asof": "2026-12-21T18:49:35.000Z"
   }
  ],
  "news": [
   [
    "Forex",
-   "high",
-   "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
+   "med",
+   "Ukraine's central bank makes Oliinyk first deputy governor",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5"
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeU9ONkFvdlNvSXV0bGNaR2sweDlYZE1kX2ltX091MWo4XzFBWHV0SlFGclJ2aklvRmZRRzBUSUxuVmxDcGdwdXpBMnJxclNTN0EtWWdRajkyMTFsWmNYNUpiakQ0UVk1N2c3ZTNycC04amtBR2x2Z1o1MjgzaGhWNkdwNFJMX1ZKa1Y3X25kXzRaM1RlR2FSLWZwWmZnSXZ1WEw3ekVwNVFNWWZXR053?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Ukraine Central Bank Backs Oliinyk as Next Acting Governor",
+   "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUdIX3JjbmhIN09jLWotTWtZdDZBeXNKeHBKUXdvVXVXcFN3Mm1vdkFBV3J5T01OUE41NDhCMUZ0VGtNU2dUUVltN1VSekdla3NSVC1tSC1YTzlJVnJkUzJYbEJQQnZ5WWo4SUtrdDJLUks5bnNuLWhaMkVMeGFhbGZUcXVUWXRBSjNMWU9VUlMyZmRlUEp2NzJFMXcyNTk0WlNIRlVwY0o2UVRGZEE?oc=5"
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVExUdkNlc1J2dWtMdy1UU2VhcWZ6TlJuZTRJVE9FTXZkVHFMVGRnWXBZWUY2U09veGxJaHVjVFppdWl3RldrNm1DaGVPdklXTUNpWERlT0dTR01uVzlNWkgta3Rlb2l5bGg2MDVZbE5YMDFFTU15V2dRSU80enk2TDJ1ekVtbXRVM0pCR2Y3VmllaEFFRExyRHJiTTdjY3BDbFU2Q3ZFTGhZd2NVVXp2MWRyS1U?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+   "Justin Sun Gave Away 5,000 Bitcoin — His Own Price Prediction Could Make That a $5B Mistake",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5"
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEtISXdCeF82bU0taE9INWljcGxnM0YweFA2VjM5STl0Mk00Z1pwbXVvdzNZSm1TbG52SHc2VnNuWExzYTRHNWJhM2IwNkR1LWhNWWppeTRNZm43TnNmSXpvd1ExbVFCSmtZQzZyQndCNlhRNDV0elFvMTMtNHRwbDBXSy1wWEV0bmhabGk2b1c?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWZqVnlkMUgtS2tDYzZ5T1VUUklxdFJsNXN0dVZJT3BCWmJac1dnU01kWHRqc3dxREFKNzdmOWY0U2R3U1lGWUxmTEd0TVpCdWJ3Mmd2cVZ4UldybEs2aG1fM25NemVaSzJKVE1HX1lCeXFhdWF0M044T2xsMG5QVy13bkhHbDJQeDNVNVp2eC1MTlJkUGRUbEhkQklZYWpYUThLV0hwbkx5c1ZsT3NoQzR5UUZYZw?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
+   "Stocks Extend Winning Streak, but AI Jitters Persist",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5"
   ],
   [
    "Commodities",
@@ -296,9 +296,9 @@
   [
    "Commodities",
    "med",
-   "3 Oil Stocks to Watch as Brent Holds Above $90",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0drbjQ0cDBNYllLc2drcUNxZTlfLXJoZE1TRU9naUFWd2JLRVJlLXlPenZIX0k2X3lhbnhibGFLMDM4VmxnejNmUUhPTVZIYjVHbjg2R2I0N3F5Z0tvS25ucEZZZHI2QktEeUpxUURGNUx2UlFqS1Nfb2ZHeDRSbTdlRkJjNjBz?oc=5"
+   "Update On The SCO ETF As Crude Oil Falls (NYSEARCA:SCO)",
+   "Seeking Alpha",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1BmT3hER2thWFRQTFNLdmh1b3FiY1VERTdXcGozZ2d4VUFSb0VvZng4MGVVVWdFRWt3Zkpxbk82ODAyX2llVmJDVXM0dnZta0RQNEJ2R3hrLVR0cWFjMmhVWDhRTHRPWGYtbGU3aFZCRzhlTzZoZDJhVmhtdzhUam83eTllbHBR?oc=5"
   ]
  ]
 }
