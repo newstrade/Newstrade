@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:09:00.649Z",
+ "updated": "2026-12-21T08:57:30.088Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -72,63 +72,63 @@
    "d": 4,
    "p": 1.0691,
    "ch": 0.19,
-   "asof": "2026-12-21T02:08:07.000Z"
+   "asof": "2026-12-21T08:57:11.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2788,
-   "ch": 0.14,
-   "asof": "2026-12-21T02:08:07.000Z"
+   "p": 1.2773,
+   "ch": 0.02,
+   "asof": "2026-12-21T08:57:11.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.683,
-   "ch": -0.06,
-   "asof": "2026-12-21T02:08:59.000Z"
+   "p": 161.519,
+   "ch": -0.16,
+   "asof": "2026-12-21T08:57:29.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6478,
-   "ch": 0.25,
-   "asof": "2026-12-21T02:08:07.000Z"
+   "p": 0.6483,
+   "ch": 0.32,
+   "asof": "2026-12-21T08:56:11.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4404,
-   "ch": -0.12,
-   "asof": "2026-12-21T02:08:59.000Z"
+   "p": 1.4413,
+   "ch": -0.06,
+   "asof": "2026-12-21T08:57:29.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8672,
-   "ch": -0.24,
-   "asof": "2026-12-21T02:08:59.000Z"
+   "p": 0.8681,
+   "ch": -0.14,
+   "asof": "2026-12-21T08:57:29.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 45956.34,
-   "ch": -0.97,
-   "asof": "2026-12-21T02:08:54.000Z"
+   "p": 45417.74,
+   "ch": -2.13,
+   "asof": "2026-12-21T08:57:27.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1512.9,
-   "ch": -1.77,
-   "asof": "2026-12-21T02:08:59.000Z"
+   "p": 1496.35,
+   "ch": -2.85,
+   "asof": "2026-12-21T08:57:29.000Z"
   },
   {
    "s": "S&P 500",
@@ -158,17 +158,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3687.9,
-   "ch": 0.27,
-   "asof": "2026-12-21T01:58:54.000Z"
+   "p": 3659,
+   "ch": -0.51,
+   "asof": "2026-12-21T08:47:22.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 81.23,
-   "ch": 0.67,
-   "asof": "2026-12-21T01:59:00.000Z"
+   "p": 80.37,
+   "ch": -0.4,
+   "asof": "2026-12-21T08:47:28.000Z"
   },
   {
    "s": "USD/KES",
@@ -176,15 +176,15 @@
    "d": 2,
    "p": 130.39,
    "ch": 0,
-   "asof": "2026-12-21T01:44:24.000Z"
+   "asof": "2026-12-21T06:34:07.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7426,
-   "ch": -0.07,
-   "asof": "2026-12-21T02:09:01.000Z"
+   "p": 17.7308,
+   "ch": -0.14,
+   "asof": "2026-12-21T08:57:29.000Z"
   },
   {
    "s": "USD/NGN",
@@ -192,23 +192,23 @@
    "d": 2,
    "p": 1377.13,
    "ch": 0,
-   "asof": "2026-12-21T01:44:24.000Z"
+   "asof": "2026-12-21T04:16:02.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.96,
-   "ch": -0.81,
-   "asof": "2026-12-21T02:08:57.000Z"
+   "p": 58.06,
+   "ch": -2.33,
+   "asof": "2026-12-21T08:57:25.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7699,
-   "ch": -0.99,
-   "asof": "2026-12-21T02:08:58.000Z"
+   "p": 0.7615,
+   "ch": -2.07,
+   "asof": "2026-12-21T08:57:28.000Z"
   },
   {
    "s": "Apple",
@@ -238,32 +238,25 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 43.425,
-   "ch": 0.66,
-   "asof": "2026-12-21T01:59:00.000Z"
+   "p": 42.755,
+   "ch": -0.89,
+   "asof": "2026-12-21T08:46:39.000Z"
   }
  ],
  "news": [
   [
    "Forex",
-   "med",
-   "Dollar off highs but supported as traders prepare to stand down for holidays",
+   "high",
+   "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5"
+   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
-   "Nikkei Asia",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlk5YklzTFFSODRxU3FGZ1lia3pNMlF6emFscjAyUkhTR1p4eW8yVDFvSE83aUZLRlJ2WWxRUk5yUTd0cnp6ZXNFZS1wU21GWExLS29WY2F1cmVPQUpkckZLbHNGemtpNktHVEdvamdsbjFKYkIzcngzZWRUSURYVXdSMHpROFpXODhWRDJTUHh5RnZKUXFRSWV1aHQycmE1S05HZ0F0eTM3Wi1oNU5aOVllcmhsOWRv?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
-   "CoinDesk",
-   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5"
+   "Ukraine Central Bank Backs Oliinyk as Next Acting Governor",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUdIX3JjbmhIN09jLWotTWtZdDZBeXNKeHBKUXdvVXVXcFN3Mm1vdkFBV3J5T01OUE41NDhCMUZ0VGtNU2dUUVltN1VSekdla3NSVC1tSC1YTzlJVnJkUzJYbEJQQnZ5WWo4SUtrdDJLUks5bnNuLWhaMkVMeGFhbGZUcXVUWXRBSjNMWU9VUlMyZmRlUEp2NzJFMXcyNTk0WlNIRlVwY0o2UVRGZEE?oc=5"
   ],
   [
    "Crypto",
@@ -273,32 +266,39 @@
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5"
   ],
   [
+   "Crypto",
+   "med",
+   "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5"
+  ],
+  [
    "Stocks",
    "med",
-   "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+   "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjBuV21FWHJzM3p6ZGJDZjlUQ3NFVllHRUJGT0R5emhtZURJTlVsRjViWmkyNkZzN2RsREdaLWEzRDJueWpYbEhLbm1LSl96ZS12YlBfY1Q3WDJuRkhoZGpURzBxQmxzbURfd0NUNmc1TE1OWDNNeDV0Ymp4TDljSEs5d2RqWExCT1RTa1hiZXk?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
    "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5"
   ],
   [
-   "Stocks",
-   "high",
-   "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHVPZWJUSmdwNkhxaTN6SlhFeUZLcVdiZ1NNeHVGSDk2VGZULWJJdG03cEt1b3BLcXE2N1AzMTJlR251N3kwUEZmbXlGZGFHMjdrb0I1R0JXTGxoYTVMU2NRdnJOVHZMWVpVaHl3WVJOU1hjSmdncVdxajB6TTBPWVUweDNnNmlTY1hybFRFY2RVVm1vM3A2VGs5YmxkLTdjVEYxQUJZTzJNdFloX18zOThNdWVRdVRiZ2J3dFUwcno5MVJMOXJHM0tsZUlqWEdOYU9RRUhoYTA?oc=5"
-  ],
-  [
    "Commodities",
    "med",
-   "Oil prices rise on supply worries stoked by Middle East attacks",
+   "COMMENTARY: OPEC was down in 2026, but the world shouldn’t want it out",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU09mbktsZE56c25wUHBBQ0FwSmE3d1NYeGNrNlBWUnlwN0F0emlOQ3Q3cEVZd2U1aERzSG5XNU9rVEpZOUZ4UjNZcUV6dE1zdERRQUhRSzYzZHFLWkhVWUdvc2dHN29OMFhKX0w0NWNSVEJDbWNWdmF2eUF5eEtUeHpaX0hOVkF6ZWdwbkpfV0hObm53YTNjYlVVTzVlSkRsbk05QjdEWGVxaHo5OWlOWGlEX001X0FrV1hBeXN3?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
-   "Nation Thailand",
-   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95QWwxSlM1S1JsRUpSU2JFWTczRFRJbEZ5T21aYXpqOElnU3NkdWdXY3JhVmh3Xy1kZTIyNVlOM3kwMHlKSUU4UDg2dVVNS2RTMklhQkkxNDZiT2lwQTZv?oc=5"
+   "3 Oil Stocks to Watch as Brent Holds Above $90",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0drbjQ0cDBNYllLc2drcUNxZTlfLXJoZE1TRU9naUFWd2JLRVJlLXlPenZIX0k2X3lhbnhibGFLMDM4VmxnejNmUUhPTVZIYjVHbjg2R2I0N3F5Z0tvS25ucEZZZHI2QktEeUpxUURGNUx2UlFqS1Nfb2ZHeDRSbTdlRkJjNjBz?oc=5"
   ]
  ]
 }
