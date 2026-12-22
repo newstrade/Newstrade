@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:27:49.256Z",
+ "updated": "2026-12-22T08:56:51.074Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,65 +70,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0697,
-   "ch": -0.11,
-   "asof": "2026-12-22T01:27:11.000Z"
+   "p": 1.0712,
+   "ch": 0.03,
+   "asof": "2026-12-22T08:56:10.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2767,
-   "ch": -0.05,
-   "asof": "2026-12-22T01:27:11.000Z"
+   "p": 1.2774,
+   "ch": 0,
+   "asof": "2026-12-22T08:56:10.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.685,
-   "ch": 0.02,
-   "asof": "2026-12-22T01:27:47.000Z"
+   "p": 161.44,
+   "ch": -0.13,
+   "asof": "2026-12-22T08:56:50.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6491,
-   "ch": -0.03,
-   "asof": "2026-12-22T01:26:11.000Z"
+   "p": 0.6501,
+   "ch": 0.12,
+   "asof": "2026-12-22T08:56:10.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4371,
-   "ch": 0.04,
-   "asof": "2026-12-22T01:27:48.000Z"
+   "p": 1.4363,
+   "ch": -0.01,
+   "asof": "2026-12-22T08:56:50.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8664,
-   "ch": 0.16,
-   "asof": "2026-12-22T01:27:49.000Z"
+   "p": 0.8649,
+   "ch": -0.01,
+   "asof": "2026-12-22T08:56:50.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 44869.44,
-   "ch": -0.25,
-   "asof": "2026-12-22T01:27:48.000Z"
+   "p": 45528.49,
+   "ch": 1.21,
+   "asof": "2026-12-22T08:56:46.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1479,
-   "ch": -0.45,
-   "asof": "2026-12-22T01:27:33.000Z"
+   "p": 1474.44,
+   "ch": -0.75,
+   "asof": "2026-12-22T08:56:44.000Z"
   },
   {
    "s": "S&P 500",
@@ -158,17 +158,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3623.5,
-   "ch": -0.34,
-   "asof": "2026-12-22T01:17:43.000Z"
+   "p": 3611.5,
+   "ch": -0.67,
+   "asof": "2026-12-22T08:46:47.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 81.73,
-   "ch": 0.07,
-   "asof": "2026-12-22T01:17:44.000Z"
+   "p": 82.18,
+   "ch": 0.62,
+   "asof": "2026-12-22T08:46:50.000Z"
   },
   {
    "s": "USD/KES",
@@ -176,23 +176,23 @@
    "d": 2,
    "p": 130.25,
    "ch": 0,
-   "asof": "2026-12-21T22:07:53.000Z"
+   "asof": "2026-12-22T06:42:32.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7185,
-   "ch": 0.04,
-   "asof": "2026-12-22T01:27:49.000Z"
+   "p": 17.7561,
+   "ch": 0.25,
+   "asof": "2026-12-22T08:56:50.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1393.88,
-   "ch": -0.06,
-   "asof": "2026-12-22T01:06:54.000Z"
+   "p": 1394.53,
+   "ch": -0.02,
+   "asof": "2026-12-22T08:54:09.000Z"
   },
   {
    "s": "Solana",
@@ -200,15 +200,15 @@
    "d": 2,
    "p": 57.53,
    "ch": -0.82,
-   "asof": "2026-12-22T01:27:46.000Z"
+   "asof": "2026-12-22T08:56:37.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7505,
-   "ch": -0.44,
-   "asof": "2026-12-22T01:27:45.000Z"
+   "p": 0.7475,
+   "ch": -0.83,
+   "asof": "2026-12-22T08:56:45.000Z"
   },
   {
    "s": "Apple",
@@ -238,32 +238,32 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 41.94,
-   "ch": -0.87,
-   "asof": "2026-12-22T01:17:33.000Z"
+   "p": 41.435,
+   "ch": -2.06,
+   "asof": "2026-12-22T08:46:47.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Dollar dips as improving risk appetite lifts stocks",
+   "Australia's central bank says policy needs to stay restrictive for a time",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5"
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Ukraine Central Bank Interim Chief Vows Continuity Amid Shakeup",
+   "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVExUdkNlc1J2dWtMdy1UU2VhcWZ6TlJuZTRJVE9FTXZkVHFMVGRnWXBZWUY2U09veGxJaHVjVFppdWl3RldrNm1DaGVPdklXTUNpWERlT0dTR01uVzlNWkgta3Rlb2l5bGg2MDVZbE5YMDFFTU15V2dRSU80enk2TDJ1ekVtbXRVM0pCR2Y3VmllaEFFRExyRHJiTTdjY3BDbFU2Q3ZFTGhZd2NVVXp2MWRyS1U?oc=5"
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlDU2lTeGc1SmFrUG9NRVd2eEZDclhOUWVpVUg1dU9PQzhsRUFGaGtxVzNNY3ByRXlCTDNnVkprMkdNamxoeFJ5V1h1aUFyY1JCelgzLV91Z3pubGxWU0JBaC1ZMWlGeGNzWjl1NW9VaXNxeWNSZUVnZU04UjYteHBfa21hUXpPRlZpaFVLMEtGUEZ6NVJvdmtqUzhlWmxDUGZGakk2X25keGtjU2c?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Idled Nomura Crypto Team Plays Padel as Bank Puts Trades on Hold",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWZqVnlkMUgtS2tDYzZ5T1VUUklxdFJsNXN0dVZJT3BCWmJac1dnU01kWHRqc3dxREFKNzdmOWY0U2R3U1lGWUxmTEd0TVpCdWJ3Mmd2cVZ4UldybEs2aG1fM25NemVaSzJKVE1HX1lCeXFhdWF0M044T2xsMG5QVy13bkhHbDJQeDNVNVp2eC1MTlJkUGRUbEhkQklZYWpYUThLV0hwbkx5c1ZsT3NoQzR5UUZYZw?oc=5"
+   "Bitcoin slides below $45,000 as ETF outflows continue",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWk0THJHekxsUHNZSFhkYlc3UENwS0FmRUtVcExmdHgwWm5KTmFZOG1xb1JjUmgyNlhsZzRYMG54VkxKREEyZFRpWWFtOUVicWpSeGVCUzIya2s1RHNGRm1GaFJkMGRJMHc0TFFLVTdSYlA0My1sSzNtbTZDZ0dITnRhMU9KWlpERFFEa2cwUV9wTjFIVG80?oc=5"
   ],
   [
    "Crypto",
@@ -273,32 +273,18 @@
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5"
   ],
   [
-   "Stocks",
-   "med",
-   "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+   "Commodities",
+   "high",
+   "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
    "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5"
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates",
-   "investingLive",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFNUcVpOSkRZQjhtaTgyd0NQRDd4NHBhWEd0eE53dWxkbHBzSklNeDREYXBuSVdsdGs5eWdkbWc0YzRZYWJuTUZqbTk3dkViNVU3cEdDUGhzcEpSWFpBTktwYlU1XzllXzU4aDIwTzVKZTZ6bi11SHFBUUMtVGprYzQ4eUVEOUg1UTVQVEZ3YVg5am1sZGdLMW5haW1LeGVMN2k5TFJ2TXQ1cU9Gc0dPQklweTJvMHhremo0OTRXMA?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+   "Saudi crude oil exports hit eight-month high in October, data shows",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5"
   ]
  ]
 }
