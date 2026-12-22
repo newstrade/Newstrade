@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:56:51.074Z",
+ "updated": "2026-12-22T16:48:58.835Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,25 +70,25 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0712,
-   "ch": 0.03,
-   "asof": "2026-12-22T08:56:10.000Z"
+   "p": 1.07,
+   "ch": -0.08,
+   "asof": "2026-12-22T16:48:11.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2774,
-   "ch": 0,
-   "asof": "2026-12-22T08:56:10.000Z"
+   "p": 1.2783,
+   "ch": 0.07,
+   "asof": "2026-12-22T16:48:11.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.44,
-   "ch": -0.13,
-   "asof": "2026-12-22T08:56:50.000Z"
+   "p": 161.627,
+   "ch": -0.02,
+   "asof": "2026-12-22T16:48:58.000Z"
   },
   {
    "s": "AUD/USD",
@@ -96,195 +96,209 @@
    "d": 4,
    "p": 0.6501,
    "ch": 0.12,
-   "asof": "2026-12-22T08:56:10.000Z"
+   "asof": "2026-12-22T16:48:11.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4363,
-   "ch": -0.01,
-   "asof": "2026-12-22T08:56:50.000Z"
+   "p": 1.4351,
+   "ch": -0.1,
+   "asof": "2026-12-22T16:48:58.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8649,
-   "ch": -0.01,
-   "asof": "2026-12-22T08:56:50.000Z"
+   "p": 0.865,
+   "ch": 0,
+   "asof": "2026-12-22T16:48:58.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 45528.49,
-   "ch": 1.21,
-   "asof": "2026-12-22T08:56:46.000Z"
+   "p": 45382.77,
+   "ch": 0.89,
+   "asof": "2026-12-22T16:48:55.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1474.44,
-   "ch": -0.75,
-   "asof": "2026-12-22T08:56:44.000Z"
+   "p": 1470.19,
+   "ch": -1.04,
+   "asof": "2026-12-22T16:48:49.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
-   "p": 7349.16,
-   "ch": 0.66,
-   "asof": "2026-12-21T21:43:54.000Z"
+   "p": 7299.37,
+   "ch": -0.68,
+   "asof": "2026-12-22T16:48:58.000Z"
   },
   {
    "s": "Nasdaq",
    "m": "Stocks",
    "d": 2,
-   "p": 25017.283,
-   "ch": 0.52,
-   "asof": "2026-12-21T22:15:59.000Z"
+   "p": 24667.096,
+   "ch": -1.4,
+   "asof": "2026-12-22T16:48:56.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 49799.83,
-   "ch": 0.45,
-   "asof": "2026-12-21T21:43:59.000Z"
+   "p": 49700.27,
+   "ch": -0.2,
+   "asof": "2026-12-22T16:48:59.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3611.5,
-   "ch": -0.67,
-   "asof": "2026-12-22T08:46:47.000Z"
+   "p": 3613.9,
+   "ch": -0.61,
+   "asof": "2026-12-22T16:38:52.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 82.18,
-   "ch": 0.62,
-   "asof": "2026-12-22T08:46:50.000Z"
+   "p": 84.59,
+   "ch": 3.58,
+   "asof": "2026-12-22T16:38:56.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
-   "p": 130.25,
-   "ch": 0,
-   "asof": "2026-12-22T06:42:32.000Z"
+   "p": 130.22,
+   "ch": -0.02,
+   "asof": "2026-12-22T14:29:54.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7561,
-   "ch": 0.25,
-   "asof": "2026-12-22T08:56:50.000Z"
+   "p": 17.8237,
+   "ch": 0.63,
+   "asof": "2026-12-22T16:48:58.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1394.53,
-   "ch": -0.02,
-   "asof": "2026-12-22T08:54:09.000Z"
+   "p": 1397.76,
+   "ch": 0.22,
+   "asof": "2026-12-22T16:01:20.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 57.53,
-   "ch": -0.82,
-   "asof": "2026-12-22T08:56:37.000Z"
+   "p": 57.45,
+   "ch": -0.96,
+   "asof": "2026-12-22T16:48:56.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7475,
-   "ch": -0.83,
-   "asof": "2026-12-22T08:56:45.000Z"
+   "p": 0.7404,
+   "ch": -1.77,
+   "asof": "2026-12-22T16:48:53.000Z"
   },
   {
    "s": "Apple",
    "m": "Stocks",
    "d": 2,
-   "p": 342.01,
-   "ch": 1.26,
-   "asof": "2026-12-21T21:00:01.000Z"
+   "p": 341.775,
+   "ch": -0.07,
+   "asof": "2026-12-22T16:48:50.000Z"
   },
   {
    "s": "Tesla",
    "m": "Stocks",
    "d": 2,
-   "p": 391.54,
-   "ch": -0.46,
-   "asof": "2026-12-21T21:00:01.000Z"
+   "p": 390.14,
+   "ch": -0.36,
+   "asof": "2026-12-22T16:48:59.000Z"
   },
   {
    "s": "Nvidia",
    "m": "Stocks",
    "d": 2,
-   "p": 141.44,
-   "ch": 0.16,
-   "asof": "2026-12-21T21:00:00.000Z"
+   "p": 135.4,
+   "ch": -4.27,
+   "asof": "2026-12-22T16:48:59.000Z"
   },
   {
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 41.435,
-   "ch": -2.06,
-   "asof": "2026-12-22T08:46:47.000Z"
+   "p": 41.53,
+   "ch": -1.83,
+   "asof": "2026-12-22T16:38:56.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Australia's central bank says policy needs to stay restrictive for a time",
+   "Sterling nudges higher as traders process latest UK data",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczBJTWlrMlA4eUFTWHpaVmtQanN0SE9NMV8zMzRaX2owNEtZa2xBOXBZNDRocHZBaHpfUTNiVHhqYkhKWW0yT1VSd3JkMHFIR29EVDUtM1pKV3c5N0NuNzVFZkJBLUYtNks4OWZzSGhkMlFsZklNU0JfZWlVZENKTnlKYmlENm5FR3BIRlFrbDNTc0NjX2Vrblc5MFhzckZhakdHLWlYZUQtZ1o2dF9xOFMzUTBVZERqc3c?oc=5"
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVElha0ZjdUFQcFhSUzd3ZEVWNnZERDVYYUxRcnppQ282QWF1WFlIaWlqV1gwV0FRUFRnMzNpaXNUNDk0Wm5zTDJhZTRSMmZyVmRudUtrR3B5NE12alkyVkU2czd1Zk0tSTBTTzZCa1ZjMmpwTjRKMXFUS0RCMVV0Y0lVa1dMcXNzWGkzeFFwY3p4ZkhSQ1ZXMUE1X3UzcXM?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Japan Said to See $22 Billion Forex Windfall to Fund Budget",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGlDU2lTeGc1SmFrUG9NRVd2eEZDclhOUWVpVUg1dU9PQzhsRUFGaGtxVzNNY3ByRXlCTDNnVkprMkdNamxoeFJ5V1h1aUFyY1JCelgzLV91Z3pubGxWU0JBaC1ZMWlGeGNzWjl1NW9VaXNxeWNSZUVnZU04UjYteHBfa21hUXpPRlZpaFVLMEtGUEZ6NVJvdmtqUzhlWmxDUGZGakk2X25keGtjU2c?oc=5"
+   "Dollar on Track for Best Year Since 2015",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin slides below $45,000 as ETF outflows continue",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWk0THJHekxsUHNZSFhkYlc3UENwS0FmRUtVcExmdHgwWm5KTmFZOG1xb1JjUmgyNlhsZzRYMG54VkxKREEyZFRpWWFtOUVicWpSeGVCUzIya2s1RHNGRm1GaFJkMGRJMHc0TFFLVTdSYlA0My1sSzNtbTZDZ0dITnRhMU9KWlpERFFEa2cwUV9wTjFIVG80?oc=5"
+   "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZE9rcXpPVFd1eWIyVXhCM1d6M1J1WHR3TVc5VklXUXRoM2Q1cWRIUURPZVdoVG12RmNBOF8ybjVnZ3ZGcDlkN0ZMeXBPaFNTN25fb3pBYUE5eGUyZ3VUeEVkaVh1X2NpMm9wVQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Crypto exchange Binance reports $3 billion profit in 2025",
+   "Bitcoin’s Historic Slump Could Get Much Worse in 2027",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFNLanFBLUZ6UTkzd3lYNjE5Y3VyNW44dHpSVHVYQ051N0hCU3o3dkFZN3doaWZkNXNKQW1GYzlyVWVwcXVaai1FNTVodlZ5MnhyOV81a1dkMVRrLW4yYjFuekxReFBaelZ2THdodW1HTVp2cVVZajV6NV9peDU5c0RxNXBjWE5oRlZLYzF3?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Chip Restrictions Send Tech Stocks Lower",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Wall St falls as chip export curbs jolt AI trade",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5"
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
   ],
   [
    "Commodities",
    "high",
-   "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+   "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
    "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Saudi crude oil exports hit eight-month high in October, data shows",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5"
+   "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZXdFdPaE8tOWVrUXFKQndSRGRyVmlRVHZpVEpHaVpORkEzazVQdTdjblRhUjJtdUY0VXdRc2Nhd0pOUlQtbDBSRlJMWVdTMmktVUNieFRvMmliWV9Pc1Y4OS1TMkRqek40MUlacHR5V0k1cUhIR3JKbS0yc1Z5eVdWNWxuVGgyNWVvSjlROGUzWC1sT25RQW5aMVktS3IzN2xPcHN6RGdkeHhBdDJZYVFIZDZIdzhv0gG-AUFVX3lxTE1XMzJEckxQME1Balc0RGs1VlNqajRvN0FYSi1pOVRiNjZTcjhUQUFTN1NNR2VGc1l0VjF1QzdOMWdqU1N3SXUwd0NuZWlxTzVJR25GdmRHYmhDMGs4V2lBbk44SkVlMW5SZjdncGF6NGxMSUxyUWRhWWhLeFQ4U0d5SllBeXExQUtEY3BHc0t4Q3JvWVNNQ3lEM1YtY0JVYzBxV0I1aVBHangtdnRUb1Y5RW9MZ2Z5V3pqOVJjZkE?oc=5"
   ]
  ]
 }
