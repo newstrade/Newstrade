@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:59:33.442Z",
+ "updated": "2026-12-23T02:23:39.453Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,72 +70,72 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0703,
+   "p": 1.0699,
    "ch": -0.06,
-   "asof": "2026-12-22T21:59:12.000Z"
+   "asof": "2026-12-23T02:23:07.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2795,
-   "ch": 0.16,
-   "asof": "2026-12-22T21:59:12.000Z"
+   "p": 1.2787,
+   "ch": -0.02,
+   "asof": "2026-12-23T02:23:07.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.683,
-   "ch": 0.02,
-   "asof": "2026-12-22T21:59:31.000Z"
+   "p": 161.641,
+   "ch": 0.03,
+   "asof": "2026-12-23T02:23:38.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6506,
-   "ch": 0.2,
-   "asof": "2026-12-22T21:58:12.000Z"
+   "p": 0.6505,
+   "ch": 0.02,
+   "asof": "2026-12-23T02:22:07.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4345,
-   "ch": -0.14,
-   "asof": "2026-12-22T21:59:32.000Z"
+   "p": 1.4348,
+   "ch": 0.01,
+   "asof": "2026-12-23T02:23:39.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8653,
-   "ch": 0.03,
-   "asof": "2026-12-22T21:59:32.000Z"
+   "p": 0.8648,
+   "ch": 0.08,
+   "asof": "2026-12-23T02:23:39.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47944.68,
-   "ch": 6.58,
-   "asof": "2026-12-22T21:59:20.000Z"
+   "p": 46848.54,
+   "ch": -2.34,
+   "asof": "2026-12-23T02:23:38.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1547.98,
-   "ch": 4.2,
-   "asof": "2026-12-22T21:59:28.000Z"
+   "p": 1508.8,
+   "ch": -2.33,
+   "asof": "2026-12-23T02:23:35.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
    "p": 7318.07,
-   "ch": -0.42,
+   "ch": 0.23,
    "asof": "2026-12-22T21:36:55.000Z"
   },
   {
@@ -144,71 +144,71 @@
    "d": 2,
    "p": 24745.98,
    "ch": -1.08,
-   "asof": "2026-12-22T21:59:30.000Z"
+   "asof": "2026-12-22T22:15:59.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
    "p": 49781.23,
-   "ch": -0.04,
-   "asof": "2026-12-22T21:37:05.000Z"
+   "ch": 0.42,
+   "asof": "2026-12-22T21:37:04.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3614,
-   "ch": -0.6,
-   "asof": "2026-12-22T21:48:45.000Z"
+   "p": 3620.7,
+   "ch": 0.37,
+   "asof": "2026-12-23T02:13:36.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 84.49,
-   "ch": 3.45,
-   "asof": "2026-12-22T21:49:30.000Z"
+   "p": 84.06,
+   "ch": -0.33,
+   "asof": "2026-12-23T02:13:31.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 130.22,
-   "ch": -0.02,
-   "asof": "2026-12-22T21:35:30.000Z"
+   "ch": 0,
+   "asof": "2026-12-23T02:02:46.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.8049,
-   "ch": 0.53,
-   "asof": "2026-12-22T21:59:32.000Z"
+   "p": 17.8168,
+   "ch": 0.07,
+   "asof": "2026-12-23T02:23:39.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1397.25,
-   "ch": 0.18,
-   "asof": "2026-12-22T21:45:25.000Z"
+   "p": 1395.8,
+   "ch": -0.1,
+   "asof": "2026-12-23T02:02:46.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 61.06,
-   "ch": 5.26,
-   "asof": "2026-12-22T21:59:32.000Z"
+   "p": 58.32,
+   "ch": -3.45,
+   "asof": "2026-12-23T02:23:38.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7844,
-   "ch": 4.06,
-   "asof": "2026-12-22T21:59:29.000Z"
+   "p": 0.7623,
+   "ch": -2.19,
+   "asof": "2026-12-23T02:23:36.000Z"
   },
   {
    "s": "Apple",
@@ -238,53 +238,53 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 41.69,
-   "ch": -1.46,
-   "asof": "2026-12-22T21:49:23.000Z"
+   "p": 41.765,
+   "ch": 1.02,
+   "asof": "2026-12-23T02:13:35.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Sterling nudges higher as traders process latest UK data",
+   "South Korea to move central bank outside Seoul in relocation drive",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVElha0ZjdUFQcFhSUzd3ZEVWNnZERDVYYUxRcnppQ282QWF1WFlIaWlqV1gwV0FRUFRnMzNpaXNUNDk0Wm5zTDJhZTRSMmZyVmRudUtrR3B5NE12alkyVkU2czd1Zk0tSTBTTzZCa1ZjMmpwTjRKMXFUS0RCMVV0Y0lVa1dMcXNzWGkzeFFwY3p4ZkhSQ1ZXMUE1X3UzcXM?oc=5"
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5"
   ],
   [
    "Forex",
-   "med",
-   "Dollar on Track for Best Year Since 2015",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5"
+   "high",
+   "BoJ Minutes: Members agree central bank should keep raising interest rates",
+   "FXStreet",
+   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2o5TGxpQUFaT0VzeFlGQlJ0dkdBckg5cDE4ejJ4VmxHeVRiVlJQXzRVXzFJT2pQN1ZHME1ZWll3VncyOWFTRU9FNkNXbDhsUzdvUnM2Y0V6c1lETlBDTGZWRUNPLURVbjZvcjhMcUp1RDBhQnlLVFpBbU1faXNHd0ZTZ0dkTW5DeS1ESTNZNDNpR3U5bFl1bEVSOFB0clZpYUswb0wtNFFZSmRfODl5dkZPX0QwY2M?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT25SN255SGROQ2NaSlJkZ1RTdUQxRENrWlNuWk11T2VUeFVURTU0bUowaVk4ZEk0Smloelp0aEU5cm1kZ0ozSWxuS3NjOEdNaXR2TlllcTR2a2RDYUQwYWM0UVUwRURFcDdFU2FTMFI1cWxNODdvbVZmTERrNko0dmVWeE1DVGZodjdPSGhUdzlvYkx4NmUwS0dBLWtqNGNpUE1EWXRNWnBtQjNsOGY3QkZ3?oc=5"
+   "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-   "The Block",
-   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5"
+   "Bitcoin rises 6% to $47,580",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
+   "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
    "Reuters",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "World Markets",
+   "MarketWatch",
+   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSk1SMEVJUWVGN1RIVTEtSThObVFxbkFHTE9ySmdyRUx4NjJMNWsta3lOaFBOVFF5eUEtN0lVaXc5QlFiTEdiQVZYSQ?oc=5"
   ],
   [
    "Commodities",
