@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:06:11.160Z",
+ "updated": "2026-12-23T17:20:35.093Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,207 +70,214 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0691,
-   "ch": -0.13,
-   "asof": "2026-12-23T10:05:11.000Z"
+   "p": 1.0675,
+   "ch": -0.28,
+   "asof": "2026-12-23T17:20:11.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.277,
-   "ch": -0.16,
-   "asof": "2026-12-23T10:05:11.000Z"
+   "p": 1.2745,
+   "ch": -0.35,
+   "asof": "2026-12-23T17:20:11.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.753,
-   "ch": 0.1,
-   "asof": "2026-12-23T10:06:10.000Z"
+   "p": 161.864,
+   "ch": 0.17,
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6496,
-   "ch": -0.12,
-   "asof": "2026-12-23T10:04:11.000Z"
+   "p": 0.65,
+   "ch": -0.06,
+   "asof": "2026-12-23T17:20:11.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4366,
-   "ch": 0.14,
-   "asof": "2026-12-23T10:06:10.000Z"
+   "p": 1.4367,
+   "ch": 0.15,
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8659,
-   "ch": 0.21,
-   "asof": "2026-12-23T10:06:10.000Z"
+   "p": 0.8664,
+   "ch": 0.27,
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47163.18,
-   "ch": -1.69,
-   "asof": "2026-12-23T10:06:06.000Z"
+   "p": 46836.9,
+   "ch": -2.37,
+   "asof": "2026-12-23T17:20:25.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1515.64,
-   "ch": -1.89,
-   "asof": "2026-12-23T10:06:09.000Z"
+   "p": 1504.64,
+   "ch": -2.6,
+   "asof": "2026-12-23T17:20:31.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
-   "p": 7318.07,
+   "p": 7334.69,
    "ch": 0.23,
-   "asof": "2026-12-22T21:36:55.000Z"
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "Nasdaq",
    "m": "Stocks",
    "d": 2,
-   "p": 24745.98,
-   "ch": -1.08,
-   "asof": "2026-12-22T22:15:59.000Z"
+   "p": 24833.191,
+   "ch": 0.35,
+   "asof": "2026-12-23T17:20:25.000Z"
   },
   {
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 49781.23,
-   "ch": 0.42,
-   "asof": "2026-12-22T21:37:04.000Z"
+   "p": 49887.5,
+   "ch": 0.21,
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3619.5,
-   "ch": 0.34,
-   "asof": "2026-12-23T09:56:04.000Z"
+   "p": 3610.3,
+   "ch": 0.08,
+   "asof": "2026-12-23T17:10:32.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 81.69,
-   "ch": -3.14,
-   "asof": "2026-12-23T09:56:10.000Z"
+   "p": 81.65,
+   "ch": -3.19,
+   "asof": "2026-12-23T17:10:34.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
-   "p": 130.22,
-   "ch": 0,
-   "asof": "2026-12-23T09:55:20.000Z"
+   "p": 130.12,
+   "ch": -0.08,
+   "asof": "2026-12-23T16:49:41.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.8242,
-   "ch": 0.12,
-   "asof": "2026-12-23T10:06:11.000Z"
+   "p": 17.7948,
+   "ch": -0.05,
+   "asof": "2026-12-23T17:20:36.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1397.86,
-   "ch": 0.04,
-   "asof": "2026-12-23T10:02:19.000Z"
+   "p": 1398.08,
+   "ch": 0.06,
+   "asof": "2026-12-23T16:52:22.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.94,
-   "ch": -2.43,
-   "asof": "2026-12-23T10:06:09.000Z"
+   "p": 58.69,
+   "ch": -2.84,
+   "asof": "2026-12-23T17:20:26.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7698,
-   "ch": -1.23,
-   "asof": "2026-12-23T10:06:07.000Z"
+   "p": 0.7629,
+   "ch": -2.12,
+   "asof": "2026-12-23T17:20:34.000Z"
   },
   {
    "s": "Apple",
    "m": "Stocks",
    "d": 2,
-   "p": 341.54,
-   "ch": -0.14,
-   "asof": "2026-12-22T21:00:01.000Z"
+   "p": 341.7,
+   "ch": 0.05,
+   "asof": "2026-12-23T17:20:33.000Z"
   },
   {
    "s": "Tesla",
    "m": "Stocks",
    "d": 2,
-   "p": 392.16,
-   "ch": 0.16,
-   "asof": "2026-12-22T21:00:00.000Z"
+   "p": 391.39,
+   "ch": -0.2,
+   "asof": "2026-12-23T17:20:35.000Z"
   },
   {
    "s": "Nvidia",
    "m": "Stocks",
    "d": 2,
-   "p": 134.93,
-   "ch": -4.6,
-   "asof": "2026-12-22T21:00:00.000Z"
+   "p": 135.97,
+   "ch": 0.77,
+   "asof": "2026-12-23T17:20:26.000Z"
   },
   {
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 41.545,
-   "ch": 0.48,
-   "asof": "2026-12-23T09:56:07.000Z"
+   "p": 41.69,
+   "ch": 0.83,
+   "asof": "2026-12-23T17:10:35.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "South Korea to move central bank outside Seoul in relocation drive",
+   "South Korean plan to move central bank out of Seoul sparks union protest",
    "Reuters",
    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5"
   ],
   [
    "Forex",
-   "high",
-   "BoJ Minutes: Members agree central bank should keep raising interest rates",
-   "FXStreet",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2o5TGxpQUFaT0VzeFlGQlJ0dkdBckg5cDE4ejJ4VmxHeVRiVlJQXzRVXzFJT2pQN1ZHME1ZWll3VncyOWFTRU9FNkNXbDhsUzdvUnM2Y0V6c1lETlBDTGZWRUNPLURVbjZvcjhMcUp1RDBhQnlLVFpBbU1faXNHd0ZTZ0dkTW5DeS1ESTNZNDNpR3U5bFl1bEVSOFB0clZpYUswb0wtNFFZSmRfODl5dkZPX0QwY2M?oc=5"
+   "med",
+   "Yen Watchers Divided on Prospect for Currency to Rebound in 2027: JPY/USD",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3lUNHdXWGktU3NUOXdXX0xrLXBZcHBRYmtBN29SMDkwNzR3UFpFTWN1a3NxNjRvN3NGczZOVE02dlIwQW15QjMyc0pyYjJ3QXpBdkxRSTlJcWlPOFdlaGk2XzB3R2VlWnhYeFVrbjJHcWV1YktTZFJqdVNhbm5YTVoxS3pvXzJmTGozUVh0alVfVkM0azFIWDctV3hqZXVTMXRrbHRfX3Q5WDBpZFJFaFB4ZEdEUQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
    "CNBC",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5"
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNmJ5c3hTWkVneEJ3VUd5UElNU2lGeHR2RjgyYW1FbUc2ZUVUQzV4YmVaT2RyRGZlN3libGN3OEo4S0VyV0Z0QTNOODdxcUdDelFncmRRQUs5RHJjQkx5OWdzVHdxQWV1ZHVEYVlJZHBra1BrSERDSGE2aTB0WkdmX2xEZ2tmQ2VmVnZWbXNyQ0hYd9IBlwFBVV95cUxPTmRnLWZlMGQzZjQxS2ZVOXVEbENVMWFIZzVlY2FieHFxSnVMQ3RUeHF1em1NQ1RXRHd2MGNzMFRtSHFqNG8taElRLXlXNWc1ZlJtU3BFdGhGZ04wLUxPNDYxc2tTQ0paYjJRYVlya09LR045bzI4UjNSV0hRaHJqZzc2cV8zVDBiS3F3OWJxVHFSRnd0ZDNn?oc=5"
   ],
   [
-   "Crypto",
-   "med",
-   "Bitcoin rises 6% to $47,580",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5"
+   "Stocks",
+   "high",
+   "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5"
   ],
   [
    "Stocks",
@@ -280,25 +287,18 @@
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
   ],
   [
-   "Stocks",
+   "Commodities",
    "med",
-   "World Markets",
-   "MarketWatch",
-   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSk1SMEVJUWVGN1RIVTEtSThObVFxbkFHTE9ySmdyRUx4NjJMNWsta3lOaFBOVFF5eUEtN0lVaXc5QlFiTEdiQVZYSQ?oc=5"
+   "U.S. Crude Oil Supplies Post Weekly Increase",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "OPEC Loses Its Grip on Oil Markets After Iran War",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5"
-  ],
-  [
-   "Commodities",
-   "high",
-   "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5"
+   "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "The Guardian",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5"
   ]
  ]
 }
