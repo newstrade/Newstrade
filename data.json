@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:45:56.330Z",
+ "updated": "2026-12-24T23:28:08.695Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -70,9 +70,9 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0711,
-   "ch": 0.29,
-   "asof": "2026-12-24T18:45:11.000Z"
+   "p": 1.07,
+   "ch": 0.19,
+   "asof": "2026-12-24T22:29:10.000Z"
   },
   {
    "s": "GBP/USD",
@@ -80,31 +80,31 @@
    "d": 4,
    "p": 1.28,
    "ch": 0.34,
-   "asof": "2026-12-24T18:45:11.000Z"
+   "asof": "2026-12-24T22:34:10.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.871,
-   "ch": 0.06,
-   "asof": "2026-12-24T18:45:55.000Z"
+   "p": 161.938,
+   "ch": 0.11,
+   "asof": "2026-12-24T23:28:06.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6521,
-   "ch": 0.23,
-   "asof": "2026-12-24T18:44:11.000Z"
+   "p": 0.6518,
+   "ch": 0.18,
+   "asof": "2026-12-24T22:28:10.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4347,
-   "ch": -0.13,
-   "asof": "2026-12-24T18:45:55.000Z"
+   "p": 1.434,
+   "ch": -0.18,
+   "asof": "2026-12-24T23:10:21.000Z"
   },
   {
    "s": "USD/CHF",
@@ -112,23 +112,23 @@
    "d": 4,
    "p": 0.8622,
    "ch": -0.31,
-   "asof": "2026-12-24T18:45:55.000Z"
+   "asof": "2026-12-24T21:59:55.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 48601.46,
-   "ch": 3.41,
-   "asof": "2026-12-24T18:45:53.000Z"
+   "p": 49047.77,
+   "ch": 4.36,
+   "asof": "2026-12-24T23:28:03.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1543.2,
-   "ch": 1.25,
-   "asof": "2026-12-24T18:45:53.000Z"
+   "p": 1557.71,
+   "ch": 2.21,
+   "asof": "2026-12-24T23:28:06.000Z"
   },
   {
    "s": "S&P 500",
@@ -144,7 +144,7 @@
    "d": 2,
    "p": 25187.15,
    "ch": 0.63,
-   "asof": "2026-12-24T18:45:53.000Z"
+   "asof": "2026-12-24T19:15:59.000Z"
   },
   {
    "s": "Dow Jones",
@@ -152,7 +152,7 @@
    "d": 2,
    "p": 50539.15,
    "ch": 0.86,
-   "asof": "2026-12-24T18:20:00.000Z"
+   "asof": "2026-12-24T18:50:51.000Z"
   },
   {
    "s": "Gold",
@@ -160,15 +160,15 @@
    "d": 2,
    "p": 3646.7,
    "ch": 0.78,
-   "asof": "2026-12-24T18:35:43.000Z"
+   "asof": "2026-12-24T18:44:57.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
    "p": 80.93,
-   "ch": -0.44,
-   "asof": "2026-12-24T18:35:55.000Z"
+   "ch": 0,
+   "asof": "2026-12-24T18:44:59.000Z"
   },
   {
    "s": "USD/KES",
@@ -182,33 +182,33 @@
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.715,
-   "ch": -0.35,
-   "asof": "2026-12-24T18:45:57.000Z"
+   "p": 17.7335,
+   "ch": -0.24,
+   "asof": "2026-12-24T22:09:41.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1393.25,
-   "ch": -0.3,
-   "asof": "2026-12-24T18:07:22.000Z"
+   "p": 1395.09,
+   "ch": -0.17,
+   "asof": "2026-12-24T22:01:58.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.12,
-   "ch": 1.65,
-   "asof": "2026-12-24T18:45:53.000Z"
+   "p": 61.01,
+   "ch": 3.15,
+   "asof": "2026-12-24T23:28:02.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.803,
-   "ch": 3.67,
-   "asof": "2026-12-24T18:45:48.000Z"
+   "p": 0.8094,
+   "ch": 4.49,
+   "asof": "2026-12-24T23:28:06.000Z"
   },
   {
    "s": "Apple",
@@ -239,29 +239,57 @@
    "m": "Commodities",
    "d": 3,
    "p": 42.753,
-   "ch": 2.26,
-   "asof": "2026-12-24T18:35:43.000Z"
+   "ch": 0,
+   "asof": "2026-12-24T18:44:59.000Z"
   }
  ],
  "news": [
   [
-   "Crypto",
+   "Forex",
    "med",
-   "Bitcoin on track to end year significantly lower",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxONm5IN2JEZVlUaF9MUWpQcmotanQyRXdLVVRUazdmUW5reFNQUmNYeUNfeGtpa0t2OHJKbXZNTnRKSHRKMUZrTjNOZjRoTmQzbU93SjFFaWZ3S2pqTnlFbjhlMGN3M29NWFo1TU1hU2IwVlNWNnctdWU5Ul8yV0ZHeV9yRFk3M2FxdlpUNmJteFdEWURpSmlIdnlZUkprZw?oc=5"
+   "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeWRTRk5NTGc0LVRLVnlzclB5WGYyZzEtNGRJUmloZEZsME1fUThSelhrUGlzSFItbFBBal9WZUk2MU5YM2dKemRQZk5ET0hFM1VNWERFbS0wclNSaDF4SDA0aGdEZERnaHBUa2UxUU5JTFJSVEFJTUhEaXBZc001b0ZJQTNzZnNpYnVacXI4VFVNQQ?oc=5"
+  ],
+  [
+   "Forex",
+   "med",
+   "Indian central bank turned net seller of dollars in October, data shows",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVZBNFdlc3BNWkUyS1UyM1pGaTUtTm1Ec1NMQk5wR19OX0pUQ1lfV0I1TjVPX0RSRU0tSkJHeWJIdTVZWkJleWZ1dXpWT3paWHQ3Y2dtbEVsclZRRTkwMl9DcUJ1Nk10ZDFPOENuSi1WS3VjWEpXSFozX0Z0WXB1MnJLdzRGX21KdWZtLUJGdTU0Wm1uckNTbVUtMzdlWDhOd0licFRsbEVHQmlrNHU0dUVn?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5"
+   "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE94N3g5bmFuYzNzbnNKX1J0NjYwbDRmS01YSUlTN2hUckpVcDZtZUxnLTQ1RGw4dnctYmllQXFlcEUxeUdiU3VGY2RIMTlldEptX2s4NjNzMWljYjZLSUVhNzV1ekk3U28wZTZhbzc5bllPc1J4clZOWFB6aUh6eXF0ckN2ZmZmSzRB0gGQAUFVX3lxTE1oeU1qQVhvRGt1MTJUbDg5OGRiVWZuM20zUzBsQlcyYXhVM1U0VkxCTEI4WHM0R3hndm92QTRZSEg0U1VUN2kySmd6NFotZ1Y3RVZTZDR2ZXROaGl0NnhTczV1aGtaMXdxcDNvZHFQVElxTHg5SG5nLTA3V0VWcDR0R0Q1ZDhHUUt4OEctYzZ1LQ?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Opinion | Abdul El-Sayed Distorts the Holocaust",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0xxVl8yUDc1OTBpNVYzV25lTVBtM0liTlpGQTZLaE5HODhMNEt1a09GR0F1S3QwaUM3bTJBUG9jTDM3M01Tay1hWUtKUWgtY0VBS3RZa1Z5R3pKQi03NnpyYkZ6NEJ0X2J2LXh2bzlXSkNPZklXQkJTQmFWVmwyY1dva0c1WjdpNHEwZEpuRnRDVWYx?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "S&P 500 (^GSPC) charts, data and news",
+   "Yahoo Finance UK",
+   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zUXRoQTV5QjZCMVpNN0h3cHVnamhMR2tFN09nVjhvX0JEQUhSdnFyUmhScWp1N2xOejF2SzFOYkI1a1JDejl2SEJZWHdGUXFtZVVaNG9n?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Oil slips as Trump eases Iran fears, but set for big annual gain",
+   "Oil steady as Iran fears ease; crude set for 40% annual gain",
    "Reuters",
    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
   ],
