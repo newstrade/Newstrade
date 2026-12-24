@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:17:28.130Z",
+ "updated": "2026-12-24T11:30:11.666Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -47,7 +47,7 @@
    "act": ""
   },
   {
-   "iso": "2026-12-23T20:05:00-05:00",
+   "iso": "2026-12-23T22:44:00-05:00",
    "tag": "JPY",
    "imp": "high",
    "name": "BOJ Gov Ueda Speaks",
@@ -70,72 +70,72 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0688,
-   "ch": 0.07,
-   "asof": "2026-12-24T03:17:07.000Z"
+   "p": 1.0689,
+   "ch": 0.08,
+   "asof": "2026-12-24T11:30:07.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2769,
-   "ch": 0.1,
-   "asof": "2026-12-24T03:17:07.000Z"
+   "p": 1.2773,
+   "ch": 0.13,
+   "asof": "2026-12-24T11:30:07.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.784,
-   "ch": 0.01,
-   "asof": "2026-12-24T03:17:24.000Z"
+   "p": 161.964,
+   "ch": 0.12,
+   "asof": "2026-12-24T11:30:10.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6513,
-   "ch": 0.11,
-   "asof": "2026-12-24T03:16:07.000Z"
+   "p": 0.6517,
+   "ch": 0.17,
+   "asof": "2026-12-24T11:30:07.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4357,
-   "ch": -0.06,
-   "asof": "2026-12-24T03:17:28.000Z"
+   "p": 1.4362,
+   "ch": -0.03,
+   "asof": "2026-12-24T11:30:11.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8644,
-   "ch": -0.06,
-   "asof": "2026-12-24T03:17:27.000Z"
+   "p": 0.8652,
+   "ch": 0.03,
+   "asof": "2026-12-24T11:30:11.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47055.97,
-   "ch": 0.12,
-   "asof": "2026-12-24T03:17:25.000Z"
+   "p": 48204.56,
+   "ch": 2.56,
+   "asof": "2026-12-24T11:30:08.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1529.22,
-   "ch": 0.34,
-   "asof": "2026-12-24T03:17:18.000Z"
+   "p": 1561.52,
+   "ch": 2.46,
+   "asof": "2026-12-24T11:30:08.000Z"
   },
   {
    "s": "S&P 500",
    "m": "Stocks",
    "d": 2,
    "p": 7378.44,
-   "ch": 0.82,
+   "ch": 0.4,
    "asof": "2026-12-23T21:31:24.000Z"
   },
   {
@@ -151,24 +151,24 @@
    "m": "Stocks",
    "d": 2,
    "p": 50106.46,
-   "ch": 0.65,
+   "ch": 0.62,
    "asof": "2026-12-23T21:35:03.000Z"
   },
   {
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3646.8,
-   "ch": 0.78,
-   "asof": "2026-12-24T03:07:06.000Z"
+   "p": 3660.7,
+   "ch": 1.16,
+   "asof": "2026-12-24T11:20:08.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 81.09,
-   "ch": -0.25,
-   "asof": "2026-12-24T03:07:27.000Z"
+   "p": 81.24,
+   "ch": -0.06,
+   "asof": "2026-12-24T11:20:07.000Z"
   },
   {
    "s": "USD/KES",
@@ -176,39 +176,39 @@
    "d": 2,
    "p": 130.12,
    "ch": 0,
-   "asof": "2026-12-24T02:52:06.000Z"
+   "asof": "2026-12-24T05:46:06.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7516,
-   "ch": -0.14,
-   "asof": "2026-12-24T03:17:28.000Z"
+   "p": 17.757,
+   "ch": -0.11,
+   "asof": "2026-12-24T11:30:12.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1397.5,
-   "ch": 0,
-   "asof": "2026-12-24T02:52:09.000Z"
+   "p": 1397.7,
+   "ch": 0.01,
+   "asof": "2026-12-24T11:23:52.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.96,
-   "ch": -0.32,
-   "asof": "2026-12-24T03:17:25.000Z"
+   "p": 60.39,
+   "ch": 2.1,
+   "asof": "2026-12-24T11:30:11.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7747,
-   "ch": 0.01,
-   "asof": "2026-12-24T03:17:23.000Z"
+   "p": 0.7876,
+   "ch": 1.68,
+   "asof": "2026-12-24T11:30:07.000Z"
   },
   {
    "s": "Apple",
@@ -238,12 +238,19 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.475,
-   "ch": 1.6,
-   "asof": "2026-12-24T03:07:26.000Z"
+   "p": 42.62,
+   "ch": 1.94,
+   "asof": "2026-12-24T11:20:03.000Z"
   }
  ],
  "news": [
+  [
+   "Forex",
+   "med",
+   "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+   "Al Jazeera",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczQ2c2NqVjExTEdNdmRlSFBzYjlGN1RVUWpHaVNHaTJmbHVRdnJCWjFJVnhZXzVrdGdsUi1va19HN3NjYkdibDlSRTJYbWJrUFFiY2pfdmNTVk5kT0VmRGJ1S0VrNlFVaFFhR281RkI0aTBEa1dPWGtSX25JT3hrS2gzdHF4Zllyelh2ZEFnUE9LdjIta0ZjTVp2U3VpLU9JWnVlSXVIUXVBZW0yTzA0VlR2YlfSAboBQVVfeXFMTm5PVjkySVZ4SzFjYTgwNkZxR3lmVlFDb1FMemQ4VjRKUl9uT2VhUnh6TzBrdFNPTzNBUnRqYXpWY2RxZW52UFdfalR1dWQ2aXU3UkZPVWRwQ2s3S1ZxNGpuSjdVelc5dUc2bkFrQ1FTR0hxNDVCN2t3XzhwYVg0RWV0UVFNTjExZGJkNjJ1VGpOSjVFZVVHbW1FcHg4V1Y0d25rSHM3cXZ2NVFLVDhxRmJiUE5TLXVnVHJB?oc=5"
+  ],
   [
    "Forex",
    "med",
@@ -252,18 +259,11 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfQmFSVy1BMTNrQUROMWVISk1DY09xUHlhdnBmM2lGTnBXa2dTN0NyMWNEd1lNdGxNbUpQajhnU3RDY2JwSW4yTTJCVTVheElDOHF4dk15dU1xcHFyTnRsb1hiWFFEYTFxemU4YkdxWWxfV0xhdmFpdmRPMUxwQQ?oc=5"
   ],
   [
-   "Forex",
-   "med",
-   "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTNTWVhyY05EdU12TlN1YzMzQlpad1J1enJ2cXd0MlFKNlp0bXZEYk02NlJ4YlFwQU5yajlYc2syZ3pPNEFFeUR5djRRZE5Vd0NsNF9wZGtBT3VtS2JvZXpacDhiempTclh5VjhycUFmNzBxbkk4ODdQLXdKbEY5M3NBR3ZqMUJCeTFOa25HUEhpV3d6RnpMRFh2N0UtZ0xWOG5CUkl6RG8wVXJuZVg2NQ?oc=5"
-  ],
-  [
    "Crypto",
    "med",
-   "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5"
+   "BTC price analysis: Focus on triangular pattern",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR29qc3JjRlNnNHpBeHdLcHFOcTZVMjB6Rk9kVUlUOExKWHhUOHBuY0hHT2tXamJ4Q2dPd3RyVDY5aE5idUJmWjQtc1NMaUhOYkdnOE03RV91U3N4TUd1VXJLYVVkTEtrMG5oTE9vS2c2X044R3ZxTkhaYUZueS02bG1BMmVIU254UDRLUzV1cjhPbGZXQ2w4WGVJWDJCbW8zd2VMWG92b3dQSWtkcGd3MkQ2TTZMVENwMF9BYU00NENHU0RnUFgyS0lrTlk4UHM?oc=5"
   ],
   [
    "Crypto",
@@ -275,16 +275,23 @@
   [
    "Stocks",
    "med",
-   "U.S. Stocks Rise as Tech Bounces Back",
+   "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5"
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5"
   ],
   [
    "Stocks",
-   "high",
-   "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "med",
+   "Stock Market News for Dec 24, 2026",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDBSLTYzSjFxVVlhZmFCSWdrVmx4cjBYemk4VFBjQUlFbzdlSDRVOVdoMFRqSDJ4UG1LRzlNLWxnV1FPNVhaaFRYMEVmY3J1bmlZSDhpZzMzdHFiTnNEY1lmaDJpQUc4bXhReHhSLXlTSUZVMHE1ckhfdnB6MW05NkM3Z3p2bkxqNWF3dUphdDZad2M?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Oil steadies as Trump eases Iran fears amid tanker attacks",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5"
+   "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
   ],
   [
    "Commodities",
@@ -292,13 +299,6 @@
    "Oil price falls after Trump says no immediate plans for strikes on Iran",
    "The Guardian",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "U.S. Crude Oil Supplies Post Weekly Increase",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5"
   ]
  ]
 }
