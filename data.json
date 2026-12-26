@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:08:39.556Z",
+ "updated": "2026-12-26T18:06:15.135Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -72,7 +72,7 @@
    "d": 4,
    "p": 1.0704,
    "ch": 0.04,
-   "asof": "2026-12-25T22:29:10.000Z"
+   "asof": "2026-12-25T22:29:44.000Z"
   },
   {
    "s": "GBP/USD",
@@ -80,7 +80,7 @@
    "d": 4,
    "p": 1.2796,
    "ch": -0.03,
-   "asof": "2026-12-25T22:29:10.000Z"
+   "asof": "2026-12-25T22:29:44.000Z"
   },
   {
    "s": "USD/JPY",
@@ -96,7 +96,7 @@
    "d": 4,
    "p": 0.6526,
    "ch": 0.12,
-   "asof": "2026-12-26T05:50:07.000Z"
+   "asof": "2026-12-26T05:49:42.000Z"
   },
   {
    "s": "USD/CAD",
@@ -110,25 +110,25 @@
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8611,
-   "ch": -0.13,
-   "asof": "2026-12-25T07:58:52.000Z"
+   "p": 0.8625,
+   "ch": 0.03,
+   "asof": "2026-12-25T07:51:22.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49311.57,
-   "ch": -1.1,
-   "asof": "2026-12-26T13:08:37.000Z"
+   "p": 49623.29,
+   "ch": -0.47,
+   "asof": "2026-12-26T18:06:13.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1577.58,
-   "ch": -0.65,
-   "asof": "2026-12-26T13:08:38.000Z"
+   "p": 1586.46,
+   "ch": -0.09,
+   "asof": "2026-12-26T18:06:13.000Z"
   },
   {
    "s": "S&P 500",
@@ -198,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.08,
-   "ch": -2.09,
-   "asof": "2026-12-26T13:08:34.000Z"
+   "p": 60.28,
+   "ch": -1.76,
+   "asof": "2026-12-26T18:06:10.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.8048,
-   "ch": -1.72,
-   "asof": "2026-12-26T13:08:26.000Z"
+   "p": 0.8057,
+   "ch": -1.61,
+   "asof": "2026-12-26T18:06:00.000Z"
   },
   {
    "s": "Apple",
@@ -260,31 +260,38 @@
   ],
   [
    "Crypto",
-   "high",
-   "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5"
-  ],
-  [
-   "Crypto",
    "med",
    "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
    "CoinDesk",
    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5"
   ],
   [
-   "Stocks",
+   "Crypto",
    "med",
-   "META_TITLE_QUOTE",
+   "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5"
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdURrZl9nWXl2V3d2a1d4dkhsZjU4dzZLX1NFaDRkT0o3eFZaRXZreTBVMWtiSmExd216ejBiVG5LczZnT2JBMWhQaVZjSERRU3pLX2wwa1NlS3pOSU1RYzlBNDhyQ3UtcHpGNjMxZVRNUWdRZ0w1Rmw1VHJTVzZoaXk5eGtXSGlfQmxvbkVjVmNneGl6RU9V?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+   "Will the S&P 500 Reach 8,500 or 9,000 in 2027? I Don't Care. These 3 Numbers Matter More.",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5"
+   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2dRSUdUaEd4MW1sX05ZalpwNmtDT3ZRREVqek9qaXlNUWJuem12SDJxQ1VOY1Y2ZV9vczVkaGhfQlFVazRvcm5QZUt3b2s3WHVpTl9MWTVEOVQ0TEJhUTZLYlVTZzljTjhlS05raTYxUFB5SUVmclNHSDFEZC1TcHRPdFNGQ3B3bXpjUDFMVXFmR0JSMENMR1lkTDN2aC1pUl9rc2Z0S1ZZeU9jZlpyOFhwRllzazZNNzVEdlU2c0hjY2piQmUwLUNQcWlYUQ?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "MarketWatch",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "7 Commodities That Could Choke the Clean Energy Boom",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkdETXdlaEhOdzBXWnc4dkxZNnRraWRmVFZNaWZ2M1d4T3VhSUZiQ0RnZ0JWclZnakFaMzlfeV9vb2UzWEpud3NYNVI1N0R2eTlxbTFFRjRVOXNUV3BwQ1hicTMxNGpNQ0lSSzZUR3diRW9oTDlUWUlxcGpOS1cwWjkxWVVFQ0RsV3hkaHdudHhjTXhMbzg5NDJDNnNvZ9IBowFBVV95cUxOQjZ1YTBzdDdCd3dmaTFFMm1yOVlBRklRc0JPaV90ZVpPZ1hmS25jRDZtd2JDenN5Vm9TQTFDVXd3Y2U2RHNEbUg0UDlGTmxQRmZOYnpPTldfVS1PbVJYZk1oczJyUVE3d3VjTEtNXzhCX1hBX1RMYjFydWFfZFhORXZUQi1BRVh6WU1rcU5vNW9yS3pkUG1ZZlozSmVLOS1QSkZR?oc=5"
   ],
   [
    "Commodities",
@@ -292,13 +299,6 @@
    "River Brent in Ealing gets new river route with government funds",
    "BBC",
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "World's Largest Wind Farm Begins Operations in North Sea",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5"
   ]
  ]
 }
