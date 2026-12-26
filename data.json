@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:01:25.338Z",
+ "updated": "2026-12-26T05:56:02.738Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -96,7 +96,7 @@
    "d": 4,
    "p": 0.6526,
    "ch": 0.12,
-   "asof": "2026-12-26T00:00:12.000Z"
+   "asof": "2026-12-26T05:50:07.000Z"
   },
   {
    "s": "USD/CAD",
@@ -104,7 +104,7 @@
    "d": 4,
    "p": 1.4341,
    "ch": 0.01,
-   "asof": "2026-12-26T00:00:01.000Z"
+   "asof": "2026-12-26T05:20:23.000Z"
   },
   {
    "s": "USD/CHF",
@@ -118,17 +118,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49861.01,
-   "ch": 1.36,
-   "asof": "2026-12-26T00:01:22.000Z"
+   "p": 48940.88,
+   "ch": -1.84,
+   "asof": "2026-12-26T05:55:58.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1587.82,
-   "ch": 1.78,
-   "asof": "2026-12-26T00:01:21.000Z"
+   "p": 1559.06,
+   "ch": -1.82,
+   "asof": "2026-12-26T05:55:56.000Z"
   },
   {
    "s": "S&P 500",
@@ -176,7 +176,7 @@
    "d": 2,
    "p": 129.95,
    "ch": 0,
-   "asof": "2026-12-25T00:17:22.000Z"
+   "asof": "2026-12-26T04:31:18.000Z"
   },
   {
    "s": "USD/ZAR",
@@ -184,7 +184,7 @@
    "d": 3,
    "p": 17.7337,
    "ch": 0,
-   "asof": "2026-12-26T00:00:01.000Z"
+   "asof": "2026-12-26T05:20:23.000Z"
   },
   {
    "s": "USD/NGN",
@@ -192,23 +192,23 @@
    "d": 2,
    "p": 1394.95,
    "ch": -0.01,
-   "asof": "2026-12-25T00:17:22.000Z"
+   "asof": "2026-12-26T04:31:18.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 61.25,
-   "ch": -0.01,
-   "asof": "2026-12-26T00:01:24.000Z"
+   "p": 59.82,
+   "ch": -2.51,
+   "asof": "2026-12-26T05:55:59.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.8177,
-   "ch": 0.68,
-   "asof": "2026-12-26T00:01:21.000Z"
+   "p": 0.8019,
+   "ch": -2.07,
+   "asof": "2026-12-26T05:56:00.000Z"
   },
   {
    "s": "Apple",
@@ -259,32 +259,32 @@
    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5"
   ],
   [
-   "Stocks",
+   "Crypto",
    "med",
-   "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
+   "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5"
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXA1cnhyVXgxTGhIeGt3b3ZwcXYxYTRfY0hHMWNFd0x5R2F3T0NWSkVUWjExZ0wzQmZmRkxnRzJJVkpRS2lPRnV4Z3VXTFk3enIweU5CNDhpMEg5OXp1S1M0WG1XWFdpcDYzUHpTczlGYnZfSTFjeXB4Uktnb0dGa0pBT0tHQm85OWEyQTJaUU4yYlJyWXgxY0Zwdw?oc=5"
   ],
   [
    "Stocks",
    "high",
-   "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+   "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTG1ZQ1pRN2VrMUZxMEN3UVl1eHhrV0Zhbkw0QlhaQ3JjZ3hjS3NVcTZXNV90eHNpZjdZUWFfY2E4Vk13U1JMQzBPODg1Y0htNDVNTmNfM2hOaTQ0YU92X0pwclFzVGc0QTdHUnFYWW9xS2RjNnpHd3F5WUNBdFdyZGFkeTZkck9yVk1sVTh1ZDhzWlRuZ0tEUHJTZE1kZkVUdTJHRzltY1lMTmV1WFRLME9PZWRPdFQxdk5fV180TkpjTzJZdl94UXhVNEZoQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdVhnZmFMZXBzdzRkT0x5NGQ1ZzBkOG4xaENFdEJOQkszTzNfbFVpZUlqMzd5eUxIc1JCOVhSc3MyRjhDUjFQb21lTWR4OWZMZDVCSm1xbmsyTTQ5VWhENlhCekt4NFVneUhtYlJKbTlVeUdCX0ZjclJibi1taFJIT1k0ZmhPbnFFMklxSEQ5OF9kaGx1UzZ5bmsyWlZDbXl1UzJLTTlCc1l5Y203b1B4VGRPT0hmcDlRVFlWVnNB?oc=5"
   ],
   [
-   "Commodities",
+   "Stocks",
    "med",
-   "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWh2T2xlZEU3ckkzbm9nSXVYb0V2TWd6OHdSTFNCeW5ZSTRlM3ZsZWp4NmRSdWdyRXlPeGdFZnBGVTAwTkM3NkNTckd3TkdfZGVFeUlSdjUxS1d5SHBsRGRxZUJKaWxzUklWR1V2YUx1YVJsZFg1S1JCU0J0WjdtUHh5QnZmdUR4TnRjSGlBZGNtOHA4Z0d0M3NIM2Y?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazY4Y05yNUM1b2xEanZfcTBKYnlFdzNLMkdWandRM3lDR2ZuM0hfcW1QS2ZkVl9RckhZTVh1LXB6ams4aEhzN251cmVvR1ltNU9rVlRwNm1pMDdaTnRVcS1OcF8tUDhRS0dRTnQ3cXloSm1KZHo1cmFocmp3OUgycUozdFFrb0lkQ0xMaVNJQmdmUnM5NzlkWjNJcVRyNkg4?oc=5"
+   "The wild year in the world’s hottest stock market",
+   "Financial Times",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmY4MV9xcmRQN3NDU2VCNEdES0I3bzgwN1publl6aERpOEJwbV9ScElQY1ZNWk9yQ2hndjNXQ0QxZHdIM1g0Qk9NNzVoSFFrUXdYaDE0MmdPWURZNkQ5dTY2RENlQ05SNlFRa1BBeU9peXl4Y09VT1JwNG9rWFdRZFlxaDc?oc=5"
   ]
  ]
 }
