@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:56:02.738Z",
+ "updated": "2026-12-26T13:08:39.556Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -118,17 +118,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 48940.88,
-   "ch": -1.84,
-   "asof": "2026-12-26T05:55:58.000Z"
+   "p": 49311.57,
+   "ch": -1.1,
+   "asof": "2026-12-26T13:08:37.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1559.06,
-   "ch": -1.82,
-   "asof": "2026-12-26T05:55:56.000Z"
+   "p": 1577.58,
+   "ch": -0.65,
+   "asof": "2026-12-26T13:08:38.000Z"
   },
   {
    "s": "S&P 500",
@@ -198,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.82,
-   "ch": -2.51,
-   "asof": "2026-12-26T05:55:59.000Z"
+   "p": 60.08,
+   "ch": -2.09,
+   "asof": "2026-12-26T13:08:34.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.8019,
-   "ch": -2.07,
-   "asof": "2026-12-26T05:56:00.000Z"
+   "p": 0.8048,
+   "ch": -1.72,
+   "asof": "2026-12-26T13:08:26.000Z"
   },
   {
    "s": "Apple",
@@ -247,44 +247,58 @@
   [
    "Forex",
    "med",
-   "China's central bank vows to maintain financial market stability",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
+   "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "CNBC",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RY2Z1QkZDeDAwQkFDTWlZUlpXQTJXSzBwMnFzRTQ3LVpDUGZHZVJzdmMtMWpYMmZJaU5FTEFqcTBSOGZWOVBsaG8xYjd1VVR3RjNYNXRMRGpJZTBGTk95Mk0zdVlYVWNTbHA1VWlOZXFjTDJlLU5r0gF8QVVfeXFMT3lNYXJOdmNzd0VpT0t0SnBCN3dhZWJKbjdBNl90dldHblpfTURWajB5dVBkYnZHb29OSHpYNDNwTTdoSUY2Q2w1RUZQakgzOElRUHZhczlSOUFDWmxmeW5IUFBkamY0QWdybHJUZ0daUHQyaHJJcDA1TE1iMw?oc=5"
   ],
   [
    "Forex",
    "med",
-   "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-   "Bloomberg.com",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5"
-  ],
-  [
-   "Crypto",
-   "med",
-   "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like?",
+   "BTIG Identifies US Dollar and Real Yields as Potential Drivers of Further Precious Metals Gains",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXA1cnhyVXgxTGhIeGt3b3ZwcXYxYTRfY0hHMWNFd0x5R2F3T0NWSkVUWjExZ0wzQmZmRkxnRzJJVkpRS2lPRnV4Z3VXTFk3enIweU5CNDhpMEg5OXp1S1M0WG1XWFdpcDYzUHpTczlGYnZfSTFjeXB4Uktnb0dGa0pBT0tHQm85OWEyQTJaUU4yYlJyWXgxY0Zwdw?oc=5"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkFnelJHZEhaM2ZiNFVZQmZrNllHWnJrdkNERWdja1VPdXFNSkFOdzlGUDU1SjJDM3pzTjFKLUU4RHFjMmRzNUZYMDFlNjlzVms0eW8xTUN6NFQxQnViWFVzMzRtdlpqWWYzeTEtSkhJOGNaQkZnTTU2QXhwX2Q1XzMwck9TX29hbGc0c3Q0N05fWWNqMDNwcllLSnpYTHpCZ3c?oc=5"
   ],
   [
-   "Stocks",
+   "Crypto",
    "high",
-   "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdVhnZmFMZXBzdzRkT0x5NGQ1ZzBkOG4xaENFdEJOQkszTzNfbFVpZUlqMzd5eUxIc1JCOVhSc3MyRjhDUjFQb21lTWR4OWZMZDVCSm1xbmsyTTQ5VWhENlhCekt4NFVneUhtYlJKbTlVeUdCX0ZjclJibi1taFJIT1k0ZmhPbnFFMklxSEQ5OF9kaGx1UzZ5bmsyWlZDbXl1UzJLTTlCc1l5Y203b1B4VGRPT0hmcDlRVFlWVnNB?oc=5"
+   "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5"
+  ],
+  [
+   "Crypto",
+   "med",
+   "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "The wild year in the world’s hottest stock market",
-   "Financial Times",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmY4MV9xcmRQN3NDU2VCNEdES0I3bzgwN1publl6aERpOEJwbV9ScElQY1ZNWk9yQ2hndjNXQ0QxZHdIM1g0Qk9NNzVoSFFrUXdYaDE0MmdPWURZNkQ5dTY2RENlQ05SNlFRa1BBeU9peXl4Y09VT1JwNG9rWFdRZFlxaDc?oc=5"
+   "META_TITLE_QUOTE",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "River Brent in Ealing gets new river route with government funds",
+   "BBC",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "World's Largest Wind Farm Begins Operations in North Sea",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5"
   ]
  ]
 }
