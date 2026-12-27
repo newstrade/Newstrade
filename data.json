@@ -1,67 +1,13 @@
 {
- "updated": "2026-12-27T01:31:19.425Z",
+ "updated": "2026-12-27T08:51:57.607Z",
  "events": [
   {
-   "iso": "2026-12-22T10:00:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "CB Consumer Confidence",
-   "fc": "101.6",
-   "prev": "103.3",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-23T08:30:00-05:00",
-   "tag": "CAD",
-   "imp": "high",
-   "name": "GDP m/m",
-   "fc": "0.2%",
-   "prev": "-0.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-23T08:30:00-05:00",
+   "iso": "2026-12-30T14:00:00-05:00",
    "tag": "USD",
    "imp": "high",
-   "name": "Core PCE Price Index m/m",
-   "fc": "0.2%",
-   "prev": "0.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-23T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "high",
-   "name": "Final GDP q/q",
-   "fc": "4.3%",
-   "prev": "4.3%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-23T08:30:00-05:00",
-   "tag": "USD",
-   "imp": "med",
-   "name": "Final GDP Price Index q/q",
-   "fc": "1.9%",
-   "prev": "1.9%",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-23T22:44:00-05:00",
-   "tag": "JPY",
-   "imp": "high",
-   "name": "BOJ Gov Ueda Speaks",
+   "name": "FOMC Meeting Minutes",
    "fc": "",
    "prev": "",
-   "act": ""
-  },
-  {
-   "iso": "2026-12-24T18:30:00-05:00",
-   "tag": "JPY",
-   "imp": "med",
-   "name": "Tokyo Core CPI y/y",
-   "fc": "3.2%",
-   "prev": "2.9%",
    "act": ""
   }
  ],
@@ -80,7 +26,7 @@
    "d": 4,
    "p": 1.2796,
    "ch": -0.03,
-   "asof": "2026-12-26T22:15:42.000Z"
+   "asof": "2026-12-27T02:34:41.000Z"
   },
   {
    "s": "USD/JPY",
@@ -96,7 +42,7 @@
    "d": 4,
    "p": 0.6526,
    "ch": 0.12,
-   "asof": "2026-12-26T05:49:42.000Z"
+   "asof": "2026-12-27T05:49:45.000Z"
   },
   {
    "s": "USD/CAD",
@@ -104,7 +50,7 @@
    "d": 4,
    "p": 1.4341,
    "ch": 0.01,
-   "asof": "2026-12-26T05:20:23.000Z"
+   "asof": "2026-12-27T05:20:14.000Z"
   },
   {
    "s": "USD/CHF",
@@ -118,17 +64,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49289.81,
-   "ch": -0.02,
-   "asof": "2026-12-27T01:31:04.000Z"
+   "p": 49781.66,
+   "ch": 0.98,
+   "asof": "2026-12-27T08:51:48.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1579.31,
-   "ch": 0.08,
-   "asof": "2026-12-27T01:31:15.000Z"
+   "p": 1599.12,
+   "ch": 1.33,
+   "asof": "2026-12-27T08:51:49.000Z"
   },
   {
    "s": "S&P 500",
@@ -158,8 +104,8 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3646.7,
-   "ch": 0,
+   "p": 3651.5,
+   "ch": 0.13,
    "asof": "2026-12-24T18:44:57.000Z"
   },
   {
@@ -184,7 +130,7 @@
    "d": 3,
    "p": 17.7337,
    "ch": 0,
-   "asof": "2026-12-26T05:20:23.000Z"
+   "asof": "2026-12-27T05:20:14.000Z"
   },
   {
    "s": "USD/NGN",
@@ -198,17 +144,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.79,
-   "ch": -0.23,
-   "asof": "2026-12-27T01:31:17.000Z"
+   "p": 60.52,
+   "ch": 0.99,
+   "asof": "2026-12-27T08:51:54.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.8018,
-   "ch": -0.26,
-   "asof": "2026-12-27T01:31:13.000Z"
+   "p": 0.809,
+   "ch": 0.64,
+   "asof": "2026-12-27T08:51:53.000Z"
   },
   {
    "s": "Apple",
@@ -238,8 +184,8 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.753,
-   "ch": 0,
+   "p": 42.81,
+   "ch": 0.13,
    "asof": "2026-12-24T18:44:59.000Z"
   }
  ],
@@ -247,9 +193,9 @@
   [
    "Forex",
    "med",
-   "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RY2Z1QkZDeDAwQkFDTWlZUlpXQTJXSzBwMnFzRTQ3LVpDUGZHZVJzdmMtMWpYMmZJaU5FTEFqcTBSOGZWOVBsaG8xYjd1VVR3RjNYNXRMRGpJZTBGTk95Mk0zdVlYVWNTbHA1VWlOZXFjTDJlLU5r0gF8QVVfeXFMT3lNYXJOdmNzd0VpT0t0SnBCN3dhZWJKbjdBNl90dldHblpfTURWajB5dVBkYnZHb29OSHpYNDNwTTdoSUY2Q2w1RUZQakgzOElRUHZhczlSOUFDWmxmeW5IUFBkamY0QWdybHJUZ0daUHQyaHJJcDA1TE1iMw?oc=5"
+   "SBI’s yen stablecoin has ¥32.5 billion and one exchange. On January 6 it reaches Ethereum",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1JFX0gzd0hQOGQ5cWZnek12T21VWEwwZnF5eHBhNE5TaUdPZjVhNUttWmVMNWxyLVF3VU0wR1BQc2NfVzRLaHNma19mUEY0ZGs2UDFHb2hwN1JPT2xZUjVlcmFNeGt6U3REamFjVENfcVUzbnBrSGZqYWlBMXkwbUtzem0xZU1kWWZmWnNrZ0xwUQ?oc=5"
   ],
   [
    "Forex",
@@ -268,23 +214,37 @@
   [
    "Crypto",
    "med",
-   "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHJwc2owbFdiSGRTdGp0aDRsVlJHQUJ0VXB6MGhPdW50bjV2RUNmTVp5VGhXUU1lUmhtVWl5UDBnckN2U0dOMlkwOVFjOTFRQWVlZ0FRRE5mT2NpZEhTdExqaVpiZjU2OFJSclVlVl9DRXpoR21NT0hteGY5WG1URlFvVkZtdEZRbU8yQ1ptdzRGRjNnV0V4cHpteDNtMGZEY3kxZDMwZ3g5VkdxdVE?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
+   "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5"
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Wall Street’s value stocks beat growth by widest margin in decades",
+   "Financial Times",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "ProShares K-1 Free Crude Oil ET OILK Stock Forecast & Price Target",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVLaC1MZEdRVDdCRTdQWmdBaVZ5dkVmbWtXMXV1SDByQUdSNXh6ejdPcTlIc0UtS25wTjM0d0RKeDctT1I0Nmg3RmhlOENDU3JRQ2RqNUl0QWpkUzVpUFFkdmdSdG9GejVrdDRqek43MkU3em5JM0hhRGlqUzZRVzRscVlsR2JZSnc?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "River Brent in Ealing gets new river route with government funds",
+   "BBC",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5"
   ]
  ]
 }
