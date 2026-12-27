@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:51:57.607Z",
+ "updated": "2026-12-27T16:12:49.790Z",
  "events": [
   {
    "iso": "2026-12-30T14:00:00-05:00",
@@ -48,9 +48,9 @@
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4341,
-   "ch": 0.01,
-   "asof": "2026-12-27T05:20:14.000Z"
+   "p": 1.4339,
+   "ch": 0,
+   "asof": "2026-12-27T16:12:10.000Z"
   },
   {
    "s": "USD/CHF",
@@ -64,17 +64,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49781.66,
-   "ch": 0.98,
-   "asof": "2026-12-27T08:51:48.000Z"
+   "p": 49994.73,
+   "ch": 1.41,
+   "asof": "2026-12-27T16:12:46.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1599.12,
-   "ch": 1.33,
-   "asof": "2026-12-27T08:51:49.000Z"
+   "p": 1599.3,
+   "ch": 1.34,
+   "asof": "2026-12-27T16:12:46.000Z"
   },
   {
    "s": "S&P 500",
@@ -122,15 +122,15 @@
    "d": 2,
    "p": 129.95,
    "ch": 0,
-   "asof": "2026-12-26T04:31:18.000Z"
+   "asof": "2026-12-27T16:12:10.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7337,
+   "p": 17.7335,
    "ch": 0,
-   "asof": "2026-12-27T05:20:14.000Z"
+   "asof": "2026-12-27T16:12:10.000Z"
   },
   {
    "s": "USD/NGN",
@@ -138,23 +138,23 @@
    "d": 2,
    "p": 1394.95,
    "ch": -0.01,
-   "asof": "2026-12-26T04:31:18.000Z"
+   "asof": "2026-12-27T16:12:10.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.52,
-   "ch": 0.99,
-   "asof": "2026-12-27T08:51:54.000Z"
+   "p": 60.82,
+   "ch": 1.49,
+   "asof": "2026-12-27T16:12:48.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.809,
-   "ch": 0.64,
-   "asof": "2026-12-27T08:51:53.000Z"
+   "p": 0.8041,
+   "ch": 0.03,
+   "asof": "2026-12-27T16:12:41.000Z"
   },
   {
    "s": "Apple",
@@ -193,16 +193,16 @@
   [
    "Forex",
    "med",
-   "SBI’s yen stablecoin has ¥32.5 billion and one exchange. On January 6 it reaches Ethereum",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT1JFX0gzd0hQOGQ5cWZnek12T21VWEwwZnF5eHBhNE5TaUdPZjVhNUttWmVMNWxyLVF3VU0wR1BQc2NfVzRLaHNma19mUEY0ZGs2UDFHb2hwN1JPT2xZUjVlcmFNeGt6U3REamFjVENfcVUzbnBrSGZqYWlBMXkwbUtzem0xZU1kWWZmWnNrZ0xwUQ?oc=5"
+   "Israel's central bank governor Amir Yaron announces his resignation",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
   ],
   [
    "Forex",
-   "high",
-   "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
-   "Fortune",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5"
+   "med",
+   "Dollar on Track for Best Year Since 2015",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5"
   ],
   [
    "Crypto",
@@ -214,37 +214,37 @@
   [
    "Crypto",
    "med",
-   "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5"
+   "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5"
+   "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Wall Street’s value stocks beat growth by widest margin in decades",
-   "Financial Times",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5"
+   "Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’",
+   "Forbes",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFUyYVV6QnBiOWlWMVJtQ3lqR3N2VjNjN1hIcGJPcGRJZ1h2M3FOZ05ocVdRRkpwMXh2Z1hMU2Q4M0VzSFVaX2Etel9obktObEhpY0M2T2ltMXNmVUU1TFpXYWxKbmZ4OU80WW5qa1F1bEFFSE5DNTNaXzRDLTFKanBCdkJCZjhQTmVYZS0wX1dLNjNYSno2SVFYSXNnd1o3aExiZVcwSGVZR3M5elR3dGxFY0dNSU5iR0NF?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "ProShares K-1 Free Crude Oil ET OILK Stock Forecast & Price Target",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGVLaC1MZEdRVDdCRTdQWmdBaVZ5dkVmbWtXMXV1SDByQUdSNXh6ejdPcTlIc0UtS25wTjM0d0RKeDctT1I0Nmg3RmhlOENDU3JRQ2RqNUl0QWpkUzVpUFFkdmdSdG9GejVrdDRqek43MkU3em5JM0hhRGlqUzZRVzRscVlsR2JZSnc?oc=5"
+   "Gold price forecast 2027: A 32% rally would still leave gold below its record",
+   "investingLive",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "River Brent in Ealing gets new river route with government funds",
-   "BBC",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5"
+   "Inside The U.S. Oil Play Unlocking Iraq's 12 Million Bpd Megafield Reset",
+   "Crude Oil Prices Today | OilPrice.com",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzBKdzZlbmNsOHAzUFUwa0VWYWJxM01CU0JrU1dKeVUxZzdmT3NqS1JRR3VoUjlkRXZCUGk2VjRwSlpDVTBIM0pqSUZQeHlYQ3hVNXdmRkRzNzRXWVh3VjhmbE1sQkR0Wkx3a05VRjdiZzBhWVNXWERCV3V5NjhkUVNpdEI5YWRhU0pWQVJ4SVp1V2p1X3JRcnFiVzJjUXBodTlFVEtteURweDBGa1djN05n0gG3AUFVX3lxTFAzWmp6QUZvVHlwTzJoa1duOURubmFuanltZzBqRWs2dFc3OTRXTVZ3dlhIYTAxTjB0Z05kaXJ2UXRnUlFmRUJfcnQ5Ml9rejlmZTNCaDZJb1YtbUZBTVptcnJ5R21pd0pkem85YWdMaEhlYThTNVgySWtISUpBQzVmT0d0VjM5X3Q5X3dBZy1TQVNKNzl5MlhSbm95RzRBbVBDa3YyZmR0SDl0dFBUS0xvb3BIMzNDZw?oc=5"
   ]
  ]
 }
