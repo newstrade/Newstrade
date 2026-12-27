@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:52:23.845Z",
+ "updated": "2026-12-27T01:31:19.425Z",
  "events": [
   {
    "iso": "2026-12-22T10:00:00-05:00",
@@ -80,7 +80,7 @@
    "d": 4,
    "p": 1.2796,
    "ch": -0.03,
-   "asof": "2026-12-26T21:51:42.000Z"
+   "asof": "2026-12-26T22:15:42.000Z"
   },
   {
    "s": "USD/JPY",
@@ -118,17 +118,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49205.16,
-   "ch": -1.31,
-   "asof": "2026-12-26T21:52:14.000Z"
+   "p": 49289.81,
+   "ch": -0.02,
+   "asof": "2026-12-27T01:31:04.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1572.47,
-   "ch": -0.97,
-   "asof": "2026-12-26T21:52:20.000Z"
+   "p": 1579.31,
+   "ch": 0.08,
+   "asof": "2026-12-27T01:31:15.000Z"
   },
   {
    "s": "S&P 500",
@@ -198,17 +198,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.88,
-   "ch": -2.41,
-   "asof": "2026-12-26T21:52:15.000Z"
+   "p": 59.79,
+   "ch": -0.23,
+   "asof": "2026-12-27T01:31:17.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.8029,
-   "ch": -1.95,
-   "asof": "2026-12-26T21:52:08.000Z"
+   "p": 0.8018,
+   "ch": -0.26,
+   "asof": "2026-12-27T01:31:13.000Z"
   },
   {
    "s": "Apple",
@@ -253,10 +253,10 @@
   ],
   [
    "Forex",
-   "med",
-   "US Dollar/ Swedish Krona Dec 2027 Overview (KXIZ27)",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlFxbF9JRzZYVXVaZl92Ynpkc3BQSnZQejZ4VUs2cEpJeVplQ0tYTFFRSFA4TF9hb2hjdkhxc04tRnkwSHAtdURDSlcxMl9Ua1l3QmtmeE1ITWNVVWtxQUo5Q19tVUd0YUM2R0lhNHpXaTJ1YXE5YkYtUGtqeWoxS2NXNFIwS2M?oc=5"
+   "high",
+   "The bond market warns China's economy is in freefall and recession risk is on Wall Street's radar",
+   "Fortune",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelctRlBrZGd1LWJQVDF3UXF6Z1NyNVoxVElnWjUxVWg4UF8tc2NOVmRRWXlvSUZpeGl4WXNWaF9VRFdIMVplSDIxamJTTVROb2JEMWdzakkwS0xfWW1BNHBEaDU4ak5yRXgwWkZ1a2lhbHFVd1RuRmpvT3J4RGMtc0tfMHBqNV9KTXhhU3AxaVRwazZWd3pKWFF0VmxYRWFoV19sM3dsdUtteVlyZ3NpX1Jn?oc=5"
   ],
   [
    "Crypto",
@@ -268,37 +268,23 @@
   [
    "Crypto",
    "med",
-   "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdURrZl9nWXl2V3d2a1d4dkhsZjU4dzZLX1NFaDRkT0o3eFZaRXZreTBVMWtiSmExd216ejBiVG5LczZnT2JBMWhQaVZjSERRU3pLX2wwa1NlS3pOSU1RYzlBNDhyQ3UtcHpGNjMxZVRNUWdRZ0w1Rmw1VHJTVzZoaXk5eGtXSGlfQmxvbkVjVmNneGl6RU9V?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
+   "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
    "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM19XV3Q5OG1JRUdqWEVlaWx0Q01uOEhWNGRhVzJXRTBGN2xNelNQeHd4cnpMemdvcF9mV2VmOEk3V2xHMWt4enktU1Y1RVdKRlhObEhhUmhzemFCVm9UMHlBNU1wczM3MXhhU1h2Ml81TlFmcmotUHFtZ1BEVHpaemdsTmhVbkhOLXJzV3RBVFhMUF95SlE4MFdRTWNfT1NNYkd6N1Y5NXhfdlNrOXh4Z1VsblloaXNpQ3FVNFpYSXV6MzE0X19lUzV1OHRadGg1RDV1TGFXZjdvYzlT?oc=5"
+   "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Is Wall Street too bullish for 2027?",
+   "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHJwc2owbFdiSGRTdGp0aDRsVlJHQUJ0VXB6MGhPdW50bjV2RUNmTVp5VGhXUU1lUmhtVWl5UDBnckN2U0dOMlkwOVFjOTFRQWVlZ0FRRE5mT2NpZEhTdExqaVpiZjU2OFJSclVlVl9DRXpoR21NT0hteGY5WG1URlFvVkZtdEZRbU8yQ1ptdzRGRjNnV0V4cHpteDNtMGZEY3kxZDMwZ3g5VkdxdVE?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "River Brent in Ealing gets new river route with government funds",
-   "BBC",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMUNOZl9MaGdNRUxId2Z2dDU2RC1yMjJ5WEI5QUdKelNsT1pLWVJyZGI5TDgwNVNjOVZicnBEelpCd21KVjE2T0JRemoxdy1iNkRQd2xpbEJDRXM?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "7 Commodities That Could Choke the Clean Energy Boom",
-   "Crude Oil Prices Today | OilPrice.com",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkdETXdlaEhOdzBXWnc4dkxZNnRraWRmVFZNaWZ2M1d4T3VhSUZiQ0RnZ0JWclZnakFaMzlfeV9vb2UzWEpud3NYNVI1N0R2eTlxbTFFRjRVOXNUV3BwQ1hicTMxNGpNQ0lSSzZUR3diRW9oTDlUWUlxcGpOS1cwWjkxWVVFQ0RsV3hkaHdudHhjTXhMbzg5NDJDNnNvZ9IBowFBVV95cUxOQjZ1YTBzdDdCd3dmaTFFMm1yOVlBRklRc0JPaV90ZVpPZ1hmS25jRDZtd2JDenN5Vm9TQTFDVXd3Y2U2RHNEbUg0UDlGTmxQRmZOYnpPTldfVS1PbVJYZk1oczJyUVE3d3VjTEtNXzhCX1hBX1RMYjFydWFfZFhORXZUQi1BRVh6WU1rcU5vNW9yS3pkUG1ZZlozSmVLOS1QSkZR?oc=5"
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5"
   ]
  ]
 }
