@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:08:20.975Z",
+ "updated": "2026-12-28T08:09:36.217Z",
  "events": [
   {
    "iso": "2026-12-30T14:00:00-05:00",
@@ -16,65 +16,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0705,
-   "ch": 0.01,
-   "asof": "2026-12-28T01:07:44.000Z"
+   "p": 1.0679,
+   "ch": -0.23,
+   "asof": "2026-12-28T08:08:43.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.279,
-   "ch": -0.05,
-   "asof": "2026-12-28T01:07:44.000Z"
+   "p": 1.2759,
+   "ch": -0.29,
+   "asof": "2026-12-28T08:08:43.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 161.999,
-   "ch": 0.12,
-   "asof": "2026-12-28T01:08:20.000Z"
+   "p": 162.781,
+   "ch": 0.61,
+   "asof": "2026-12-28T08:09:34.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6518,
-   "ch": -0.12,
-   "asof": "2026-12-28T01:07:44.000Z"
+   "p": 0.6487,
+   "ch": -0.6,
+   "asof": "2026-12-28T08:07:43.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4343,
-   "ch": 0.01,
-   "asof": "2026-12-28T01:08:20.000Z"
+   "p": 1.4363,
+   "ch": 0.15,
+   "asof": "2026-12-28T08:09:35.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.862,
-   "ch": -0.06,
-   "asof": "2026-12-28T01:08:20.000Z"
+   "p": 0.8657,
+   "ch": 0.37,
+   "asof": "2026-12-28T08:09:35.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49345.38,
-   "ch": 0.21,
-   "asof": "2026-12-28T01:08:18.000Z"
+   "p": 47925.5,
+   "ch": -2.67,
+   "asof": "2026-12-28T08:09:29.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1580.39,
-   "ch": 0.17,
-   "asof": "2026-12-28T01:08:16.000Z"
+   "p": 1529.16,
+   "ch": -3.07,
+   "asof": "2026-12-28T08:09:32.000Z"
   },
   {
    "s": "S&P 500",
@@ -104,17 +104,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3645.6,
-   "ch": -0.03,
-   "asof": "2026-12-28T00:58:18.000Z"
+   "p": 3609.1,
+   "ch": -1.03,
+   "asof": "2026-12-28T07:59:32.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 80.09,
-   "ch": -1.04,
-   "asof": "2026-12-28T00:58:04.000Z"
+   "p": 81.42,
+   "ch": 0.61,
+   "asof": "2026-12-28T07:59:35.000Z"
   },
   {
    "s": "USD/KES",
@@ -122,39 +122,39 @@
    "d": 2,
    "p": 129.95,
    "ch": 0,
-   "asof": "2026-12-28T00:42:30.000Z"
+   "asof": "2026-12-28T05:56:33.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.7331,
-   "ch": 0,
-   "asof": "2026-12-28T01:08:21.000Z"
+   "p": 17.8859,
+   "ch": 0.86,
+   "asof": "2026-12-28T08:09:36.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
-   "p": 1394.95,
+   "p": 1395,
    "ch": 0,
-   "asof": "2026-12-28T00:42:30.000Z"
+   "asof": "2026-12-28T05:01:54.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.96,
-   "ch": 0.36,
-   "asof": "2026-12-28T01:08:16.000Z"
+   "p": 58.45,
+   "ch": -2.17,
+   "asof": "2026-12-28T08:09:32.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7909,
-   "ch": 0.21,
-   "asof": "2026-12-28T01:08:16.000Z"
+   "p": 0.7671,
+   "ch": -2.81,
+   "asof": "2026-12-28T08:09:28.000Z"
   },
   {
    "s": "Apple",
@@ -184,46 +184,46 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.9,
-   "ch": 0.34,
-   "asof": "2026-12-28T00:58:13.000Z"
+   "p": 41.855,
+   "ch": -2.1,
+   "asof": "2026-12-28T07:59:28.000Z"
   }
  ],
  "news": [
   [
    "Forex",
    "med",
-   "Israel central bank chief to step down nearly two years early",
+   "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
+   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Singapore Dollar - Euro (SGD - EUR) Exchange Rate",
-   "Business Insider",
-   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hSU9XM0dJTHNSWjBVd2xkbzZWZVFWMk9ocl9YWWUtZUNldFliWEQ4OVdmdkZCNHc3WVJ2WnFNSk84UkFPMHpZTkUzaEpFbzVaMlZRQ0s5eE1WMVFaMHBZbDg2dE9RMnlrSWc?oc=5"
+   "Yen Slides to Weakest Since July in Thin Holiday Trading",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-   "WSJ",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5"
+   "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
+   "Bitcoin Nears Holders’ Average Buy Price As Whales Scoop Up 80,000 BTC — Is A Year-End Rally Coming?",
    "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcXNmemlJWkVrN3BRaU5YUkNjUXpiUk9qamxlVE8tRzBGblB2elh2RjVhTnJwbXFRM0tFbnhGQllsQm43Mm5leVd4M1NTU0FaM1hoRndsUl9pMl9mV0VoSkRqcm9TM3RVeEVhVkpaRk9SS2c4UUtPVk4wX3BnZWJYTmpXZkJ4TDlFZmdEOGtydDEza0ZkdDQxMw?oc=5"
+   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1J1UnZPLTVyaHlaOWNidXJkQ2RBTl81RDV4YkhsM29zYU80X25IWV9ScjRUa1dnRXM0MGstX29DMDVPMVI0QUJSRkduTEo1c081UWJ5VVZOZHRTdV9ERFAtcnotanNvWkJpV2tjeUtfa0swMm4zNmlHNlFjMkxWeFRZa2lQMlV2TUMxOXRkYnVXdnhXWEk0Y3l6a09zTEk?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "Stock futures were little changed ahead of final trading week of 2026: Live updates",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5"
+   "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
   ],
   [
    "Stocks",
@@ -235,9 +235,16 @@
   [
    "Commodities",
    "med",
-   "Gold price forecast 2027: A 32% rally would still leave gold below its record",
-   "investingLive",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5"
+   "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Gold price in India: Rates on December 28",
+   "FXStreet",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYlo5eXZBa1o5dHJXVUZqWnpaXzVVVGs0eGFqT25hdFJGcDZ3M2NxUUNYTnZKalNKTFRmT2FRbEJwcFk4djJzdmQwc2pXNWNYWUJ2Q1Zyd09Zd1NwcG9PbHN5dThpUzVlM0gyWDkzZ2pvNExpNzRPVkkxaHM2STk5WXZLX2FHWVBfZlVFUlJyTjNiYTVaTVlvam90WVVueVpwZzRlaDNB?oc=5"
   ]
  ]
 }
