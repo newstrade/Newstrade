@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:25:21.379Z",
+ "updated": "2026-12-29T11:01:41.106Z",
  "events": [
   {
    "iso": "2026-12-28T09:30:00-05:00",
@@ -25,65 +25,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0676,
-   "ch": 0.01,
-   "asof": "2026-12-29T02:24:46.000Z"
+   "p": 1.068,
+   "ch": 0.05,
+   "asof": "2026-12-29T11:00:41.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2781,
-   "ch": 0.05,
-   "asof": "2026-12-29T02:24:46.000Z"
+   "p": 1.2785,
+   "ch": 0.08,
+   "asof": "2026-12-29T11:00:41.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 162.715,
-   "ch": 0.03,
-   "asof": "2026-12-29T02:25:19.000Z"
+   "p": 162.732,
+   "ch": 0.04,
+   "asof": "2026-12-29T11:01:40.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6512,
-   "ch": 0,
-   "asof": "2026-12-29T02:23:46.000Z"
+   "p": 0.6518,
+   "ch": 0.09,
+   "asof": "2026-12-29T10:59:41.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.4356,
-   "ch": 0.06,
-   "asof": "2026-12-29T02:25:19.000Z"
+   "p": 1.4372,
+   "ch": 0.17,
+   "asof": "2026-12-29T11:01:41.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.865,
-   "ch": 0.09,
-   "asof": "2026-12-29T02:25:19.000Z"
+   "p": 0.866,
+   "ch": 0.21,
+   "asof": "2026-12-29T11:01:40.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 48739.19,
-   "ch": -0.46,
-   "asof": "2026-12-29T02:25:15.000Z"
+   "p": 48207.29,
+   "ch": -1.55,
+   "asof": "2026-12-29T11:01:35.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1565.81,
-   "ch": -0.45,
-   "asof": "2026-12-29T02:25:16.000Z"
+   "p": 1545.14,
+   "ch": -1.76,
+   "asof": "2026-12-29T11:01:38.000Z"
   },
   {
    "s": "S&P 500",
@@ -113,17 +113,17 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3609,
-   "ch": 0.16,
-   "asof": "2026-12-29T02:15:16.000Z"
+   "p": 3606.8,
+   "ch": 0.1,
+   "asof": "2026-12-29T10:51:31.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 80.47,
-   "ch": 0.73,
-   "asof": "2026-12-29T02:15:22.000Z"
+   "p": 80.53,
+   "ch": 0.8,
+   "asof": "2026-12-29T10:51:37.000Z"
   },
   {
    "s": "USD/KES",
@@ -131,15 +131,15 @@
    "d": 2,
    "p": 129.9,
    "ch": 0,
-   "asof": "2026-12-29T01:51:43.000Z"
+   "asof": "2026-12-29T07:50:27.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.8542,
-   "ch": 0.15,
-   "asof": "2026-12-29T02:25:21.000Z"
+   "p": 17.8561,
+   "ch": 0.16,
+   "asof": "2026-12-29T11:01:41.000Z"
   },
   {
    "s": "USD/NGN",
@@ -147,23 +147,23 @@
    "d": 2,
    "p": 1388,
    "ch": 0,
-   "asof": "2026-12-29T01:51:53.000Z"
+   "asof": "2026-12-29T04:57:12.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.79,
-   "ch": -0.37,
-   "asof": "2026-12-29T02:25:19.000Z"
+   "p": 59.3,
+   "ch": -1.19,
+   "asof": "2026-12-29T11:01:36.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7661,
-   "ch": -0.79,
-   "asof": "2026-12-29T02:25:17.000Z"
+   "p": 0.7526,
+   "ch": -2.54,
+   "asof": "2026-12-29T11:01:39.000Z"
   },
   {
    "s": "Apple",
@@ -193,26 +193,12 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 42.12,
-   "ch": 0.54,
-   "asof": "2026-12-29T02:15:17.000Z"
+   "p": 42.62,
+   "ch": 1.73,
+   "asof": "2026-12-29T10:51:02.000Z"
   }
  ],
  "news": [
-  [
-   "Forex",
-   "med",
-   "Dollar climbs on chip curbs, Cuba strikes",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5"
-  ],
-  [
-   "Forex",
-   "med",
-   "Yen Slides to Weakest Since July in Thin Holiday Trading",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5"
-  ],
   [
    "Crypto",
    "med",
@@ -223,9 +209,16 @@
   [
    "Crypto",
    "med",
-   "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5"
+   "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Nasdaq Futures Follow Asia, Europe Higher",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5"
   ],
   [
    "Stocks",
@@ -235,25 +228,18 @@
    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
   ],
   [
-   "Stocks",
-   "med",
-   "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-   "Bloomberg",
-   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
-  ],
-  [
    "Commodities",
    "med",
-   "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-   "Kitco",
-   "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5"
-  ],
-  [
-   "Commodities",
-   "med",
-   "Oil prices settle lower, shaking off US strike on Cuba",
+   "Oil prices rise as Hormuz tanker attacks revive supply concerns",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+   "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+  ],
+  [
+   "Commodities",
+   "med",
+   "Brent and WTI Crude Oil higher on Hormuz problems, Gold and Silver continuing lower [Video]",
+   "FXStreet",
+   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN3E1T3JuTEFfa2Q1ZUVMVXV1ajFGb0FZZEN6TG9YTjdPSThGZXlZcDNQOVpPOUNaX3d3TGFuM2EweHFvZG04V0IzSHdOVjRCbTJuVXEtOVN1MTJqMmhLYm1xX29xNG9UUDJvcHQ5dGZNVzJuaGlhR0wzelJwNEJhbkF0Z21YZ2g0elQxcEYzd2JRZXZWTjdEZkxkZVVGYUZWQ3NlZXdBQVVPN0pjOEZRTTlyVTRjMlMtUk9SQm5NVk5ZS1JlMWZHSURrWE9QWmcx?oc=5"
   ]
  ]
 }
