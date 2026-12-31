@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:07:14.128Z",
+ "updated": "2026-12-31T02:44:37.016Z",
  "events": [
   {
    "iso": "2026-12-28T09:30:00-05:00",
@@ -25,65 +25,65 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.0603,
-   "ch": -0.25,
-   "asof": "2026-12-30T22:06:45.000Z"
+   "p": 1.0597,
+   "ch": -0.06,
+   "asof": "2026-12-31T02:43:45.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2703,
-   "ch": -0.24,
-   "asof": "2026-12-30T22:06:45.000Z"
+   "p": 1.2692,
+   "ch": -0.11,
+   "asof": "2026-12-31T02:43:45.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 162.277,
-   "ch": -0.25,
-   "asof": "2026-12-30T22:07:01.000Z"
+   "p": 162.383,
+   "ch": 0,
+   "asof": "2026-12-31T02:44:35.000Z"
   },
   {
    "s": "AUD/USD",
    "m": "Forex",
    "d": 4,
-   "p": 0.6476,
-   "ch": -0.35,
-   "asof": "2026-12-30T22:05:45.000Z"
+   "p": 0.6482,
+   "ch": 0.09,
+   "asof": "2026-12-31T02:43:45.000Z"
   },
   {
    "s": "USD/CAD",
    "m": "Forex",
    "d": 4,
-   "p": 1.442,
-   "ch": 0.08,
-   "asof": "2026-12-30T22:07:08.000Z"
+   "p": 1.4423,
+   "ch": 0.02,
+   "asof": "2026-12-31T02:44:37.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.8675,
-   "ch": -0.02,
-   "asof": "2026-12-30T22:06:51.000Z"
+   "p": 0.8695,
+   "ch": 0.22,
+   "asof": "2026-12-31T02:44:36.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49051.25,
-   "ch": 2.12,
-   "asof": "2026-12-30T22:07:11.000Z"
+   "p": 50851.84,
+   "ch": 1.82,
+   "asof": "2026-12-31T02:44:31.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1573.08,
-   "ch": 2.4,
-   "asof": "2026-12-30T22:07:12.000Z"
+   "p": 1643.51,
+   "ch": 3.07,
+   "asof": "2026-12-31T02:44:34.000Z"
   },
   {
    "s": "S&P 500",
@@ -99,7 +99,7 @@
    "d": 2,
    "p": 24729.818,
    "ch": -0.83,
-   "asof": "2026-12-30T22:07:12.000Z"
+   "asof": "2026-12-30T22:15:59.000Z"
   },
   {
    "s": "Dow Jones",
@@ -113,57 +113,57 @@
    "s": "Gold",
    "m": "Commodities",
    "d": 2,
-   "p": 3532.4,
-   "ch": -0.89,
-   "asof": "2026-12-30T21:04:58.000Z"
+   "p": 3541.7,
+   "ch": -0.63,
+   "asof": "2026-12-31T02:04:58.000Z"
   },
   {
    "s": "WTI Oil",
    "m": "Commodities",
    "d": 2,
-   "p": 77.07,
-   "ch": -2.36,
-   "asof": "2026-12-30T21:04:38.000Z"
+   "p": 78.49,
+   "ch": -0.56,
+   "asof": "2026-12-31T02:04:56.000Z"
   },
   {
    "s": "USD/KES",
    "m": "Forex",
    "d": 2,
    "p": 129.9,
-   "ch": 0.02,
-   "asof": "2026-12-30T21:26:23.000Z"
+   "ch": 0,
+   "asof": "2026-12-31T02:36:22.000Z"
   },
   {
    "s": "USD/ZAR",
    "m": "Forex",
    "d": 3,
-   "p": 17.9869,
-   "ch": 0.72,
-   "asof": "2026-12-30T22:05:05.000Z"
+   "p": 17.9987,
+   "ch": 0.38,
+   "asof": "2026-12-31T02:44:37.000Z"
   },
   {
    "s": "USD/NGN",
    "m": "Forex",
    "d": 2,
    "p": 1383.87,
-   "ch": -0.15,
-   "asof": "2026-12-30T21:26:31.000Z"
+   "ch": 0,
+   "asof": "2026-12-31T02:41:14.000Z"
   },
   {
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.39,
-   "ch": 0.19,
-   "asof": "2026-12-30T22:07:09.000Z"
+   "p": 61.23,
+   "ch": 1.43,
+   "asof": "2026-12-31T02:44:32.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7483,
-   "ch": -0.16,
-   "asof": "2026-12-30T22:07:10.000Z"
+   "p": 0.7683,
+   "ch": 1.51,
+   "asof": "2026-12-31T02:44:32.000Z"
   },
   {
    "s": "Apple",
@@ -193,9 +193,9 @@
    "s": "Silver",
    "m": "Commodities",
    "d": 3,
-   "p": 40.57,
-   "ch": -2.17,
-   "asof": "2026-12-30T21:04:06.000Z"
+   "p": 40.66,
+   "ch": -1.96,
+   "asof": "2026-12-31T02:04:55.000Z"
   }
  ],
  "news": [
@@ -210,22 +210,22 @@
    "Forex",
    "med",
    "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
-   "Bloomberg",
+   "Bloomberg.com",
    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWtMaWVDWWxhanc2TlBxRVBublVhSmxfUm9RUF9oV2ZkZS1nN193VmFRX0dGZ3NSMU1jdUxoZkc4QnZQVERyLU1lbVM5c2lLRG1xanNhcVVwekZqMzZ6Z0kwbVduV1p4YXZxYURxSXd6SnFFSU80Y082YWo4ZGpEdkJLZEx6YlIzM3k2Q1MtZmh2RE5xcm9uYl92RER6WHBKdnpVUEIwaDRqYjhTb2FN?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5"
+   "Bitcoin Reclaims $50,000 on Signs of Consensus on New Security",
+   "Bloomberg.com",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3JVbXpEc1RiNEdRTEFNbngwMEJoaVlpb01qVDI2NGpvLW9lM1hac3dldEZZZ204SDBYajROYVFXSm8tQnVqamdUbGhaN2hMYzEtWjJvNUtaRWVhQmJxMHNTVTIwME1WLVhNaGs2NmkwbDFibE9YbGR5cEdkTktULUU5aTBHWDlXZklJX3JOc25HZ3ZZRHF3VGJDSk04RGtfNExHU2hDMTFtbWxHMGplRERB?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHg4WU9OTnBvOVlGMWN2c0JkVGZldDhuZFJFY1lBeEZwMlR1dkNrSXRPdjBRNDQ3QmhMNkVmN3AzdENUOUg3N24yZkoxVTlPNVoxMjRnU0Z0c1V2WWZLYUs1U0VCRDQxem4xS0dwZ09naXdiQ3dGR2xHWVBqa0t1UnhYZjN3azhTNHpDVTNkUkdLOU1oZ0FFbTN1UlJhSXc0X3o5Ti1DdGtRamMxdUJPRzdHMzdNNnpjampnd2VITWh1SGgyQXpVLXRvTWlwck8yeXFrTnZqTlFiQQ?oc=5"
+   "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
+   "WSJ",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY05oRWdsMmV0c2k2aWIzN0RfRlFBamxiMEpPallmdGR2bVlQTU9mOGtWX1RNclNXdzdaOFJ6MjFaTUJNMl9HMUFBd09SMXR3czgwMjFlTHE3ODRLNkNReDROMW5uTmVCdFdmZHlZTVl6Q3hQMWJEOGtocy1ISkh3RFBYSDdkeEZhRWc?oc=5"
   ],
   [
    "Stocks",
@@ -236,10 +236,10 @@
   ],
   [
    "Stocks",
-   "med",
-   "Why the S&P 500’s ‘Death Cross’ Is a Red Herring",
-   "Barron's",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UdHBaQ01yTWpQR29BTURWaXBfNHA3c0UzLUNOZE51clRrUTE2aHo4bEdvcVZMc1pTVDBQNzdlM2tHazBKVlVkQlh3akVvREhfMGM2US1QUFVpWnF2c0UzY3FGS2g3eUVHOWhaODRkaUxSOHlWLW05Y0V0RWJhQQ?oc=5"
+   "high",
+   "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0tSVjFvX2E4UmVpVkNjLXdOZENnV2k3TWdtajUwS3JwZG8xRDJBR2VxY3NpbzNkTkljX0FJX3ZkV1ZYVHFEcWxlQzRrSjlZcE5ELU1qcFR0MGZtdVl0VXF3MEpqbnVDYV90cm5UNzNkTEp3RUJOajJ4aWVZY0pzN3FJT2loemFYYThzSi1hNFlndGtKemR4NGpSMjZ2T0NQYzlZaFh6ZVo2SGhYOVpURXU1M3FKc3A1eWRyRGU4bGdIbzVhSEJoMTZUSXBuMzA?oc=5"
   ],
   [
    "Commodities",
