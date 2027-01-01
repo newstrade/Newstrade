@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:23:46.111Z",
+ "updated": "2027-01-01T17:27:38.333Z",
  "events": [
   {
    "iso": "2026-12-28T09:30:00-05:00",
@@ -43,7 +43,7 @@
    "d": 2,
    "p": 162.55,
    "ch": -0.12,
-   "asof": "2027-01-01T08:23:01.000Z"
+   "asof": "2027-01-01T17:26:01.000Z"
   },
   {
    "s": "AUD/USD",
@@ -51,7 +51,7 @@
    "d": 4,
    "p": 0.6478,
    "ch": 0,
-   "asof": "2027-01-01T08:21:44.000Z"
+   "asof": "2027-01-01T17:25:43.000Z"
   },
   {
    "s": "USD/CAD",
@@ -59,7 +59,7 @@
    "d": 4,
    "p": 1.4464,
    "ch": 0,
-   "asof": "2027-01-01T08:00:30.000Z"
+   "asof": "2027-01-01T17:00:30.000Z"
   },
   {
    "s": "USD/CHF",
@@ -73,17 +73,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49361.05,
-   "ch": 0.08,
-   "asof": "2027-01-01T08:23:44.000Z"
+   "p": 49215.69,
+   "ch": -0.22,
+   "asof": "2027-01-01T17:27:32.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1601.7,
-   "ch": 0.26,
-   "asof": "2027-01-01T08:23:41.000Z"
+   "p": 1621.04,
+   "ch": 1.47,
+   "asof": "2027-01-01T17:27:28.000Z"
   },
   {
    "s": "S&P 500",
@@ -91,7 +91,7 @@
    "d": 2,
    "p": 7265.61,
    "ch": -0.9,
-   "asof": "2026-12-31T21:00:00.000Z"
+   "asof": "2026-12-31T21:30:26.000Z"
   },
   {
    "s": "Nasdaq",
@@ -105,9 +105,9 @@
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 49520.8,
+   "p": 49520.78,
    "ch": -0.88,
-   "asof": "2026-12-31T21:00:00.000Z"
+   "asof": "2026-12-31T21:30:41.000Z"
   },
   {
    "s": "Gold",
@@ -153,17 +153,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 60.11,
-   "ch": 0.59,
-   "asof": "2027-01-01T08:23:39.000Z"
+   "p": 61.03,
+   "ch": 2.13,
+   "asof": "2027-01-01T17:27:36.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7432,
-   "ch": 0.55,
-   "asof": "2027-01-01T08:23:39.000Z"
+   "p": 0.7529,
+   "ch": 1.87,
+   "asof": "2027-01-01T17:27:32.000Z"
   },
   {
    "s": "Apple",
@@ -202,30 +202,37 @@
   [
    "Forex",
    "med",
-   "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+   "India RBI receives $166.88 billion under concessional forex swap schemes",
    "Reuters",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5"
+   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5"
   ],
   [
    "Forex",
    "med",
-   "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "Nikkei Asia",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkxjRFhwMEthcXBlYWhZblhXd21ObUM2b3NJcFc0R3pyS1NRTUhpQnUxaTNNVThsNnhHWEo3aU1YLW1nWWs2RmV5UjdNUGtIYnhJeHZTcGpYYlg0QjlmdnZ1aEVfSGlMSDJDclNyc0NQMWhsVGV2bi1xOThYdVczVWhfbEtXaktBRWx0dlByOWctbDNQSlRSRm1KbWs4SFBZRUFSN2swYkFEbHRPRWh3VHBfbjNUR2lrWmE2aTMtTkxRVkxiZk1LQ016NmQ?oc=5"
+   "What Does Sterling Infrastructure (STRL) Gain From Its Southern US Expansion Deal?",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVB3aU9qTXMtZFVvcEFCcm9CZ2tRWXdrcmpoWjYwSDFlYWs4TlRQT2w4NVNjdHEyVDZsYWwyWUFDLUZybFB2SXNYdXBPOXZxaHNPX29DWE16VGZxU0dmbTB5WmdWY2pQdmNJWXh0T19ORXBmbzZMclp3bGc1WjFhTHlQcHN2dzcxMnJDMWdPQmdUdk1vX3ZxbVhoSUtaUldXTFpudTJ3?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Bitcoin Pares Gains From Year-End Quantum Rally",
+   "Bitcoin Is Almost 18. It’s Having a Midlife Crisis. | What’s News for Dec. 30",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5"
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY05oRWdsMmV0c2k2aWIzN0RfRlFBamxiMEpPallmdGR2bVlQTU9mOGtWX1RNclNXdzdaOFJ6MjFaTUJNMl9HMUFBd09SMXR3czgwMjFlTHE3ODRLNkNReDROMW5uTmVCdFdmZHlZTVl6Q3hQMWJEOGtocy1ISkh3RFBYSDdkeEZhRWc?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
-   "The Block",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMEgyQ3lzSkxaWmFucjJzTURWNF9MN1pZT1pRbHFKSlh6MTRBTzF0bUJ2WG92ZW1yTU9hVkY5TXVob1ByMUppWG4wejcxUi1YRFlMa2hndXloUGNtUHlFZlRqd3FQaVRwc2JpUFBoYXpRZnFJZTAzYmE5ZnRfRk11ZEt0eWtQRWhXdy1VUTA3RTZrVGs0UnVEOEZvRDRKYmFlQ0taX1dNRVhSOXM?oc=5"
+   "Binance Wallet suspends crypto relay services after security incident",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMURMWVMwTE1SV1NDXzgxSEtDTHptdHFCZUp5UlREbkNFeGthdE9NdElJWUZybWJmTHJuenNQLUo1UzZMOFRuM1dINmtDWUhpb29HekkxSlBfTkpyaU5Fc19vb2JVT3BCYmgtWU9MVnhpdUFicnY5UjRibGJTaWQzWDNuMW1kM3V0Ymc1aFBZMUpPdHlkWjQ1ZE1MZWpDdjk4cnp6ak5JaWpWa2JiV3ZhSkt0ZlJ5U09td0dnQjFDU0dNeFdR?oc=5"
   ],
   [
    "Stocks",
@@ -235,18 +242,11 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5"
   ],
   [
-   "Stocks",
-   "med",
-   "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-   "CNN",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5"
-  ],
-  [
    "Commodities",
    "med",
-   "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "The Guardian",
-   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEc1ZktESERwWUFIVy1PNVYxTzY5NVQ1eHd0VkJXbGZDcVQzUGkycC1teXN6MGo0M2RtV0hwR0ZyM3g5eTRTQ3c1THlXZEV3a2J1OEoyN19yTm1jaGphNHVPZ3hHRmJSOVNDT0N6dHZzVm05Zm5jRzNwRzdSN1NwQnRnc1lXeDI2OE9NRE1FS2JBcFZpd2d1U1pxeGhzNldzZy1YbQ?oc=5"
+   "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3poQVVqVzlzeXlVZG5tcHJnVjVXNDRBOV9iSFFRNGtwUzU0UDhsNlRVQ3J4ZWpNVC1URElNakJSVjNjOGRoTF9oM3B0MDRUcEU5UFU5V3ltVFdyZS1Nb0dSVDBuRlFWejNkRjdYNWVLR3d1aGdtbWtLbUVmWDZzdm01LU03RkdLdzNR?oc=5"
   ],
   [
    "Commodities",
