@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:40:07.582Z",
+ "updated": "2027-01-01T08:23:46.111Z",
  "events": [
   {
    "iso": "2026-12-28T09:30:00-05:00",
@@ -25,25 +25,25 @@
    "s": "EUR/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.054,
-   "ch": 0,
-   "asof": "2026-12-31T22:29:44.000Z"
+   "p": 1.0552,
+   "ch": 0.11,
+   "asof": "2027-01-01T04:29:45.000Z"
   },
   {
    "s": "GBP/USD",
    "m": "Forex",
    "d": 4,
-   "p": 1.2677,
-   "ch": 0,
-   "asof": "2026-12-31T22:29:44.000Z"
+   "p": 1.2667,
+   "ch": -0.08,
+   "asof": "2027-01-01T04:30:45.000Z"
   },
   {
    "s": "USD/JPY",
    "m": "Forex",
    "d": 2,
-   "p": 162.75,
-   "ch": 0,
-   "asof": "2026-12-31T22:02:11.000Z"
+   "p": 162.55,
+   "ch": -0.12,
+   "asof": "2027-01-01T08:23:01.000Z"
   },
   {
    "s": "AUD/USD",
@@ -51,7 +51,7 @@
    "d": 4,
    "p": 0.6478,
    "ch": 0,
-   "asof": "2027-01-01T00:33:46.000Z"
+   "asof": "2027-01-01T08:21:44.000Z"
   },
   {
    "s": "USD/CAD",
@@ -59,31 +59,31 @@
    "d": 4,
    "p": 1.4464,
    "ch": 0,
-   "asof": "2027-01-01T00:05:31.000Z"
+   "asof": "2027-01-01T08:00:30.000Z"
   },
   {
    "s": "USD/CHF",
    "m": "Forex",
    "d": 4,
-   "p": 0.874,
-   "ch": 0,
-   "asof": "2026-12-31T21:59:56.000Z"
+   "p": 0.8743,
+   "ch": 0.03,
+   "asof": "2027-01-01T03:45:23.000Z"
   },
   {
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 49332.42,
-   "ch": 0.02,
-   "asof": "2027-01-01T00:40:03.000Z"
+   "p": 49361.05,
+   "ch": 0.08,
+   "asof": "2027-01-01T08:23:44.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1597.47,
-   "ch": -0.01,
-   "asof": "2027-01-01T00:40:05.000Z"
+   "p": 1601.7,
+   "ch": 0.26,
+   "asof": "2027-01-01T08:23:41.000Z"
   },
   {
    "s": "S&P 500",
@@ -91,7 +91,7 @@
    "d": 2,
    "p": 7265.61,
    "ch": -0.9,
-   "asof": "2026-12-31T21:30:26.000Z"
+   "asof": "2026-12-31T21:00:00.000Z"
   },
   {
    "s": "Nasdaq",
@@ -105,9 +105,9 @@
    "s": "Dow Jones",
    "m": "Stocks",
    "d": 2,
-   "p": 49520.78,
+   "p": 49520.8,
    "ch": -0.88,
-   "asof": "2026-12-31T21:30:41.000Z"
+   "asof": "2026-12-31T21:00:00.000Z"
   },
   {
    "s": "Gold",
@@ -153,17 +153,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 59.85,
-   "ch": 0.15,
-   "asof": "2027-01-01T00:40:05.000Z"
+   "p": 60.11,
+   "ch": 0.59,
+   "asof": "2027-01-01T08:23:39.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7404,
-   "ch": 0.17,
-   "asof": "2027-01-01T00:40:04.000Z"
+   "p": 0.7432,
+   "ch": 0.55,
+   "asof": "2027-01-01T08:23:39.000Z"
   },
   {
    "s": "Apple",
@@ -202,16 +202,16 @@
   [
    "Forex",
    "med",
-   "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "Nikkei Asia",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkxjRFhwMEthcXBlYWhZblhXd21ObUM2b3NJcFc0R3pyS1NRTUhpQnUxaTNNVThsNnhHWEo3aU1YLW1nWWs2RmV5UjdNUGtIYnhJeHZTcGpYYlg0QjlmdnZ1aEVfSGlMSDJDclNyc0NQMWhsVGV2bi1xOThYdVczVWhfbEtXaktBRWx0dlByOWctbDNQSlRSRm1KbWs4SFBZRUFSN2swYkFEbHRPRWh3VHBfbjNUR2lrWmE2aTMtTkxRVkxiZk1LQ016NmQ?oc=5"
+   "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5"
   ],
   [
    "Forex",
    "med",
-   "China to raise euro weighting above US dollar in 2027 yuan basket adjustment",
-   "Reuters",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHpjTVk2d0kwX2Y1TzM3Tk81T3NvdjN6bTlJZUlCTndOaTFfandubkdKeV9KOEN2MHE0b0pxZ3ZLWUJJVFZkR1lIYUpVZDJfeXNVcjRMcHZMdjUyODI3dC1Ddi1oakYzLTZzbk15ZGU2LW5ieFRLZThaUzU4NGhUbldOYk1FeEd2UXNIUUNlN2o0cUJ6MVVwaW9UdGZIWGUwSThzUl8xVk44RU82VmNJdUh3?oc=5"
+   "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "Nikkei Asia",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkxjRFhwMEthcXBlYWhZblhXd21ObUM2b3NJcFc0R3pyS1NRTUhpQnUxaTNNVThsNnhHWEo3aU1YLW1nWWs2RmV5UjdNUGtIYnhJeHZTcGpYYlg0QjlmdnZ1aEVfSGlMSDJDclNyc0NQMWhsVGV2bi1xOThYdVczVWhfbEtXaktBRWx0dlByOWctbDNQSlRSRm1KbWs4SFBZRUFSN2swYkFEbHRPRWh3VHBfbjNUR2lrWmE2aTMtTkxRVkxiZk1LQ016NmQ?oc=5"
   ],
   [
    "Crypto",
@@ -251,9 +251,9 @@
   [
    "Commodities",
    "med",
-   "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "CNBC",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5"
+   "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "Reuters",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
   ]
  ]
 }
