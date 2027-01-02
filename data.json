@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:41:08.288Z",
+ "updated": "2027-01-02T06:23:13.717Z",
  "events": [
   {
    "iso": "2026-12-28T09:30:00-05:00",
@@ -15,6 +15,15 @@
    "tag": "USD",
    "imp": "high",
    "name": "FOMC Meeting Minutes",
+   "fc": "",
+   "prev": "",
+   "act": ""
+  },
+  {
+   "iso": "2027-01-02T09:00:00-05:00",
+   "tag": "USD",
+   "imp": "med",
+   "name": "President Trump Speaks",
    "fc": "",
    "prev": "",
    "act": ""
@@ -51,7 +60,7 @@
    "d": 4,
    "p": 0.6478,
    "ch": 0,
-   "asof": "2027-01-01T23:29:44.000Z"
+   "asof": "2027-01-02T05:49:45.000Z"
   },
   {
    "s": "USD/CAD",
@@ -59,7 +68,7 @@
    "d": 4,
    "p": 1.4464,
    "ch": 0,
-   "asof": "2027-01-01T23:00:00.000Z"
+   "asof": "2027-01-02T05:20:23.000Z"
   },
   {
    "s": "USD/CHF",
@@ -73,17 +82,17 @@
    "s": "Bitcoin",
    "m": "Crypto",
    "d": 0,
-   "p": 47186.14,
-   "ch": -4.33,
-   "asof": "2027-01-01T23:41:03.000Z"
+   "p": 46911.33,
+   "ch": -0.9,
+   "asof": "2027-01-02T06:23:07.000Z"
   },
   {
    "s": "Ethereum",
    "m": "Crypto",
    "d": 2,
-   "p": 1542.1,
-   "ch": -3.47,
-   "asof": "2027-01-01T23:41:02.000Z"
+   "p": 1525.95,
+   "ch": -1.47,
+   "asof": "2027-01-02T06:23:07.000Z"
   },
   {
    "s": "S&P 500",
@@ -153,17 +162,17 @@
    "s": "Solana",
    "m": "Crypto",
    "d": 2,
-   "p": 58.42,
-   "ch": -2.24,
-   "asof": "2027-01-01T23:41:02.000Z"
+   "p": 57.52,
+   "ch": -1.79,
+   "asof": "2027-01-02T06:23:09.000Z"
   },
   {
    "s": "XRP",
    "m": "Crypto",
    "d": 4,
-   "p": 0.7266,
-   "ch": -1.69,
-   "asof": "2027-01-01T23:41:05.000Z"
+   "p": 0.7188,
+   "ch": -1.45,
+   "asof": "2027-01-02T06:22:58.000Z"
   },
   {
    "s": "Apple",
@@ -209,44 +218,44 @@
   [
    "Forex",
    "med",
-   "What Does Sterling Infrastructure (STRL) Gain From Its Southern US Expansion Deal?",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVB3aU9qTXMtZFVvcEFCcm9CZ2tRWXdrcmpoWjYwSDFlYWs4TlRQT2w4NVNjdHEyVDZsYWwyWUFDLUZybFB2SXNYdXBPOXZxaHNPX29DWE16VGZxU0dmbTB5WmdWY2pQdmNJWXh0T19ORXBmbzZMclp3bGc1WjFhTHlQcHN2dzcxMnJDMWdPQmdUdk1vX3ZxbVhoSUtaUldXTFpudTJ3?oc=5"
+   "Swiss Franc/ Japanese Yen Dec 2027 Overview (KZYZ27)",
+   "Barron's",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRUhvTlRocVFrclNwSWs1aEM5LU9ZakpfRlpscTZxRFRMc0lXRFZ3d2tiQUZONmsxcUVpc2Mzdm94U25uWDBCREliTklOZkRIZ0hJWlExNkpyQTJtMndmalF5MXVhMkRINC1DVjBZUl83S0JPMXJyWVBYaWQxVmVoREpNZWRWLUU?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
-   "Yahoo Finance",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0plRmFpZzlPLTlFUDlaQmVJa003VnZlZkg1U0QxVElrZzdiYW52algyQnRFNG5rMS1oOGdPTEhoampmV2IzVkpxczBxZVFMMFRuMWYwaDhKOVI3LUxOUUd6M1o2bzBZTkc3TGJKM1BDTWQ1bUZaSHZUTnhJZ2ZpZV85T05lS1RPQ1c0R0VGaGQtWXRuZ0E?oc=5"
+   "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+   "CoinDesk",
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5"
   ],
   [
    "Crypto",
    "med",
-   "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT0JHZ211WUxQMWZPOEo0UTlraFg3Y0ZPalVnTl9SOFlMRU5iaHB5MHE4MFhHVmoxbDlPTVRsR2w2UHpKVzlvZXlWblhJZGo4UnBvQ2xOZXh4R1F1NHpRVXQ2amZEQzRiRF9HaHkzV29DeHFGeWlsZmFaTFdLY0ZFMDh0emdfV3c0dEVDZGxYZXRTQ0taelRFcDdYNDZMUlpwQVR5UFFDdDhxR0h4Zjc5YzFNd1h0dl9tSm4yN05fdl8tNzJxY01IZjR6MUtJSnlxMHNvdG1Fa0pEdGdabmhIR2xiZkZqTzhGY19wZXpVOHNaNzEyNmdZMA?oc=5"
+   "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "MarketWatch",
+   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5"
   ],
   [
    "Stocks",
    "med",
-   "The Biggest U.S. Public Companies Have Become Job Destroyers",
+   "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm",
+   "The Motley Fool",
+   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRFJoYTYwZktYdW1LZmEyQkxuRWxzdXdFVUt2cFpzYXF3LXZ0TzZ6MGZCbmpOREQwZE51MVpfU0FUdllpUjh6eFhfNldpaWhoVF9WNjhZQWJIOWswMzVSLXJ1bHczbFZDN194T05FRHp5Wkc0ZGdNekVLQ3V6NU1LeFkzaHF6aXRfVVl5eGxSUXZJamhoTklybzlkaWl5QjkyNnBPZElSMjFLUkVPNDFLTkdVRVp4NUFs?oc=5"
+  ],
+  [
+   "Stocks",
+   "med",
+   "U.S. and Israel Launch Airstrikes Against Iran",
    "WSJ",
-   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdnN4LTZPUkUzM2lBREFuMmhGbGt0ck82M3pVNGNJY0R4WG5JS1ZsMlZPRHdUTXVHLWs2RW11TW0zRkxPbnVVaThFM3RXYndjck9mSGs3UUg5SmdWc3hCNmdQTEUwcVNpOGQyNG9pTkdmY1EyUi12dE15SFo2SFhMS0dSaURnMGM2MkNVcTZhOFJVRm01bUNxcnV4RVJUS3ZIb1Fj?oc=5"
-  ],
-  [
-   "Stocks",
-   "med",
-   "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
-   "The Motley Fool",
-   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUGROSE5zb2dEWTJvd2hsSkxJMUM2Z0dRRkdvSkR2OUtVemU1bmlyMHVNOWxGcVZGSkxCUzVFMGl3NE9HX0dJTXVPanNZaVA5eDZIaVoxOXIyTFlXMm5WdU53MGRaTV9RV1d1d05Jck5JQk4tVDBQOVFJWHBhY1JZR1B3WTd3Y1Uya0pHSjRYNDAzNTNybUstbGljM0tOc29CQldMNW1JNzV1am1LQ3BJMGVBd1F2UW02YjNzMXd3cjhlbDY2MlQ3alVHLThaSXl5UlJVazRFT0I4elY4R0pwQWZBWGNWSWp6YzFNSC1kZnF1MmJn?oc=5"
+   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHFIQXA0TGVHdklzQk9PUTFCRUl2OHk2S1FhZU9RNnV3U2c5RVhScUhaWThiTHh3djNsSjBFdm5lMHFlRDVHYlhDLU5aNFItZ29iRHpWWWFfLUppZC1zSHhlMTQwVElETVlBY1BkRFZSRk1XOERvWXBIbGlQQ3BjSlJVa1lWc285ZndNc0JzUlhvOWFTM1U5WlhTcDMyRS1PbV9MTW5uNDY5b1I5NkcxNmZMWXV3UQ?oc=5"
   ],
   [
    "Commodities",
    "med",
-   "Gold Price Canada Today | Live Gold Price in CAD",
-   "Kitco",
-   "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5"
+   "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now",
+   "Yahoo Finance",
+   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWFlemM1NG92c2ppd3ZLR3FSUnlxNGpOVWlvZU1nNUtxeDdGaC1RLW54UEZGSzNHUWV3RnFCT2xiYms0U1lnWUYycDVyWHJXYk81T1d5TXNCR2NLWVpDNV8tS0h1NW9JNVFJSmgyQkhBeTB5cmpmRmJmYkpqTEh6Qm9Ldi1EeUhmX2hYYmJnR29GUDR5aEdRTlRqa3ZCWnBnaVlJ?oc=5"
   ]
  ]
 }
